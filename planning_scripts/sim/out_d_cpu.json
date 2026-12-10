@@ -1,0 +1,15 @@
+{
+ "single_env_scene_a_steps_per_s": 69564.68724076125,
+ "scene_a_nv": 22,
+ "scene_a_nefc_end": 38,
+ "rollout_homog_b16_steps_per_s": 177523.6861474018,
+ "rollout_homog_b64_steps_per_s": 245115.52737230653,
+ "rollout_homog_b256_steps_per_s": 277265.91468887107,
+ "rollout_param_hetero_b64_steps_per_s": 218318.38623476622,
+ "hetero_compile_ms_per_model": 0.48669917214283487,
+ "rollout_true_hetero": "rejected: ValueError('models are not compatible')",
+ "hetero_threadpool_t1_steps_per_s": 111501.09771849815,
+ "hetero_threadpool_t4_steps_per_s": 316253.3606881074,
+ "hetero_all_finite": true,
+ "cpu_bitwise_repeatable": true
+}

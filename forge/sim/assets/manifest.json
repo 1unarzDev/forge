@@ -1,0 +1,412 @@
+{
+ "core_p0": {
+  "volume_cm3": 995.965355731359,
+  "bbox_mm": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.7,
+  "backend": "build123d"
+ },
+ "packE_p0": {
+  "volume_cm3": 995.965355731359,
+  "bbox_mm": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.85,
+  "backend": "build123d"
+ },
+ "packP_p0": {
+  "volume_cm3": 995.965355731359,
+  "bbox_mm": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.81,
+  "backend": "build123d"
+ },
+ "hubH_p0": {
+  "volume_cm3": 995.965355731359,
+  "bbox_mm": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.45,
+  "backend": "build123d"
+ },
+ "hubB_p0": {
+  "volume_cm3": 995.965355731359,
+  "bbox_mm": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 2.45,
+  "backend": "build123d"
+ },
+ "JH16_p0": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.425,
+  "backend": "build123d"
+ },
+ "JH16_p1": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.425,
+  "backend": "build123d"
+ },
+ "JH9_p0": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.425,
+  "backend": "build123d"
+ },
+ "JH9_p1": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.425,
+  "backend": "build123d"
+ },
+ "JH3_p0": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.425,
+  "backend": "build123d"
+ },
+ "JH3_p1": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.425,
+  "backend": "build123d"
+ },
+ "JLb_p0": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.2,
+  "backend": "build123d"
+ },
+ "JLb_p1": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.2,
+  "backend": "build123d"
+ },
+ "JLt_p0": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.2,
+  "backend": "build123d"
+ },
+ "JLt_p1": {
+  "volume_cm3": 496.6520816084871,
+  "bbox_mm": [
+   50.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.2,
+  "backend": "build123d"
+ },
+ "lin_p0": {
+  "volume_cm3": 640.9107783905391,
+  "bbox_mm": [
+   173.0000001,
+   80.0,
+   80.0
+  ],
+  "mass_spec_kg": 0.7500000000000001,
+  "backend": "build123d"
+ },
+ "lin_p1": {
+  "volume_cm3": 129.05625443022228,
+  "bbox_mm": [
+   183.0,
+   80.0,
+   80.0
+  ],
+  "mass_spec_kg": 0.35,
+  "backend": "build123d"
+ },
+ "B100_p0": {
+  "volume_cm3": 205.8545750904468,
+  "bbox_mm": [
+   100.0,
+   80.0,
+   80.0
+  ],
+  "mass_spec_kg": 0.15,
+  "backend": "build123d"
+ },
+ "B200_p0": {
+  "volume_cm3": 331.5182812340385,
+  "bbox_mm": [
+   200.0,
+   80.0,
+   80.0
+  ],
+  "mass_spec_kg": 0.18,
+  "backend": "build123d"
+ },
+ "B300_p0": {
+  "volume_cm3": 457.18198737763043,
+  "bbox_mm": [
+   300.0,
+   80.0,
+   80.0
+  ],
+  "mass_spec_kg": 0.21,
+  "backend": "build123d"
+ },
+ "B400_p0": {
+  "volume_cm3": 582.8456935212222,
+  "bbox_mm": [
+   400.0,
+   80.0,
+   80.0
+  ],
+  "mass_spec_kg": 0.24,
+  "backend": "build123d"
+ },
+ "wheel_p0": {
+  "volume_cm3": 64.51417832682235,
+  "bbox_mm": [
+   16.0,
+   80.0,
+   80.0
+  ],
+  "mass_spec_kg": 0.15,
+  "backend": "build123d"
+ },
+ "wheel_p1": {
+  "volume_cm3": 1058.4834674125918,
+  "bbox_mm": [
+   60.00000000000003,
+   150.0,
+   150.0000001
+  ],
+  "mass_spec_kg": 0.4,
+  "backend": "build123d"
+ },
+ "track_p0": {
+  "volume_cm3": 1079.6841518394476,
+  "bbox_mm": [
+   203.0,
+   80.0000001,
+   90.0
+  ],
+  "mass_spec_kg": 1.0,
+  "backend": "build123d"
+ },
+ "track_p1": {
+  "volume_cm3": 627.1212499419811,
+  "bbox_mm": [
+   100.0000001,
+   80.00000000000001,
+   100.00000000000001
+  ],
+  "mass_spec_kg": 0.12,
+  "backend": "build123d"
+ },
+ "track_p2": {
+  "volume_cm3": 627.121249941981,
+  "bbox_mm": [
+   100.0000001,
+   80.00000000000001,
+   100.00000000000001
+  ],
+  "mass_spec_kg": 0.12,
+  "backend": "build123d"
+ },
+ "track_p3": {
+  "volume_cm3": 627.121249941981,
+  "bbox_mm": [
+   100.0000001,
+   80.00000000000001,
+   100.00000000000001
+  ],
+  "mass_spec_kg": 0.12,
+  "backend": "build123d"
+ },
+ "track_p4": {
+  "volume_cm3": 627.121249941981,
+  "bbox_mm": [
+   100.0,
+   80.00000000000001,
+   100.00000000000001
+  ],
+  "mass_spec_kg": 0.12,
+  "backend": "build123d"
+ },
+ "track_p5": {
+  "volume_cm3": 627.121249941981,
+  "bbox_mm": [
+   100.0000001,
+   80.00000000000001,
+   100.00000000000001
+  ],
+  "mass_spec_kg": 0.12,
+  "backend": "build123d"
+ },
+ "grip_p0": {
+  "volume_cm3": 596.5147364330613,
+  "bbox_mm": [
+   60.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.5,
+  "backend": "build123d"
+ },
+ "grip_p1": {
+  "volume_cm3": 47.27473848006382,
+  "bbox_mm": [
+   93.0,
+   12.0,
+   43.0
+  ],
+  "mass_spec_kg": 0.06,
+  "backend": "build123d"
+ },
+ "grip_p2": {
+  "volume_cm3": 47.27473848006383,
+  "bbox_mm": [
+   93.0,
+   12.0,
+   43.0
+  ],
+  "mass_spec_kg": 0.06,
+  "backend": "build123d"
+ },
+ "gripS_p0": {
+  "volume_cm3": 596.5147364330613,
+  "bbox_mm": [
+   60.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.5,
+  "backend": "build123d"
+ },
+ "gripS_p1": {
+  "volume_cm3": 47.27473848006382,
+  "bbox_mm": [
+   93.0,
+   12.0,
+   43.0
+  ],
+  "mass_spec_kg": 0.06,
+  "backend": "build123d"
+ },
+ "gripS_p2": {
+  "volume_cm3": 47.27473848006383,
+  "bbox_mm": [
+   93.0,
+   12.0,
+   43.0
+  ],
+  "mass_spec_kg": 0.06,
+  "backend": "build123d"
+ },
+ "wrist_p0": {
+  "volume_cm3": 995.965355731359,
+  "bbox_mm": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.25,
+  "backend": "build123d"
+ },
+ "cam_p0": {
+  "volume_cm3": 596.5147364330613,
+  "bbox_mm": [
+   59.99999999999999,
+   100.0,
+   100.0
+  ],
+  "mass_spec_kg": 0.19,
+  "backend": "build123d"
+ },
+ "foot_p0": {
+  "volume_cm3": 261.1704380200547,
+  "bbox_mm": [
+   50.000000100000015,
+   80.0000001,
+   80.0000002
+  ],
+  "mass_spec_kg": 0.15,
+  "backend": "build123d"
+ },
+ "hook_p0": {
+  "volume_cm3": 95.91798392787108,
+  "bbox_mm": [
+   63.0,
+   80.0,
+   101.5
+  ],
+  "mass_spec_kg": 0.12000000000000001,
+  "backend": "build123d"
+ },
+ "fork_p0": {
+  "volume_cm3": 247.30791432763277,
+  "bbox_mm": [
+   253.0,
+   143.0000002,
+   80.0
+  ],
+  "mass_spec_kg": 0.35,
+  "backend": "build123d"
+ },
+ "blade_p0": {
+  "volume_cm3": 369.8578349212643,
+  "bbox_mm": [
+   8.0,
+   303.0,
+   153.0
+  ],
+  "mass_spec_kg": 0.3,
+  "backend": "build123d"
+ }
+}

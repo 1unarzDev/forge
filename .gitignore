@@ -1,0 +1,12 @@
+.venv-scout/
+.mamba-scout/
+__pycache__/
+docs/reviews/S1_critic/snap/
+docs/reviews/S1_critic/out/
+MUJOCO_LOG.TXT
+__pycache__/
+.venv/
+.tmp/
+results/learn/rollouts.csv
+data/external/
+docs/papers/

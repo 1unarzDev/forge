@@ -1,0 +1,53 @@
+{
+ "gap": [
+  {
+   "n": 1,
+   "gap_m": 0.293,
+   "crossed": false,
+   "min_wheel_z": -63.671875015606865,
+   "dropped": true,
+   "frame_t": 1.16,
+   "label": "1 base: drops in"
+  },
+  {
+   "n": 2,
+   "gap_m": 0.293,
+   "crossed": false,
+   "min_wheel_z": -0.02045529252362569,
+   "dropped": true,
+   "frame_t": 4.12,
+   "label": "2 bases latched (row): drops in"
+  },
+  {
+   "n": 3,
+   "gap_m": 0.293,
+   "crossed": true,
+   "min_wheel_z": 0.049979311214336526,
+   "dropped": false,
+   "frame_t": 3.6,
+   "label": "3 bases latched (row): crosses"
+  }
+ ],
+ "step": [
+  {
+   "n": 1,
+   "step_mm": 11.9,
+   "mu": 0.45,
+   "climbed": false,
+   "label": "1 base: stalls"
+  },
+  {
+   "n": 2,
+   "step_mm": 11.9,
+   "mu": 0.45,
+   "climbed": true,
+   "label": "2 bases latched: climb"
+  }
+ ],
+ "stack": {
+  "lift_mm": 100.21928323518394,
+  "stroke_mm": 100.0
+ },
+ "gap_seed": 9,
+ "step_seed": 9
+}

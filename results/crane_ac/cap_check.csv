@@ -1,0 +1,123 @@
+check,case,analytic,crane,mujoco,unit,agree,note
+B1 speed,n=1 P=0 slope=0,1.61219,1.61136,1.60823,m/s,yes,full duty; R4 v_n 1.6122; tol 3%; wheel |tau| CRANE 0.031 MuJoCo 0.039 vs F r / 4n 0.031 N m
+B1 continuous,n=1 P=0 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=0 slope=5,1.56556,1.56475,1.56022,m/s,yes,full duty; R4 v_n 1.5656; tol 3%; wheel |tau| CRANE 0.099 MuJoCo 0.106 vs F r / 4n 0.099 N m
+B1 continuous,n=1 P=0 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=0 slope=10,1.51944,1.51865,1.51321,m/s,yes,full duty; R4 v_n 1.5194; tol 3%; wheel |tau| CRANE 0.167 MuJoCo 0.174 vs F r / 4n 0.167 N m
+B1 continuous,n=1 P=0 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=20 slope=0,1.54496,1.5416,1.52488,m/s,yes,full duty; R4 v_n 1.5450; tol 3%; wheel |tau| CRANE 0.130 MuJoCo 0.162 vs F r / 4n 0.129 N m
+B1 continuous,n=1 P=20 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=20 slope=5,1.3521,1.34952,1.33624,m/s,yes,full duty; R4 v_n 1.3521; tol 3%; wheel |tau| CRANE 0.411 MuJoCo 0.433 vs F r / 4n 0.411 N m
+B1 continuous,n=1 P=20 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=20 slope=10,1.16139,1.1593,1.14296,m/s,yes,full duty; R4 v_n 1.1614; tol 3%; wheel |tau| CRANE 0.690 MuJoCo 0.715 vs F r / 4n 0.689 N m
+B1 continuous,n=1 P=20 slope=10,1,1,1,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=40 slope=0,1.47773,1.46613,1.43613,m/s,yes,full duty; R4 v_n 1.4777; tol 3%; wheel |tau| CRANE 0.237 MuJoCo 0.292 vs F r / 4n 0.227 N m
+B1 continuous,n=1 P=40 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=40 slope=5,1.13865,1.1305,1.10316,m/s,NO,full duty; R4 v_n 1.1387; tol 3%; wheel |tau| CRANE 0.730 MuJoCo 0.773 vs F r / 4n 0.722 N m
+B1 continuous,n=1 P=40 slope=5,1,1,1,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=40 slope=10,0.803336,0.796188,0.771114,m/s,NO,full duty; R4 v_n 0.8033; tol 3%; wheel |tau| CRANE 1.220 MuJoCo 1.257 vs F r / 4n 1.212 N m
+B1 continuous,n=1 P=40 slope=10,1,1,1,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=0 slope=0,1.61219,1.61136,1.60717,m/s,yes,full duty; R4 v_n 1.6122; tol 3%; wheel |tau| CRANE 0.031 MuJoCo 0.038 vs F r / 4n 0.031 N m
+B1 continuous,n=2 P=0 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=0 slope=5,1.56556,1.56475,1.55101,m/s,yes,full duty; R4 v_n 1.5656; tol 3%; wheel |tau| CRANE 0.099 MuJoCo 0.108 vs F r / 4n 0.099 N m
+B1 continuous,n=2 P=0 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=0 slope=10,1.51944,1.51866,1.49692,m/s,yes,full duty; R4 v_n 1.5194; tol 3%; wheel |tau| CRANE 0.167 MuJoCo 0.178 vs F r / 4n 0.167 N m
+B1 continuous,n=2 P=0 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=20 slope=0,1.57858,1.57653,1.56373,m/s,yes,full duty; R4 v_n 1.5786; tol 3%; wheel |tau| CRANE 0.080 MuJoCo 0.099 vs F r / 4n 0.080 N m
+B1 continuous,n=2 P=20 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=20 slope=5,1.45883,1.45708,1.44141,m/s,yes,full duty; R4 v_n 1.4588; tol 3%; wheel |tau| CRANE 0.255 MuJoCo 0.271 vs F r / 4n 0.255 N m
+B1 continuous,n=2 P=20 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=20 slope=10,1.34042,1.33896,1.32096,m/s,yes,full duty; R4 v_n 1.3404; tol 3%; wheel |tau| CRANE 0.428 MuJoCo 0.451 vs F r / 4n 0.428 N m
+B1 continuous,n=2 P=20 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=40 slope=0,1.54496,1.54163,1.52145,m/s,yes,full duty; R4 v_n 1.5450; tol 3%; wheel |tau| CRANE 0.129 MuJoCo 0.160 vs F r / 4n 0.129 N m
+B1 continuous,n=2 P=40 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=40 slope=5,1.3521,1.34958,1.33233,m/s,yes,full duty; R4 v_n 1.3521; tol 3%; wheel |tau| CRANE 0.411 MuJoCo 0.439 vs F r / 4n 0.411 N m
+B1 continuous,n=2 P=40 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=2 P=40 slope=10,1.16139,1.15962,1.1432,m/s,yes,full duty; R4 v_n 1.1614; tol 3%; wheel |tau| CRANE 0.689 MuJoCo 0.712 vs F r / 4n 0.689 N m
+B1 continuous,n=2 P=40 slope=10,1,1,1,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=0 slope=0,1.61219,1.61136,1.60738,m/s,yes,full duty; R4 v_n 1.6122; tol 3%; wheel |tau| CRANE 0.031 MuJoCo 0.039 vs F r / 4n 0.031 N m
+B1 continuous,n=3 P=0 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=0 slope=5,1.56556,1.56475,1.54892,m/s,yes,full duty; R4 v_n 1.5656; tol 3%; wheel |tau| CRANE 0.099 MuJoCo 0.108 vs F r / 4n 0.099 N m
+B1 continuous,n=3 P=0 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=0 slope=10,1.51944,1.51866,1.49508,m/s,yes,full duty; R4 v_n 1.5194; tol 3%; wheel |tau| CRANE 0.167 MuJoCo 0.171 vs F r / 4n 0.167 N m
+B1 continuous,n=3 P=0 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=20 slope=0,1.58978,1.58813,1.57992,m/s,yes,full duty; R4 v_n 1.5898; tol 3%; wheel |tau| CRANE 0.064 MuJoCo 0.075 vs F r / 4n 0.064 N m
+B1 continuous,n=3 P=20 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=20 slope=5,1.49441,1.49294,1.47217,m/s,yes,full duty; R4 v_n 1.4944; tol 3%; wheel |tau| CRANE 0.203 MuJoCo 0.217 vs F r / 4n 0.203 N m
+B1 continuous,n=3 P=20 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=20 slope=10,1.40009,1.3988,1.37223,m/s,yes,full duty; R4 v_n 1.4001; tol 3%; wheel |tau| CRANE 0.341 MuJoCo 0.356 vs F r / 4n 0.341 N m
+B1 continuous,n=3 P=20 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=40 slope=0,1.56737,1.56494,1.55016,m/s,yes,full duty; R4 v_n 1.5674; tol 3%; wheel |tau| CRANE 0.097 MuJoCo 0.122 vs F r / 4n 0.097 N m
+B1 continuous,n=3 P=40 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=40 slope=5,1.42326,1.42126,1.4005,m/s,yes,full duty; R4 v_n 1.4233; tol 3%; wheel |tau| CRANE 0.307 MuJoCo 0.326 vs F r / 4n 0.307 N m
+B1 continuous,n=3 P=40 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=3 P=40 slope=10,1.28074,1.27918,1.25634,m/s,yes,full duty; R4 v_n 1.2807; tol 3%; wheel |tau| CRANE 0.515 MuJoCo 0.537 vs F r / 4n 0.515 N m
+B1 continuous,n=3 P=40 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=0 slope=0,1.61219,1.61136,1.60723,m/s,yes,full duty; R4 v_n 1.6122; tol 3%; wheel |tau| CRANE 0.031 MuJoCo 0.039 vs F r / 4n 0.031 N m
+B1 continuous,n=4 P=0 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=0 slope=5,1.56556,1.56475,1.54739,m/s,yes,full duty; R4 v_n 1.5656; tol 3%; wheel |tau| CRANE 0.099 MuJoCo 0.106 vs F r / 4n 0.099 N m
+B1 continuous,n=4 P=0 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=0 slope=10,1.51944,1.51866,1.49068,m/s,yes,full duty; R4 v_n 1.5194; tol 3%; wheel |tau| CRANE 0.167 MuJoCo 0.174 vs F r / 4n 0.167 N m
+B1 continuous,n=4 P=0 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=20 slope=0,1.59538,1.59393,1.58358,m/s,yes,full duty; R4 v_n 1.5954; tol 3%; wheel |tau| CRANE 0.056 MuJoCo 0.070 vs F r / 4n 0.056 N m
+B1 continuous,n=4 P=20 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=20 slope=5,1.51219,1.51088,1.49058,m/s,yes,full duty; R4 v_n 1.5122; tol 3%; wheel |tau| CRANE 0.177 MuJoCo 0.189 vs F r / 4n 0.177 N m
+B1 continuous,n=4 P=20 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=20 slope=10,1.42993,1.42874,1.39936,m/s,yes,full duty; R4 v_n 1.4299; tol 3%; wheel |tau| CRANE 0.297 MuJoCo 0.314 vs F r / 4n 0.297 N m
+B1 continuous,n=4 P=20 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=40 slope=0,1.57858,1.57653,1.56394,m/s,yes,full duty; R4 v_n 1.5786; tol 3%; wheel |tau| CRANE 0.080 MuJoCo 0.097 vs F r / 4n 0.080 N m
+B1 continuous,n=4 P=40 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=40 slope=5,1.45883,1.45708,1.4363,m/s,yes,full duty; R4 v_n 1.4588; tol 3%; wheel |tau| CRANE 0.255 MuJoCo 0.274 vs F r / 4n 0.255 N m
+B1 continuous,n=4 P=40 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=4 P=40 slope=10,1.34042,1.33896,1.31349,m/s,yes,full duty; R4 v_n 1.3404; tol 3%; wheel |tau| CRANE 0.428 MuJoCo 0.445 vs F r / 4n 0.428 N m
+B1 continuous,n=4 P=40 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=10 slope=0,1.57858,1.57653,1.56008,m/s,yes,full duty; R4 v_n 1.5786; tol 3%; wheel |tau| CRANE 0.080 MuJoCo 0.096 vs F r / 4n 0.080 N m
+B1 continuous,n=1 P=10 slope=0,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=10 slope=5,1.45883,1.45708,1.44405,m/s,yes,full duty; R4 v_n 1.4588; tol 3%; wheel |tau| CRANE 0.255 MuJoCo 0.275 vs F r / 4n 0.255 N m
+B1 continuous,n=1 P=10 slope=5,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+B1 speed,n=1 P=10 slope=10,1.34042,1.33895,1.32344,m/s,yes,full duty; R4 v_n 1.3404; tol 3%; wheel |tau| CRANE 0.428 MuJoCo 0.451 vs F r / 4n 0.428 N m
+B1 continuous,n=1 P=10 slope=10,0,0,0,flag,yes,1 = mean wheel torque above tau_cont 0.596 N m (cont_frac 0.25); analytic from F r / 4n
+R3 n_min,P=0 slope=0,1,1,1,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=0 slope=5,1,1,1,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=0 slope=10,1,1,1,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=20 slope=0,1,1,1,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=20 slope=5,1,1,1,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=20 slope=10,2,2,2,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=40 slope=0,1,1,1,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=40 slope=5,2,2,2,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R3 n_min,P=40 slope=10,3,3,3,bases,yes,fewest latched bases (1-4 simulated) whose wheels stay under tau_cont
+R1 replication,v(n=2 P=20) / v(n=1 P=10) slope=0,1,1,1.00234,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=2 P=20) / v(n=1 P=10) slope=5,1,1,0.998166,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=2 P=20) / v(n=1 P=10) slope=10,1,1.00001,0.998126,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=4 P=40) / v(n=1 P=10) slope=0,1,1,1.00247,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=4 P=40) / v(n=1 P=10) slope=5,1,1,0.99463,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=4 P=40) / v(n=1 P=10) slope=10,1,1.00001,0.992486,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=2 P=40) / v(n=1 P=20) slope=0,1,1.00002,0.997748,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=2 P=40) / v(n=1 P=20) slope=5,1,1.00005,0.997068,ratio,yes,R1: equal speeds; tol 1 %
+R1 replication,v(n=2 P=40) / v(n=1 P=20) slope=10,1,1.00027,1.00021,ratio,yes,R1: equal speeds; tol 1 %
+B2 max slope,n=1 mu=0.31,12.3639,12.3828,12.6953,deg,yes,"R2 theta* = atan(mu/sqrt2) (rolling resistance c = 0.04 is a wheel moment, both engines); climb from rest at full duty; bisection 0.08 deg; tol 0.5 deg"
+B2 max slope,n=3 mu=0.31,12.3639,12.3828,12.5391,deg,yes,"R2 theta* = atan(mu/sqrt2) (rolling resistance c = 0.04 is a wheel moment, both engines); climb from rest at full duty; bisection 0.08 deg; tol 0.5 deg"
+B2 max slope,n=1 mu=0.6,22.9898,22.9297,22.9297,deg,yes,"R2 theta* = atan(mu/sqrt2) (rolling resistance c = 0.04 is a wheel moment, both engines); climb from rest at full duty; bisection 0.08 deg; tol 0.5 deg"
+B2 max slope,n=3 mu=0.6,22.9898,22.9297,22.8516,deg,yes,"R2 theta* = atan(mu/sqrt2) (rolling resistance c = 0.04 is a wheel moment, both engines); climb from rest at full duty; bisection 0.08 deg; tol 0.5 deg"
+B2 max slope,n=1 mu=0.75,27.9384,27.7734,27.6953,deg,yes,"R2 theta* = atan(mu/sqrt2) (rolling resistance c = 0.04 is a wheel moment, both engines); climb from rest at full duty; bisection 0.08 deg; tol 0.5 deg"
+B2 max slope,n=3 mu=0.75,27.9384,27.7734,27.6953,deg,yes,"R2 theta* = atan(mu/sqrt2) (rolling resistance c = 0.04 is a wheel moment, both engines); climb from rest at full duty; bisection 0.08 deg; tol 0.5 deg"
+B3 gap,n=1,0.07,0.075,0.07,m,yes,"R6 g_max = geometric term + K_GAP x D (K_GAP 0.7, D 0.10 m); 0.2 m/s; tol 0.02 m. CRANE first failure 0.078 m: did not cross (sink 19 mm, tilt 5.1 deg). MuJoCo first failure 0.073 m: did not cross (sink 16 mm, tilt 4.4 deg)"
+B3 gap,n=2,0.28,0.275,0.275,m,yes,"R6 g_max = geometric term + K_GAP x D (K_GAP 0.7, D 0.10 m); 0.2 m/s; tol 0.02 m. CRANE first failure 0.277 m: wheel dropped (sink 27 mm, tilt 6.2 deg). MuJoCo first failure 0.277 m: wheel dropped (sink 27 mm, tilt 6.0 deg)"
+B3 gap,n=3,0.37,0.37,0.3725,m,yes,"R6 g_max = geometric term + K_GAP x D (K_GAP 0.7, D 0.10 m); 0.2 m/s; tol 0.02 m. CRANE first failure 0.373 m: wheel dropped (sink 25 mm, tilt 3.1 deg). MuJoCo first failure 0.375 m: wheel dropped (sink 29 mm, tilt 3.5 deg)"
+B3 gap,n=4,0.58,0.5625,0.5625,m,yes,"R6 g_max = geometric term + K_GAP x D (K_GAP 0.7, D 0.10 m); 0.2 m/s; tol 0.02 m. CRANE first failure 0.565 m: wheel dropped (sink 25 mm, tilt 2.8 deg). MuJoCo first failure 0.565 m: wheel dropped (sink 25 mm, tilt 2.8 deg)"
+B4 stack height,1 base slope=5 brake=0.5,0.613047,0.605582,0.603073,m,yes,"R7 h_max (CoM height, s = 0.105 m, margin 0.02 m); measured margin fit through CoM heights 0.3/0.6/0.9 h_max; measured decel CRANE 0.498 MuJoCo 0.499 m/s^2; tol 5 %"
+B4 stack height,1 base slope=10 brake=0.5,0.372674,0.370169,0.363376,m,yes,"R7 h_max (CoM height, s = 0.105 m, margin 0.02 m); measured margin fit through CoM heights 0.3/0.6/0.9 h_max; measured decel CRANE 0.498 MuJoCo 0.499 m/s^2; tol 5 %"
+B4 stack height,2-wide block slope=5 brake=0.5,1.69489,1.63893,1.67991,m,yes,"R7 h_max (CoM height, s = 0.255 m, margin 0.02 m); measured margin fit through CoM heights 0.3/0.6/0.9 h_max; measured decel CRANE 0.508 MuJoCo 0.502 m/s^2; tol 5 %"
+B4 stack height,2-wide block slope=10 brake=0.5,1.03033,1.02188,1.02752,m,yes,"R7 h_max (CoM height, s = 0.255 m, margin 0.02 m); measured margin fit through CoM heights 0.3/0.6/0.9 h_max; measured decel CRANE 0.499 MuJoCo 0.499 m/s^2; tol 5 %"
+B5 carry support,offset=0.0 carrier A (rear),392.4,392.4,392.4,N,yes,plank-on-deck normal force at rest; lever rule about the patch centroids -0.850 / 0.850 m; cruise mean CRANE 392.4 MuJoCo 392.7 N; tol 2 %
+B5 carry support,offset=0.0 carrier C (front),392.4,392.4,392.4,N,yes,plank-on-deck normal force at rest; lever rule about the patch centroids -0.850 / 0.850 m; cruise mean CRANE 392.4 MuJoCo 392.0 N; tol 2 %
+B5 carry wheel loads,offset=0.0 carrier A (rear),113.742,113.742,113.742,N,yes,"max wheel load at rest vs mech.normal_loads(base + lever-rule share at the patch centroid, Item.pos +0.000 m); max per-wheel deviation CRANE 0.00 MuJoCo 0.00 N; tol 3 %"
+B5 carry wheel loads,offset=0.0 carrier C (front),113.742,113.742,113.742,N,yes,"max wheel load at rest vs mech.normal_loads(base + lever-rule share at the patch centroid, Item.pos +0.000 m); max per-wheel deviation CRANE 0.00 MuJoCo 0.00 N; tol 3 %"
+B5 formation,offset=0.0 spacing change,0,0.000267682,0.00170857,mm,yes,"identical speed-loop commands 0.5 m/s, no coupling but the plank; distance driven CRANE 1.95 MuJoCo 1.95 m; holds if < 5 mm"
+B5 formation,offset=0.0 plank slip on decks,0,0.0111167,0.0878705,mm,yes,max plank displacement on either deck
+B5 carry support,offset=0.15 carrier A (rear),338.068,333.339,335.079,N,yes,plank-on-deck normal force at rest; lever rule about the patch centroids -0.775 / 0.850 m; cruise mean CRANE 333.3 MuJoCo 336.7 N; tol 2 %
+B5 carry support,offset=0.15 carrier C (front),446.732,451.461,449.721,N,yes,plank-on-deck normal force at rest; lever rule about the patch centroids -0.775 / 0.850 m; cruise mean CRANE 451.5 MuJoCo 449.9 N; tol 2 %
+B5 carry wheel loads,offset=0.15 carrier A (rear),160.528,138.949,145.959,N,NO,"max wheel load at rest vs mech.normal_loads(base + lever-rule share at the patch centroid, Item.pos +0.075 m); max per-wheel deviation CRANE 21.58 MuJoCo 14.57 N; tol 3 %"
+B5 carry wheel loads,offset=0.15 carrier C (front),127.325,129.846,129.851,N,yes,"max wheel load at rest vs mech.normal_loads(base + lever-rule share at the patch centroid, Item.pos +0.000 m); max per-wheel deviation CRANE 2.52 MuJoCo 2.53 N; tol 3 %"
+B5 formation,offset=0.15 spacing change,0,0.0271494,0.0752317,mm,yes,"identical speed-loop commands 0.5 m/s, no coupling but the plank; distance driven CRANE 1.95 MuJoCo 1.95 m; holds if < 5 mm"
+B5 formation,offset=0.15 plank slip on decks,0,0.0405048,0.138863,mm,yes,max plank displacement on either deck

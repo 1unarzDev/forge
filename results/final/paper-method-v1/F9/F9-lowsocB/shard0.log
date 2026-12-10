@@ -1,0 +1,43 @@
+params: {"greedy": {"lam": 0.02879, "premerge": true}, "ssi": {"partition": [4, 1, 1, 1, 1], "lam": 0.01, "order": "weak", "kit": "spread"}, "rssi": {"partition": [4, 1, 1, 1, 1], "lam": 0.01, "order": "weak", "kit": "spread"}, "auction": {"lam": 0.02, "tiers": 2, "premerge": false}}
+done reshape-ssi-known    seed 29851 frac 0.7427      54 s  [59 s]
+done reshape-ssi-known    seed 29850 frac 0.4553      65 s  [71 s]
+done reshape-ssi-known    seed 29842 frac 0.5415      81 s  [87 s]
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/.uv/python_install/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/root/fd/scripts/bench_auction.py", line 308, in dev_eval
+    r = f.run()
+  File "/root/fd/forge/exec/fleet.py", line 1404, in run
+    self.loop(sorted({0.0} | {t.release for t in w.tasks}))
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/fd/forge/exec/fleet.py", line 1364, in loop
+    best = self.choose(opts, t)
+  File "/root/fd/forge/plan/alns.py", line 267, in choose
+    self.search(opts, t)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "/root/fd/forge/plan/alns.py", line 337, in search
+    res = evaluate(cur)
+  File "/root/fd/forge/plan/alns.py", line 333, in evaluate
+    memo[k] = self._decode(enc, t)
+              ~~~~~~~~~~~~^^^^^^^^
+  File "/root/fd/forge/plan/alns.py", line 295, in _decode
+    c.decode(enc, t, self.prefix, until)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/fd/forge/plan/alns.py", line 139, in decode
+    if self.remaining[tid] <= 0:
+       ~~~~~~~~~~~~~~^^^^^
+KeyError: -1
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/fd/scripts/bench_auction.py", line 405, in <module>
+    rows = [r.get() for r in res]
+            ~~~~~^^
+  File "/.uv/python_install/cpython-3.14.10-linux-x86_64-gnu/lib/python3.14/multiprocessing/pool.py", line 774, in get
+    raise self._value
+KeyError: -1

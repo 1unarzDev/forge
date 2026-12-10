@@ -1,0 +1,219 @@
+feasibility residual on /home/lunarz/forge/results/learn/rollouts.csv: 75007 reached segments from 50000 jobs; 667 orphan rows dropped, 667 next-segment wheel drops reassigned; 3340 completed descents faster than 1.25 x v_cmd relabelled overspeed, 410 carried-overspeed rows dropped; mission envelope 9455 segments (7903 jobs)
+
+mission-envelope coverage (rows in the set / what dev missions produce):
+  slopes |deg| <= 15, mu within 0.05 of world.MU, gap <= 0.45, shapes ('row_x', 'block', 'coalition'), only lifter/camera mounts: 9455 segments
+  by n_bases: 1.0: 1124, 2.0: 1588, 3.0: 1738, 4.0: 2094, 5.0: 1290, 6.0: 978, 7.0: 293, 8.0: 350  (executor builds latched bodies up to fleet.N_MAX = 10: 9-10 bases absent)
+  payload kg: median 40, max 80 (missions: totes 2-12 kg x 1-n, crates 25-45, litter 80, pallets 60-150: > 80 kg absent)
+  base families: Bm312/Bm435/Bm117 only; Bbig (fleets from 10 bases) absent; tows (drawbar) absent
+  segment length 0.6-4.6 m vs mission edges 1-30 m (p is applied per edge, not per metre)
+== P(segment completes): 5-fold by job, held-out metrics (threshold 0.5 for models; rules and pred_ok as verdicts, their Brier from training pass/fail rates)
+all segments   (success base rate 0.525)
+gam                        n  75007  AUC 0.978  Brier 0.0549  logloss 0.188  ECE 0.010  agree 0.926  accept 0.533  fail|acc 0.077  kept 0.937
+gbm                        n  75007  AUC 0.986  Brier 0.0462  logloss 0.154  ECE 0.004  agree 0.937  accept 0.527  fail|acc 0.062  kept 0.941
+gam_selftest               n  75007  AUC 0.985  Brier 0.0444  logloss 0.155  ECE 0.010  agree 0.941  accept 0.533  fail|acc 0.063  kept 0.951
+gam_portable               n  75007  AUC 0.985  Brier 0.0447  logloss 0.156  ECE 0.010  agree 0.940  accept 0.533  fail|acc 0.063  kept 0.950
+gam_portable_exp           n  75007  AUC 0.978  Brier 0.0554  logloss 0.192  ECE 0.012  agree 0.926  accept 0.536  fail|acc 0.080  kept 0.940
+rule_a                     n  75007  AUC 0.906  Brier 0.0848  logloss 0.310  ECE 0.000  agree 0.906  accept 0.518  fail|acc 0.084  kept 0.904
+rule_b                     n  75007  AUC 0.912  Brier 0.0801  logloss 0.296  ECE 0.000  agree 0.911  accept 0.502  fail|acc 0.065  kept 0.894
+drive                      n  75007  AUC 0.849  Brier 0.1235  logloss 0.410  ECE 0.000  agree 0.853  accept 0.593  fail|acc 0.181  kept 0.925
+pred_ok                    n  75007  AUC 0.683  Brier 0.2106  logloss 0.609  ECE 0.000  agree 0.673  accept 0.311  fail|acc 0.182  kept 0.484
+
+mission envelope   (success base rate 0.678)
+gam                        n   9455  AUC 0.962  Brier 0.0676  logloss 0.228  ECE 0.014  agree 0.908  accept 0.698  fail|acc 0.081  kept 0.948
+gbm                        n   9455  AUC 0.978  Brier 0.0532  logloss 0.177  ECE 0.006  agree 0.928  accept 0.685  fail|acc 0.058  kept 0.952
+gam_selftest               n   9455  AUC 0.970  Brier 0.0584  logloss 0.200  ECE 0.014  agree 0.920  accept 0.692  fail|acc 0.068  kept 0.951
+gam_portable               n   9455  AUC 0.970  Brier 0.0588  logloss 0.201  ECE 0.014  agree 0.920  accept 0.690  fail|acc 0.067  kept 0.950
+gam_portable_exp           n   9455  AUC 0.962  Brier 0.0683  logloss 0.233  ECE 0.017  agree 0.907  accept 0.698  fail|acc 0.082  kept 0.946
+rule_a_env                 n   9455  AUC 0.876  Brier 0.1003  logloss 0.344  ECE 0.000  agree 0.881  accept 0.645  fail|acc 0.068  kept 0.888
+rule_b_env                 n   9455  AUC 0.887  Brier 0.0959  logloss 0.328  ECE 0.000  agree 0.885  accept 0.631  fail|acc 0.054  kept 0.880
+drive                      n   9455  AUC 0.811  Brier 0.1355  logloss 0.451  ECE 0.071  agree 0.845  accept 0.706  fail|acc 0.130  kept 0.907
+pred_ok                    n   9455  AUC 0.733  Brier 0.1807  logloss 0.540  ECE 0.061  agree 0.713  accept 0.526  fail|acc 0.129  kept 0.676
+  dry   flat          n  1120 success 0.831  agree: gam 0.946 portable@exp 0.945 rule_a 0.914 rule_b 0.914 drive 0.914   AUC gam 0.959
+  dry   climb 5-15    n  1602 success 0.771  agree: gam 0.910 portable@exp 0.911 rule_a 0.890 rule_b 0.890 drive 0.886   AUC gam 0.954
+  dry   descent 5-15  n   448 success 0.779  agree: gam 0.902 portable@exp 0.900 rule_a 0.873 rule_b 0.873 drive 0.873   AUC gam 0.933
+  wet   flat          n   536 success 0.810  agree: gam 0.929 portable@exp 0.922 rule_a 0.922 rule_b 0.922 drive 0.922   AUC gam 0.984
+  wet   climb 5-15    n   940 success 0.132  agree: gam 0.903 portable@exp 0.900 rule_a 0.854 rule_b 0.890 drive 0.671   AUC gam 0.908
+  wet   descent 5-15  n   257 success 0.156  agree: gam 0.860 portable@exp 0.868 rule_a 0.813 rule_b 0.844 drive 0.813   AUC gam 0.864
+  dusty flat          n  1105 success 0.843  agree: gam 0.950 portable@exp 0.952 rule_a 0.908 rule_b 0.908 drive 0.908   AUC gam 0.972
+  dusty climb 5-15    n  1538 success 0.577  agree: gam 0.867 portable@exp 0.865 rule_a 0.843 rule_b 0.847 drive 0.756   AUC gam 0.936
+  dusty descent 5-15  n   472 success 0.661  agree: gam 0.831 portable@exp 0.826 rule_a 0.780 rule_b 0.814 drive 0.780   AUC gam 0.907
+
+held-out job range (job id >= 40000, trained on the rest):
+  gam                        n  15014  AUC 0.979  Brier 0.0541  logloss 0.185  ECE 0.010  agree 0.926  accept 0.541  fail|acc 0.079  kept 0.941
+  gbm                        n  15014  AUC 0.986  Brier 0.0444  logloss 0.149  ECE 0.005  agree 0.940  accept 0.534  fail|acc 0.060  kept 0.947
+  rule_a                     n  15014  AUC 0.907  Brier 0.0932  logloss 1.288  ECE 0.093  agree 0.907  accept 0.525  fail|acc 0.084  kept 0.907
+  rule_b                     n  15014  AUC 0.914  Brier 0.0871  logloss 1.203  ECE 0.087  agree 0.913  accept 0.507  fail|acc 0.063  kept 0.896
+
+reliability (gam, all held-out): p_lo-p_hi n mean_p observed
+  0.0-0.1  26916 0.017 0.020
+  0.1-0.2   3027 0.144 0.139
+  0.2-0.3   1997 0.248 0.230
+  0.3-0.4   1580 0.349 0.306
+  0.4-0.5   1493 0.451 0.384
+  0.5-0.6   1582 0.550 0.506
+  0.6-0.7   1839 0.652 0.612
+  0.7-0.8   2294 0.753 0.760
+  0.8-0.9   3832 0.857 0.861
+  0.9-1.0  30447 0.975 0.983
+reliability (gam, envelope):
+  0.0-0.1   1782 0.023 0.042
+  0.1-0.2    351 0.144 0.145
+  0.2-0.3    258 0.247 0.236
+  0.3-0.4    226 0.350 0.265
+  0.4-0.5    234 0.447 0.385
+  0.5-0.6    285 0.550 0.509
+  0.6-0.7    316 0.651 0.611
+  0.7-0.8    400 0.750 0.767
+  0.8-0.9    577 0.856 0.861
+  0.9-1.0   5026 0.976 0.981
+
+operating points (gam, held-out): p_min  agree  accept  fail|accepted  feasible kept   [envelope: same]
+  0.30  0.913  0.574  0.118  0.964   [0.891  0.747  0.119  0.971]
+  0.50  0.926  0.533  0.077  0.937   [0.908  0.698  0.081  0.948]
+  0.60  0.926  0.512  0.060  0.917   [0.908  0.668  0.062  0.925]
+  0.70  0.920  0.488  0.043  0.888   [0.900  0.635  0.045  0.895]
+  0.80  0.904  0.457  0.030  0.844   [0.878  0.593  0.031  0.847]
+  0.90  0.867  0.406  0.017  0.760   [0.834  0.532  0.019  0.769]
+  0.95  0.815  0.347  0.010  0.654   [0.771  0.461  0.014  0.672]
+  matched to rule_a (all): accept 0.518; fail|accepted rule 0.084 vs gam 0.064; kept rule 0.904 vs gam 0.923
+  matched to rule_a (env): accept 0.659; fail|accepted rule 0.078 vs gam 0.057; kept rule 0.896 vs gam 0.917
+  matched to rule_b (all): accept 0.502; fail|accepted rule 0.065 vs gam 0.053; kept rule 0.894 vs gam 0.906
+  matched to rule_b (env): accept 0.631; fail|accepted rule 0.054 vs gam 0.043; kept rule 0.880 vs gam 0.891
+
+tuned rules per fold (fold, family, all-data params, envelope params):
+  (0, 'a', {'r': np.float64(0.75), 's': np.float64(0.7), 'th': 21.0, 't': 0.0}, {'r': np.float64(0.7), 's': np.float64(0.8), 'th': 15.0, 't': 0.0})
+  (0, 'b', {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0}, {'m': np.float64(0.05), 's': np.float64(1.0), 't': 0.0})
+  (1, 'a', {'r': np.float64(0.75), 's': np.float64(0.7), 'th': 21.0, 't': 0.0}, {'r': np.float64(0.7), 's': np.float64(0.8), 'th': 15.0, 't': 0.0})
+  (1, 'b', {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0}, {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0})
+  (2, 'a', {'r': np.float64(0.75), 's': np.float64(0.8), 'th': 21.0, 't': 0.0}, {'r': np.float64(0.7), 's': np.float64(0.8), 'th': 15.0, 't': 0.0})
+  (2, 'b', {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0}, {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0})
+  (3, 'a', {'r': np.float64(0.75), 's': np.float64(0.8), 'th': 21.0, 't': 0.0}, {'r': np.float64(0.7), 's': np.float64(0.8), 'th': 15.0, 't': 0.0})
+  (3, 'b', {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0}, {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0})
+  (4, 'a', {'r': np.float64(0.75), 's': np.float64(0.7), 'th': 21.0, 't': 0.0}, {'r': np.float64(0.7), 's': np.float64(0.8), 'th': 15.0, 't': 0.0})
+  (4, 'b', {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0}, {'m': np.float64(0.05), 's': np.float64(0.9), 't': 0.0})
+
+== time / energy on completed segments (held-out log(obs/pred))
+  time   all       n  39235  RMSE log ratio: cap 0.104  constant 0.104  model 0.091   median ratio obs 0.999 model 1.000  |err|>10%: cap 0.090 model 0.082
+  time   env       n   6393  RMSE log ratio: cap 0.100  constant 0.100  model 0.087   median ratio obs 0.999 model 0.995  |err|>10%: cap 0.089 model 0.079
+  time   pred_ok   n  19076  RMSE log ratio: cap 0.105  constant 0.105  model 0.091   median ratio obs 0.999 model 0.997  |err|>10%: cap 0.083 model 0.076
+  time   trac>0.75 n    801  RMSE log ratio: cap 0.214  constant 0.214  model 0.169   median ratio obs 1.057 model 1.102  |err|>10%: cap 0.421 model 0.427
+  time   stall>0.5 n    419  RMSE log ratio: cap 0.412  constant 0.412  model 0.351   median ratio obs 1.013 model 1.056  |err|>10%: cap 0.425 model 0.437
+  energy all       n  39235  RMSE log ratio: cap 0.337  constant 0.323  model 0.233   median ratio obs 1.039 model 1.105  |err|>10%: cap 0.339 model 0.402
+  energy env       n   6393  RMSE log ratio: cap 0.330  constant 0.316  model 0.241   median ratio obs 1.037 model 1.096  |err|>10%: cap 0.323 model 0.419
+  energy pred_ok   n  19076  RMSE log ratio: cap 0.295  constant 0.284  model 0.222   median ratio obs 1.022 model 1.068  |err|>10%: cap 0.254 model 0.363
+  energy trac>0.75 n    801  RMSE log ratio: cap 0.325  constant 0.298  model 0.229   median ratio obs 1.204 model 1.196  |err|>10%: cap 0.697 model 0.571
+  energy stall>0.5 n    419  RMSE log ratio: cap 0.419  constant 0.415  model 0.392   median ratio obs 1.020 model 1.135  |err|>10%: cap 0.554 model 0.726
+
+== latch break per segment (obs_latch_u > 1), multi-base bodies (single bases have no mated face)
+  [all] base rate 0.617
+  latch_gam (P hold)         n  65820  AUC 0.964  Brier 0.0688  logloss 0.234  ECE 0.010  agree 0.906  accept 0.394  fail|acc 0.134  kept 0.892
+  latch_faces (P hold)       n  65820  AUC 0.869  Brier 0.1167  logloss 0.370  ECE 0.029  agree 0.848  accept 0.502  fail|acc 0.270  kept 0.957
+  [env] base rate 0.385
+  latch_gam (P hold)         n   7767  AUC 0.951  Brier 0.0787  logloss 0.264  ECE 0.014  agree 0.892  accept 0.659  fail|acc 0.115  kept 0.948
+  latch_faces (P hold)       n   7767  AUC 0.809  Brier 0.1261  logloss 0.413  ECE 0.023  agree 0.848  accept 0.740  fail|acc 0.187  kept 0.978
+
+latch break rate by pred_face_u_brake (multi-base):  bin  n  break   | obs_latch_u / pred_face_u_brake median (p90)
+  (0.00, 0.10]   15383  0.157   | 8.57 (70658.80)
+  (0.10, 0.20]    4266  0.222   | 2.70 (13.01)
+  (0.20, 0.30]    1798  0.294   | 1.97 (9.94)
+  (0.30, 0.40]    1663  0.302   | 1.62 (7.40)
+  (0.40, 0.50]    1659  0.335   | 1.42 (5.72)
+  (0.50, 0.60]    1645  0.378   | 1.37 (4.87)
+  (0.60, 0.70]    1665  0.401   | 1.26 (4.48)
+  (0.70, 0.80]    1541  0.469   | 1.26 (4.47)
+  (0.80, 0.90]    1640  0.524   | 1.22 (4.10)
+  (0.90, 1.00]    1758  0.627   | 1.26 (3.90)
+  (1.00, 1.15]    2312  0.827   | 1.23 (3.71)
+  (1.15, 1.50]    3857  0.957   | 1.18 (3.28)
+  (1.50, 2.00]    4497  0.989   | 1.13 (2.84)
+  (2.00, 50.00]   22136  0.978   | 1.01 (1.70)
+  FACE_LOAD_FRAC candidates: frac  agreement(faces_ok vs hold)  accepted  break|accepted  hold kept
+    0.30  0.825  0.326  0.181  0.697
+    0.40  0.835  0.351  0.190  0.743
+    0.50  0.843  0.376  0.200  0.787
+    0.60  0.849  0.401  0.211  0.828
+    0.70  0.854  0.427  0.222  0.867
+    0.80  0.856  0.450  0.235  0.900
+    0.90  0.855  0.475  0.250  0.931
+    1.00  0.848  0.502  0.270  0.957
+    1.15  0.825  0.537  0.307  0.973
+
+latch utilisation levels per segment (multi-base): u >= 1 rating exceeded, >= 3 dynamic capacity (ATI 3x), >= 10 failure range (ATI 10-12x)
+  [all] n 65820  share u>=1 0.617  >=3 0.307  >=10 0.0303   peak u quantiles 50/75/90/95/99/99.9 %: 1.58 3.60 6.27 8.40 14.26 26.83  max 96.4
+    completed segments: >=1 0.600 >=3 0.295 >=10 0.0265;  terminally failed: >=1 0.638 >=3 0.320 >=10 0.0349
+  [env] n 7767  share u>=1 0.385  >=3 0.136  >=10 0.0044   peak u quantiles 50/75/90/95/99/99.9 %: 0.68 1.72 3.69 5.27 8.58 14.20  max 28.5
+    completed segments: >=1 0.374 >=3 0.141 >=10 0.0034;  terminally failed: >=1 0.413 >=3 0.125 >=10 0.0067
+  by planned pred_face_u_brake (all multi-base): bin  n  P(u>=1)  P(u>=3)  P(u>=10)
+    (0.00, 0.25]   20567  0.175  0.026  0.0010
+    (0.25, 0.50]    4202  0.320  0.079  0.0079
+    (0.50, 0.80]    4851  0.415  0.100  0.0093
+    (0.80, 1.00]    3398  0.578  0.138  0.0127
+    (1.00, 1.50]    6169  0.909  0.174  0.0135
+    (1.50, 3.00]   11082  0.993  0.326  0.0181
+    (3.00, 50.00]   15551  0.971  0.880  0.1009
+  working limit FACE_LOAD_FRAC (planned u <= frac) vs outcome level: frac  accepted  P(u>=1|acc)  P(u>=3|acc)  P(u>=10|acc)
+    0.50  0.376  0.200  0.035  0.0021
+    0.80  0.450  0.235  0.045  0.0033
+    1.00  0.502  0.270  0.055  0.0043
+    1.50  0.595  0.371  0.074  0.0057
+    2.00  0.664  0.434  0.091  0.0072
+    3.00  0.764  0.508  0.129  0.0085
+
+== combined P(success incl. latch hold) vs pred_ok on y_ok (term & no latch break), held-out
+  p_ok gam [all]             n  75007  AUC 0.964  Brier 0.0620  logloss 0.207  ECE 0.015  agree 0.916  accept 0.222  fail|acc 0.158  kept 0.793
+  term*hold [all]            n  75007  AUC 0.977  Brier 0.0496  logloss 0.166  ECE 0.014  agree 0.933  accept 0.237  fail|acc 0.143  kept 0.860
+  pred_ok [all]              n  75007  AUC 0.899  Brier 0.1120  logloss 1.547  ECE 0.112  agree 0.888  accept 0.311  fail|acc 0.301  kept 0.921
+  p_ok gam [env]             n   9455  AUC 0.946  Brier 0.0888  logloss 0.293  ECE 0.018  agree 0.881  accept 0.463  fail|acc 0.133  kept 0.875
+  term*hold [env]            n   9455  AUC 0.957  Brier 0.0786  logloss 0.261  ECE 0.015  agree 0.894  accept 0.476  fail|acc 0.129  kept 0.904
+  pred_ok [env]              n   9455  AUC 0.853  Brier 0.1521  logloss 2.101  ECE 0.152  agree 0.848  accept 0.526  fail|acc 0.209  kept 0.908
+
+== what the cap layer gets wrong (pred drive-ok, climbs and flat)
+  success by nominal traction ratio (cap, nominal tread) vs by the ratio at the drawn tread mu (surface + unit offset, mean over bases):
+    (0.00, 0.50]  nominal n 16170 success 0.970   at drawn mu n 12272 success 0.984
+    (0.50, 0.75]  nominal n  7401 success 0.751   at drawn mu n  5725 success 0.940
+    (0.75, 0.85]  nominal n  2361 success 0.255   at drawn mu n  2198 success 0.890
+    (0.85, 1.00]  nominal n  3112 success 0.054   at drawn mu n  2598 success 0.750
+    (1.00, 1.10]  nominal n     0 success nan   at drawn mu n  1475 success 0.292
+    (1.10, 1.25]  nominal n     0 success nan   at drawn mu n  1763 success 0.079
+    (1.25, 10.00]  nominal n     0 success nan   at drawn mu n  2999 success 0.023
+  stalls on predicted-ok climbs: 6791; with the drawn tread mu 0.820 of them have traction ratio > 1 (wheels cannot hold the grade at all), 0.889 > 0.9
+  climbs with ratio <= 0.9 at the drawn mu: n 17813, success 0.949 (start-up transients / load transfer are a small residual)
+    ... of which with a worn gearmotor (tau factor < 0.8): n 13527, success 0.958
+  drawn tread offset (absolute, harness): mean -0.124, 5-95 % -0.209..-0.039; relative to the surface mu it is a 50% loss at mu 0.25 and 21% at mu 0.6
+  pred drive-ok climbs 5-12 deg, success by surface mu:
+    mu [0.25, 0.30) n  1094 success 0.276  mean nominal ratio 0.74
+    mu [0.30, 0.40) n  2327 success 0.556  mean nominal ratio 0.62
+    mu [0.40, 0.50) n  2225 success 0.888  mean nominal ratio 0.47
+    mu [0.50, 0.65) n  3317 success 0.964  mean nominal ratio 0.37
+    mu [0.65, 0.75) n  2253 success 0.966  mean nominal ratio 0.30
+
+== fitted GAM (all data) feature effects on log-odds of success: value at quantiles 5/25/50/75/95 %
+  trac_acc       (-) x    0.122    0.281    0.588    0.923    1.484  effect    0.16    0.16    0.00   -1.40   -3.01
+  mu_margin      (+) x   -0.160    0.034    0.202    0.362    0.569  effect   -4.63   -2.22    0.00    0.08    0.08
+  stall_acc      (-) x    0.033    0.080    0.147    0.271    0.632  effect    0.00    0.00    0.00   -0.04   -0.42
+  cont           (-) x   -0.620    0.086    0.328    0.760    1.975  effect    0.04    0.01    0.00   -0.02   -0.25
+  v_ratio        (free) x    0.225    0.480    0.782    0.997    5.000  effect   -0.82   -0.46    0.00    0.02   -0.63
+  tip            (+) x    0.006    0.057    0.088    0.105    0.254  effect   -1.40   -0.11    0.00    0.00    0.13
+  tip_brake      (+) x   -0.005    0.051    0.083    0.105    0.251  effect   -1.05   -0.07    0.00    0.31    1.00
+  gap            (-) x    0.000    0.000    0.000    0.193    0.515  effect    0.00    0.00    0.00   -0.09   -0.89
+  gap_ok         (+) x    0.000    0.000    1.000    1.000    1.000  effect   -3.03   -3.03    0.00    0.00    0.00
+  gap_len        (-) x    0.000    0.000    0.000    0.216    0.946  effect    0.00    0.00    0.00   -1.03   -4.24
+  slope          (free) x  -14.967    0.000    5.305   13.075   18.647  effect   -0.10    0.13    0.00   -0.64   -0.87
+  mu             (free) x    0.275    0.373    0.495    0.621    0.724  effect   -0.18   -0.15    0.00    0.10   -0.07
+  n_bases        (free) x    1.000    3.000    4.000    6.000    8.000  effect   -1.30   -0.04    0.00    0.13    0.07
+  payload_frac   (free) x    0.000    0.334    0.561    0.698    0.854  effect   -0.06   -0.10    0.00   -0.05   -0.75
+  com_z          (-) x    0.071    0.121    0.179    0.250    0.336  effect    0.15    0.15    0.00   -0.23   -0.42
+  coalition      (free) x    0.000    0.000    0.000    0.000    1.000  effect    0.00    0.00    0.00    0.00   -0.09
+  share_117      (free) x    0.000    0.000    0.000    0.000    1.000  effect    0.00    0.00    0.00    0.00   -0.24
+  share_435      (free) x    0.000    0.000    0.000    0.000    1.000  effect    0.00    0.00    0.00    0.00   -0.01
+  len_x          (free) x    0.300    0.398    0.833    1.200    2.100  effect    0.59    0.41    0.00    0.12    0.19
+  len_y          (free) x    0.300    0.300    0.600    1.022    2.100  effect    0.86    0.86    0.00   -0.19    0.11
+  n_att          (free) x    0.000    0.000    0.000    1.000    3.000  effect    0.00    0.00    0.00    0.10    0.23
+
+== deployed model on dev-mission terrain (executor rows; v = the executor speed): P(complete) under wear None (nominal model) / harness / faults; cap verdict in brackets
+  1 Bm312                dry +0: 0.99/0.99/0.99 [ok]; dusty +8: 0.98/0.99/0.99 [ok]; dusty +12: 0.76/0.88/0.97 [ok]; dusty +15: 0.15/0.09/0.78 [ok]; dusty -12: 0.84/0.93/0.98 [ok]; wet +5: 0.83/0.87/0.99 [ok]; wet +8: 0.11/0.06/0.90 [ok]; wet +12: 0.01/0.00/0.01 [no]; wet -8: 0.08/0.05/0.87 [no]
+  2 Bm312                dry +0: 0.99/1.00/1.00 [ok]; dusty +8: 0.99/0.99/0.99 [ok]; dusty +12: 0.86/0.92/0.98 [ok]; dusty +15: 0.26/0.14/0.86 [ok]; dusty -12: 0.91/0.96/0.99 [ok]; wet +5: 0.89/0.91/0.99 [ok]; wet +8: 0.19/0.10/0.94 [ok]; wet +12: 0.02/0.00/0.02 [no]; wet -8: 0.15/0.07/0.92 [no]
+  4 mixed                dry +0: 0.99/1.00/1.00 [ok]; dusty +8: 0.99/0.99/0.99 [ok]; dusty +12: 0.87/0.93/0.98 [ok]; dusty +15: 0.27/0.15/0.87 [ok]; dusty -12: 0.92/0.96/0.99 [ok]; wet +5: 0.90/0.92/0.99 [ok]; wet +8: 0.19/0.10/0.94 [ok]; wet +12: 0.02/0.00/0.02 [no]; wet -8: 0.15/0.08/0.92 [no]
+  4 Bm312 + 40 kg crate  dry +0: 0.99/1.00/1.00 [no]; dusty +8: 0.99/0.99/0.99 [no]; dusty +12: 0.85/0.92/0.98 [no]; dusty +15: 0.23/0.13/0.84 [no]; dusty -12: 0.91/0.96/0.99 [no]; wet +5: 0.89/0.92/0.99 [no]; wet +8: 0.18/0.10/0.94 [no]; wet +12: 0.02/0.00/0.02 [no]; wet -8: 0.14/0.08/0.92 [no]
+
+model d3db96d946cd saved to results/learn/feasibility_model.json (208 s)

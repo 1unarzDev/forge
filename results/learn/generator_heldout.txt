@@ -1,0 +1,51 @@
+test tasks: 87; E sizes by kind: move 5673, rigid 5673, reach 10773, inspect 2070, tow 5673, grasp 2070, drag 5042
+
+full       (in-distribution reference; 57600 train rows, 2651 s train, 99 us/design scored)
+  rho model 0.507 ridge 0.411 | subset rho model 0.507 ridge 0.411
+  regret@1: model 0.073  ridge 0.397  random 0.828
+  regret@8: model 0.034  ridge 0.282  random 0.745
+  regret@32: model 0.021  ridge 0.218  random 0.671
+  rows/blocks (executor today, its whole space verified): regret 0.119; E-optimum outside rows/blocks in 0.22 of tasks
+
+beyond E (full model; pool + beam 32 x 8 iters over the 8-base inventory, 3285 model scores and 8 capability checks per task, 1.4 s/task):
+  best verified / E-optimum: mean 0.964, median 1.000, > 1.001 in 0.00 of tasks, infeasible in 0.02; rows/blocks up to 8 bases / E-optimum: mean 0.881
+  chosen sizes: mean 1.41; families {'row': 83, 'other': 2}
+
+shape-rb   (trained on rows/blocks only; subset = other shapes; 57600 train rows, 4116 s train, 105 us/design scored)
+  rho model 0.467 ridge 0.366 | subset rho model 0.361 ridge 0.402
+  regret@1: model 0.025  ridge 0.597  random 0.828
+  regret@8: model 0.013  ridge 0.459  random 0.745
+  regret@32: model 0.013  ridge 0.378  random 0.671
+  rows/blocks (executor today, its whole space verified): regret 0.119; E-optimum outside rows/blocks in 0.22 of tasks
+  within subset: regret@1 model 0.040 ridge 0.223; @8 model 0.039 ridge 0.210; optimum in subset 0.03
+
+shape-le3  (trained on <= 3 cells; subset = 4-5 cells; 30301 train rows, 2556 s train, 103 us/design scored)
+  rho model 0.398 ridge 0.317 | subset rho model 0.330 ridge 0.329
+  regret@1: model 0.152  ridge 0.584  random 0.828
+  regret@8: model 0.126  ridge 0.458  random 0.745
+  regret@32: model 0.055  ridge 0.372  random 0.671
+  rows/blocks (executor today, its whole space verified): regret 0.119; E-optimum outside rows/blocks in 0.22 of tasks
+  within subset: regret@1 model 0.076 ridge 0.269; @8 model 0.064 ridge 0.245; optimum in subset 0.05
+
+type-117   (Bm117 never seen; subset = designs containing it; 57600 train rows, 4095 s train, 83 us/design scored)
+  rho model 0.540 ridge 0.407 | subset rho model 0.422 ridge 0.115
+  regret@1: model 0.078  ridge 0.597  random 0.828
+  regret@8: model 0.030  ridge 0.436  random 0.745
+  regret@32: model 0.019  ridge 0.367  random 0.671
+  rows/blocks (executor today, its whole space verified): regret 0.119; E-optimum outside rows/blocks in 0.22 of tasks
+  within subset: regret@1 model 0.084 ridge 0.617; @8 model 0.026 ridge 0.367; optimum in subset 0.00
+
+type-big   (Bbig (conventional big wheel) never seen; subset = designs containing it; 57600 train rows, 4427 s train, 40 us/design scored)
+  rho model 0.373 ridge 0.376 | subset rho model 0.404 ridge 0.433
+  regret@1: model 0.163  ridge 0.677  random 0.828
+  regret@8: model 0.068  ridge 0.452  random 0.745
+  regret@32: model 0.068  ridge 0.352  random 0.671
+  rows/blocks (executor today, its whole space verified): regret 0.119; E-optimum outside rows/blocks in 0.22 of tasks
+  within subset: regret@1 model 0.155 ridge 0.563; @8 model 0.086 ridge 0.335; optimum in subset 1.00
+
+kind-manip (grasp and drag tasks never seen in training; metrics on grasp / drag test tasks only; 45888 train rows, 2740 s train, 144 us/design scored)
+  rho model 0.503 ridge 0.399 | subset rho model 0.503 ridge 0.399
+  regret@1: model 0.345  ridge 0.750  random 0.742
+  regret@8: model 0.170  ridge 0.125  random 0.573
+  regret@32: model 0.154  ridge 0.125  random 0.463
+  rows/blocks (executor today, its whole space verified): regret 0.233; E-optimum outside rows/blocks in 0.50 of tasks

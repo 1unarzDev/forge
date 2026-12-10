@@ -1,0 +1,259 @@
+{
+ "_source": "results/dist/tuneM (0e442f00, 48 missions, budget 1056, sampled layer); 50/100 bases transferred (plan)",
+ "auction8": {
+  "greedy": {
+   "lam": 0.02879,
+   "premerge": true
+  },
+  "ssi": {
+   "partition": [
+    4,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lam": 0.01,
+   "order": "weak",
+   "kit": "spread"
+  },
+  "rssi": "ssi",
+  "auction": {
+   "lam": 0.02,
+   "tiers": 2,
+   "premerge": false
+  }
+ },
+ "auction20": {
+  "greedy": {
+   "lam": 0.02879,
+   "premerge": true
+  },
+  "ssi": {
+   "partition": [
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lam": 0.01,
+   "order": "weak",
+   "kit": "spread"
+  },
+  "rssi": "ssi",
+  "auction": {
+   "lam": 0.02,
+   "tiers": 2,
+   "premerge": false
+  }
+ },
+ "auction50": {
+  "greedy": {
+   "lam": 0.02879,
+   "premerge": true
+  },
+  "ssi": {
+   "partition": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lam": 0.01,
+   "order": "weak",
+   "kit": "spread"
+  },
+  "rssi": "ssi",
+  "auction": {
+   "lam": 0.02,
+   "tiers": 2,
+   "premerge": false
+  }
+ },
+ "auction100": {
+  "greedy": {
+   "lam": 0.02879,
+   "premerge": true
+  },
+  "ssi": {
+   "partition": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lam": 0.01,
+   "order": "weak",
+   "kit": "spread"
+  },
+  "rssi": "ssi",
+  "auction": {
+   "lam": 0.02,
+   "tiers": 2,
+   "premerge": false
+  }
+ },
+ "baselines8": {
+  "itags": {
+   "partition": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "alpha": 0.5,
+   "order": "weak",
+   "kit": "spread"
+  },
+  "price-sm": {
+   "lam": 0.01,
+   "kappa": 10.0,
+   "extended": false,
+   "eager": true,
+   "premerge": true
+  },
+  "random-sm": {
+   "n_max": 2,
+   "mode": "option",
+   "eager": true
+  },
+  "menu": {
+   "partition": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": "weak",
+   "kit": "spread"
+  }
+ }
+}

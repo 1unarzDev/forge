@@ -1,0 +1,227 @@
+scenario,metric,crane,mujoco,unit,note
+s1 dry forward,pose_rmse_pos,0.325736,,mm,"root position RMSE, CRANE vs MuJoCo"
+s1 dry forward,pose_rmse_ang,0.0398704,,deg,root orientation RMSE
+s1 dry forward,final_pos_err,0.360565,,mm,after 2.0 s command + 0.5 s braking
+s1 dry forward,final_ang_err,0.00658589,,deg,
+s1 dry forward,disp_x,398.489,398.142,mm,net displacement
+s1 dry forward,disp_y,5.14659e-16,-1.57037e-05,mm,
+s1 dry forward,yaw,9.62371e-17,-6.5481e-06,deg,net heading change
+s1 dry forward,steady_speed,199.247,199.087,mm/s,slope over the last 1 s of command (commanded 200 mm/s or 1 rad/s)
+s1 dry forward,t90,40,40,ms,command step -> 90 % of steady speed (traction-limited)
+s1 dry forward,wheel_load_static,7.52918,7.52918,N,mean wheel normal force at rest
+s1 dry forward,wheel_load_rmse_raw,0.835032,,N,per-wheel normal force RMSE during the command (MuJoCo: summed over its rollers)
+s1 dry forward,wheel_load_rmse_50ms,0.358354,,N,same after a 50 ms moving average (removes MuJoCo roller hand-over spikes)
+s1 dry strafe,pose_rmse_pos,2.58042,,mm,"root position RMSE, CRANE vs MuJoCo"
+s1 dry strafe,pose_rmse_ang,0.038983,,deg,root orientation RMSE
+s1 dry strafe,final_pos_err,3.66202,,mm,after 2.0 s command + 0.5 s braking
+s1 dry strafe,final_ang_err,0.0420198,,deg,
+s1 dry strafe,disp_x,-1.66973e-15,3.35705e-12,mm,net displacement
+s1 dry strafe,disp_y,390.172,386.512,mm,
+s1 dry strafe,yaw,-6.61243e-16,1.18633e-12,deg,net heading change
+s1 dry strafe,steady_speed,195.093,193.491,mm/s,slope over the last 1 s of command (commanded 200 mm/s or 1 rad/s)
+s1 dry strafe,t90,40,40,ms,command step -> 90 % of steady speed (traction-limited)
+s1 dry strafe,wheel_load_static,7.52918,7.52918,N,mean wheel normal force at rest
+s1 dry strafe,wheel_load_rmse_raw,1.05739,,N,per-wheel normal force RMSE during the command (MuJoCo: summed over its rollers)
+s1 dry strafe,wheel_load_rmse_50ms,0.630654,,N,same after a 50 ms moving average (removes MuJoCo roller hand-over spikes)
+s1 dry rotate,pose_rmse_pos,0.134661,,mm,"root position RMSE, CRANE vs MuJoCo"
+s1 dry rotate,pose_rmse_ang,0.528206,,deg,root orientation RMSE
+s1 dry rotate,final_pos_err,0.0869503,,mm,after 2.0 s command + 0.5 s braking
+s1 dry rotate,final_ang_err,0.973331,,deg,
+s1 dry rotate,disp_x,-1.18172e-15,2.84241e-14,mm,net displacement
+s1 dry rotate,disp_y,-5.64733e-16,5.07056e-14,mm,
+s1 dry rotate,yaw,113.068,112.095,deg,net heading change
+s1 dry rotate,steady_speed,0.986708,0.974762,rad/s,slope over the last 1 s of command (commanded 200 mm/s or 1 rad/s)
+s1 dry rotate,t90,20,10,ms,command step -> 90 % of steady speed (traction-limited)
+s1 dry rotate,wheel_load_static,7.52918,7.52918,N,mean wheel normal force at rest
+s1 dry rotate,wheel_load_rmse_raw,2.59246,,N,per-wheel normal force RMSE during the command (MuJoCo: summed over its rollers)
+s1 dry rotate,wheel_load_rmse_50ms,1.99665,,N,same after a 50 ms moving average (removes MuJoCo roller hand-over spikes)
+s1 dry push,breakaway_force_x,17.8947,17.6316,N,"wheels held (servo gain WHEEL_KV_HOLD), ramped push; static estimate mu W cos(45 deg) = 17.04 N"
+s1 wet forward,pose_rmse_pos,0.295991,,mm,"root position RMSE, CRANE vs MuJoCo"
+s1 wet forward,pose_rmse_ang,0.0249004,,deg,root orientation RMSE
+s1 wet forward,final_pos_err,0.56512,,mm,after 2.0 s command + 0.5 s braking
+s1 wet forward,final_ang_err,0.00826818,,deg,
+s1 wet forward,disp_x,398.493,397.938,mm,net displacement
+s1 wet forward,disp_y,-1.95492e-15,8.93143e-13,mm,
+s1 wet forward,yaw,-2.91651e-16,1.10045e-12,deg,net heading change
+s1 wet forward,steady_speed,199.247,199.083,mm/s,slope over the last 1 s of command (commanded 200 mm/s or 1 rad/s)
+s1 wet forward,t90,70,70,ms,command step -> 90 % of steady speed (traction-limited)
+s1 wet forward,wheel_load_static,7.52918,7.52918,N,mean wheel normal force at rest
+s1 wet forward,wheel_load_rmse_raw,0.911622,,N,per-wheel normal force RMSE during the command (MuJoCo: summed over its rollers)
+s1 wet forward,wheel_load_rmse_50ms,0.428705,,N,same after a 50 ms moving average (removes MuJoCo roller hand-over spikes)
+s1 wet strafe,pose_rmse_pos,2.27256,,mm,"root position RMSE, CRANE vs MuJoCo"
+s1 wet strafe,pose_rmse_ang,0.0262524,,deg,root orientation RMSE
+s1 wet strafe,final_pos_err,3.52864,,mm,after 2.0 s command + 0.5 s braking
+s1 wet strafe,final_ang_err,0.0270424,,deg,
+s1 wet strafe,disp_x,3.95975e-16,2.06209e-14,mm,net displacement
+s1 wet strafe,disp_y,390.141,386.614,mm,
+s1 wet strafe,yaw,-8.01119e-16,-1.65735e-15,deg,net heading change
+s1 wet strafe,steady_speed,195.093,193.474,mm/s,slope over the last 1 s of command (commanded 200 mm/s or 1 rad/s)
+s1 wet strafe,t90,70,70,ms,command step -> 90 % of steady speed (traction-limited)
+s1 wet strafe,wheel_load_static,7.52918,7.52918,N,mean wheel normal force at rest
+s1 wet strafe,wheel_load_rmse_raw,1.14387,,N,per-wheel normal force RMSE during the command (MuJoCo: summed over its rollers)
+s1 wet strafe,wheel_load_rmse_50ms,0.689107,,N,same after a 50 ms moving average (removes MuJoCo roller hand-over spikes)
+s1 wet rotate,pose_rmse_pos,0.111632,,mm,"root position RMSE, CRANE vs MuJoCo"
+s1 wet rotate,pose_rmse_ang,0.741421,,deg,root orientation RMSE
+s1 wet rotate,final_pos_err,0.0851014,,mm,after 2.0 s command + 0.5 s braking
+s1 wet rotate,final_ang_err,1.08376,,deg,
+s1 wet rotate,disp_x,3.70115e-16,-6.15494e-12,mm,net displacement
+s1 wet rotate,disp_y,-2.01507e-15,3.1426e-11,mm,
+s1 wet rotate,yaw,113.068,111.985,deg,net heading change
+s1 wet rotate,steady_speed,0.986708,0.976169,rad/s,slope over the last 1 s of command (commanded 200 mm/s or 1 rad/s)
+s1 wet rotate,t90,30,30,ms,command step -> 90 % of steady speed (traction-limited)
+s1 wet rotate,wheel_load_static,7.52918,7.52918,N,mean wheel normal force at rest
+s1 wet rotate,wheel_load_rmse_raw,1.93184,,N,per-wheel normal force RMSE during the command (MuJoCo: summed over its rollers)
+s1 wet rotate,wheel_load_rmse_50ms,1.47341,,N,same after a 50 ms moving average (removes MuJoCo roller hand-over spikes)
+s1 wet push,breakaway_force_x,9.5614,9.64912,N,"wheels held (servo gain WHEEL_KV_HOLD), ramped push; static estimate mu W cos(45 deg) = 8.52 N"
+s2 pair forward,pose_rmse_pos,0.212911,,mm,"group root position RMSE, CRANE vs MuJoCo"
+s2 pair forward,pose_rmse_ang,0.0359084,,deg,
+s2 pair forward,final_pos_err,0.190036,,mm,
+s2 pair forward,final_ang_err,0.0159648,,deg,
+s2 pair forward,steady_speed,199.247,199.268,mm/s,commanded 200
+s2 pair forward,share_B_static,0.5,0.5,-,share of the weight on B's wheels at rest
+s2 pair forward,wheel_load_static_max_dev,6.21725e-15,0.694277,N,max deviation of a wheel load from W/8 at rest
+s2 pair forward,wheel_load_rmse_50ms,0.912841,,N,"8 wheels, 50 ms moving average"
+s2 pair forward,face_u_peak,1.48311e-14,0.00883914,-,peak utilisation F/720+M/25+T/15 on the 30 ms low-passed face load
+s2 pair forward,face_shear_peak,1.40456e-12,0.000239204,N,
+s2 pair forward,face_bending_peak,1.29754e-13,0.220078,N m,
+s2 pair forward,face_torsion_peak,1.43143e-13,2.62097e-05,N m,
+s2 pair forward,face_force_rmse,0.0194411,,N,"RMSE of the low-passed face force vector, CRANE vs MuJoCo sensor"
+s2 pair forward,face_moment_rmse,0.198125,,N m,
+s2 pair strafe,pose_rmse_pos,2.1217,,mm,"group root position RMSE, CRANE vs MuJoCo"
+s2 pair strafe,pose_rmse_ang,0.00993768,,deg,
+s2 pair strafe,final_pos_err,2.00832,,mm,
+s2 pair strafe,final_ang_err,0.00867733,,deg,
+s2 pair strafe,steady_speed,195.093,194.224,mm/s,commanded 200
+s2 pair strafe,share_B_static,0.5,0.5,-,share of the weight on B's wheels at rest
+s2 pair strafe,wheel_load_static_max_dev,6.21725e-15,0.694277,N,max deviation of a wheel load from W/8 at rest
+s2 pair strafe,wheel_load_rmse_50ms,1.01909,,N,"8 wheels, 50 ms moving average"
+s2 pair strafe,face_u_peak,0.0156084,0.03078,-,peak utilisation F/720+M/25+T/15 on the 30 ms low-passed face load
+s2 pair strafe,face_shear_peak,6.24337,5.96583,N,
+s2 pair strafe,face_bending_peak,0.348279,0.645562,N m,
+s2 pair strafe,face_torsion_peak,2.33718e-14,4.44918e-13,N m,
+s2 pair strafe,face_force_rmse,2.24938,,N,"RMSE of the low-passed face force vector, CRANE vs MuJoCo sensor"
+s2 pair strafe,face_moment_rmse,0.248444,,N m,
+s2 pair rotate,pose_rmse_pos,1.02691,,mm,"group root position RMSE, CRANE vs MuJoCo"
+s2 pair rotate,pose_rmse_ang,0.271991,,deg,
+s2 pair rotate,final_pos_err,1.79082,,mm,
+s2 pair rotate,final_ang_err,0.349045,,deg,
+s2 pair rotate,steady_speed,0.990207,0.985958,rad/s,commanded 1
+s2 pair rotate,centre_drift,0.172921,1.4143,mm,drift of the pair centre over the run (ideal 0)
+s2 pair rotate,share_B_static,0.5,0.5,-,share of the weight on B's wheels at rest
+s2 pair rotate,wheel_load_static_max_dev,6.21725e-15,0.694277,N,max deviation of a wheel load from W/8 at rest
+s2 pair rotate,wheel_load_rmse_50ms,3.61019,,N,"8 wheels, 50 ms moving average"
+s2 pair rotate,face_u_peak,0.011962,0.112882,-,peak utilisation F/720+M/25+T/15 on the 30 ms low-passed face load
+s2 pair rotate,face_shear_peak,4.41885,2.71153,N,
+s2 pair rotate,face_bending_peak,0.0228845,1.41002,N m,
+s2 pair rotate,face_torsion_peak,0.177531,0.954317,N m,
+s2 pair rotate,face_force_rmse,2.75714,,N,"RMSE of the low-passed face force vector, CRANE vs MuJoCo sensor"
+s2 pair rotate,face_moment_rmse,0.661947,,N m,
+s2 merge 2 modules,recompile_time,432.09,7815.13,us,"CRANE group compile (Python); + state transfer 1235 us. MuJoCo: MJCF build + MjModel.from_xml_string (rollers included, nv 86)"
+s2 merge 4 modules,recompile_time,839.568,9938.71,us,"CRANE group compile (Python); + state transfer 2465 us. MuJoCo: MJCF build + MjModel.from_xml_string (rollers included, nv 166)"
+s2 merge 8 modules,recompile_time,1819.15,31501.3,us,"CRANE group compile (Python); + state transfer 5739 us. MuJoCo: MJCF build + MjModel.from_xml_string (rollers included, nv 326)"
+s2 merge 16 modules,recompile_time,3543.69,50148.9,us,"CRANE group compile (Python); + state transfer 10658 us. MuJoCo: MJCF build + MjModel.from_xml_string (rollers included, nv 646)"
+s2 merge 32 modules,recompile_time,16131,198044,us,"CRANE group compile (Python); + state transfer 512759 us. MuJoCo: MJCF build + MjModel.from_xml_string (rollers included, nv 1286)"
+s3 stack,lifter_force_raise,34.2369,34.2369,N,mean actuator force while raising; static (U + rod) g = 34.24 N
+s3 stack,lift_final,100.769,100.219,mm,lifter extension at the end of the raise (stroke 100 mm)
+s3 stack,U_pos_rmse_raise,0.441291,,mm,"stacked module position RMSE, CRANE vs MuJoCo"
+s3 stack,base_pos_rmse_raise,0.349919,,mm,base (root) position RMSE
+s3 stack,liftoff_angle,9.54,9.88,deg,"rear wheels unloaded (< 1 % W); static prediction 10.21 deg (CoM x 0.0 mm, z 333.2 mm, front contact x 60 mm)"
+s3 stack,tip_angle,10.46,10.94,deg,base tilt > 3 deg (ramp 1 deg/s)
+s3 stack,liftoff_angle_static,10.208,10.208,deg,"atan((x_front - x_com) / z_com), same mass properties"
+s3 box-on-box,box_normal_force_15deg,18.9422,18.9452,N,box-on-base normal force at 15 deg; static m g cos(15 deg) = 18.95 N
+s3 box-on-box,slide_angle,26.83,26.93,deg,box slides 5 mm on the base; static atan(mu_box) = 26.57 deg
+s4 arm hold,shoulder_torque,-8.96029,-9.03426,N m,actuator torque after 2 s; statics -9.149 (CRANE pose) / -9.035 (MuJoCo pose) N m
+s4 arm hold,shoulder_angle_err,1.27977,1.29444,deg,servo sag under the payload (PD gains ARM_KP / ARM_KV)
+s4 arm hold,elbow_torque,-5.26352,-5.29977,N m,actuator torque after 2 s; statics -5.323 (CRANE pose) / -5.300 (MuJoCo pose) N m
+s4 arm hold,elbow_angle_err,2.51027,2.53085,deg,servo sag under the payload (PD gains ARM_KP / ARM_KV)
+s4 arm hold,payload_pos_err,5.27391,,mm,"payload position, CRANE vs MuJoCo"
+s4 arm lift,payload_rmse,5.05224,,mm,payload path RMSE over the lift
+s4 arm lift,payload_rise,178.257,179.899,mm,payload height gained
+s4 arm lift,shoulder_torque_rmse,0.609015,,N m,"peak |tau| CRANE 10.80, MuJoCo 10.59"
+s4 arm lift,elbow_torque_rmse,0.143653,,N m,"peak |tau| CRANE 7.80, MuJoCo 8.01"
+s4 arm tip,liftoff_shoulder_angle,32.1701,33.6992,deg,A's inner wheels unloaded; static prediction 35.27 deg (CoM over the outer wheel line y = 0.070 m)
+s4 arm tip,tip_shoulder_angle,35.2151,37.3275,deg,"base tilt > 2 deg; sweep 0.1 rad/s, elbow straight, 2 kg payload"
+s4 arm tip,tip_shoulder_angle_static,35.2656,35.2656,deg,statics on the compiled mass properties
+s5 dock dx=0mm dpsi=0deg,outcome,2,2,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets inside the zone"
+s5 dock dx=0mm dpsi=0deg,time_to_seat,96,96,ms,capture -> weld
+s5 dock dx=0mm dpsi=0deg,lateral_at_capture,4.7782e-16,0.0308107,mm,
+s5 dock dx=0mm dpsi=0deg,final_rel_pos_err,2.54941e-15,0.000461236,mm,B relative to A vs the nominal mated pose at the end
+s5 dock dx=0mm dpsi=0deg,merge_recompile,1440.83,,us,CRANE compile of the merged group + state transfer at the weld
+s5 dock dx=3mm dpsi=0deg,outcome,2,2,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets inside the zone"
+s5 dock dx=3mm dpsi=0deg,time_to_seat,98,98,ms,capture -> weld
+s5 dock dx=3mm dpsi=0deg,lateral_at_capture,3,3.00016,mm,
+s5 dock dx=3mm dpsi=0deg,final_rel_pos_err,2.78729e-14,0.00048617,mm,B relative to A vs the nominal mated pose at the end
+s5 dock dx=3mm dpsi=0deg,merge_recompile,1822.02,,us,CRANE compile of the merged group + state transfer at the weld
+s5 dock dx=0mm dpsi=3deg,outcome,2,2,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets inside the zone"
+s5 dock dx=0mm dpsi=3deg,time_to_seat,312,312,ms,capture -> weld
+s5 dock dx=0mm dpsi=3deg,lateral_at_capture,1.25965,1.25953,mm,
+s5 dock dx=0mm dpsi=3deg,final_rel_pos_err,2.3455e-15,0.000516768,mm,B relative to A vs the nominal mated pose at the end
+s5 dock dx=0mm dpsi=3deg,merge_recompile,2013.54,,us,CRANE compile of the merged group + state transfer at the weld
+s5 dock dx=3mm dpsi=3deg,outcome,2,2,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets inside the zone"
+s5 dock dx=3mm dpsi=3deg,time_to_seat,322,342,ms,capture -> weld
+s5 dock dx=3mm dpsi=3deg,lateral_at_capture,1.74035,1.74111,mm,
+s5 dock dx=3mm dpsi=3deg,final_rel_pos_err,2.78539e-14,0.000506308,mm,B relative to A vs the nominal mated pose at the end
+s5 dock dx=3mm dpsi=3deg,merge_recompile,1740.54,,us,CRANE compile of the merged group + state transfer at the weld
+s5 dock dx=4.5mm dpsi=4.5deg,outcome,2,2,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets inside the zone"
+s5 dock dx=4.5mm dpsi=4.5deg,time_to_seat,516,362,ms,capture -> weld
+s5 dock dx=4.5mm dpsi=4.5deg,lateral_at_capture,2.60854,2.60945,mm,
+s5 dock dx=4.5mm dpsi=4.5deg,final_rel_pos_err,2.46363e-15,0.000810327,mm,B relative to A vs the nominal mated pose at the end
+s5 dock dx=4.5mm dpsi=4.5deg,merge_recompile,2518.8,,us,CRANE compile of the merged group + state transfer at the weld
+s5 dock dx=7mm dpsi=0deg,outcome,0,0,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets outside the zone"
+s5 dock dx=7mm dpsi=0deg,time_to_seat,,,ms,capture -> weld
+s5 dock dx=7mm dpsi=0deg,lateral_at_capture,,,mm,
+s5 dock dx=7mm dpsi=0deg,final_rel_pos_err,7.05447,7.00533,mm,B relative to A vs the nominal mated pose at the end
+s5 dock dx=0mm dpsi=7deg,outcome,0,0,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets outside the zone"
+s5 dock dx=0mm dpsi=7deg,time_to_seat,,,ms,capture -> weld
+s5 dock dx=0mm dpsi=7deg,lateral_at_capture,,,mm,
+s5 dock dx=0mm dpsi=7deg,final_rel_pos_err,8.61507,8.55093,mm,B relative to A vs the nominal mated pose at the end
+s5 dock dx=6mm dpsi=6deg,outcome,0,0,code,"2 seated, 1 captured not seated, 0 no capture, -1 failed; start offsets outside the zone"
+s5 dock dx=6mm dpsi=6deg,time_to_seat,,,ms,capture -> weld
+s5 dock dx=6mm dpsi=6deg,lateral_at_capture,,,mm,
+s5 dock dx=6mm dpsi=6deg,final_rel_pos_err,13.3962,13.3335,mm,B relative to A vs the nominal mated pose at the end
+sens k=10000,static_sink,0.752917,,mm,one module at rest (MuJoCo twin sinks 0.4 mm at its solref/solimp)
+sens k=10000,forward_speed,198.494,,mm/s,command 200
+sens k=10000,box_slide_angle,26.68,,deg,static atan(mu) 26.57
+sens k=10000,stack_liftoff_angle,8.82,,deg,s3b set-up; see s3 stack liftoff_angle_static
+sens k=20000,static_sink,0.376459,,mm,one module at rest (MuJoCo twin sinks 0.4 mm at its solref/solimp)
+sens k=20000,forward_speed,199.247,,mm/s,command 200
+sens k=20000,box_slide_angle,26.82,,deg,static atan(mu) 26.57
+sens k=20000,stack_liftoff_angle,9.54,,deg,s3b set-up; see s3 stack liftoff_angle_static
+sens k=50000,static_sink,0.150583,,mm,one module at rest (MuJoCo twin sinks 0.4 mm at its solref/solimp)
+sens k=50000,forward_speed,199.699,,mm/s,command 200
+sens k=50000,box_slide_angle,26.92,,deg,static atan(mu) 26.57
+sens k=50000,stack_liftoff_angle,9.96,,deg,s3b set-up; see s3 stack liftoff_angle_static
+sens k=100000,static_sink,0.0752918,,mm,one module at rest (MuJoCo twin sinks 0.4 mm at its solref/solimp)
+sens k=100000,forward_speed,199.849,,mm/s,command 200
+sens k=100000,box_slide_angle,26.94,,deg,static atan(mu) 26.57
+sens k=100000,stack_liftoff_angle,10.1,,deg,s3b set-up; see s3 stack liftoff_angle_static
+sens eps=1e-05,static_sink,0.376459,,mm,one module at rest (MuJoCo twin sinks 0.4 mm at its solref/solimp)
+sens eps=1e-05,forward_speed,199.247,,mm/s,command 200
+sens eps=1e-05,box_slide_angle,26.94,,deg,static atan(mu) 26.57
+sens eps=1e-05,stack_liftoff_angle,9.54,,deg,s3b set-up; see s3 stack liftoff_angle_static
+sens eps=0.0001,static_sink,0.376459,,mm,one module at rest (MuJoCo twin sinks 0.4 mm at its solref/solimp)
+sens eps=0.0001,forward_speed,199.247,,mm/s,command 200
+sens eps=0.0001,box_slide_angle,26.82,,deg,static atan(mu) 26.57
+sens eps=0.0001,stack_liftoff_angle,9.54,,deg,s3b set-up; see s3 stack liftoff_angle_static
+sens eps=0.001,static_sink,0.376459,,mm,one module at rest (MuJoCo twin sinks 0.4 mm at its solref/solimp)
+sens eps=0.001,forward_speed,199.247,,mm/s,command 200
+sens eps=0.001,box_slide_angle,20.72,,deg,static atan(mu) 26.57
+sens eps=0.001,stack_liftoff_angle,9.54,,deg,s3b set-up; see s3 stack liftoff_angle_static
+speed s1 single M-base,steps_per_s_E1,102377,30119.2,env-steps/s,"CPU; CRANE 8 numba threads (nv 10); MuJoCo rollout 1 thread(s), roller twin (nv 46); load avg 41 on 20 cores"
+speed s1 single M-base,steps_per_s_E1_gpu,,4192.93,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 12 constraint rows / world"
+speed s1 single M-base,steps_per_s_E1000,468114,158220,env-steps/s,"CPU; CRANE 8 numba threads (nv 10); MuJoCo rollout 8 thread(s), roller twin (nv 46); load avg 41 on 20 cores"
+speed s1 single M-base,steps_per_s_E1000_gpu,,1.9555e+06,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 12 constraint rows / world"
+speed s1 single M-base,steps_per_s_E10000,478696,140389,env-steps/s,"CPU; CRANE 8 numba threads (nv 10); MuJoCo rollout 8 thread(s), roller twin (nv 46); load avg 41 on 20 cores"
+speed s1 single M-base,steps_per_s_E10000_gpu,,3.07956e+06,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 12 constraint rows / world"
+speed s2 merged pair,steps_per_s_E1,57342.6,18516.4,env-steps/s,"CPU; CRANE 8 numba threads (nv 14); MuJoCo rollout 1 thread(s), roller twin (nv 86); load avg 41 on 20 cores"
+speed s2 merged pair,steps_per_s_E1_gpu,,3097.58,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 24 constraint rows / world"
+speed s2 merged pair,steps_per_s_E1000,206598,80288.6,env-steps/s,"CPU; CRANE 8 numba threads (nv 14); MuJoCo rollout 8 thread(s), roller twin (nv 86); load avg 41 on 20 cores"
+speed s2 merged pair,steps_per_s_E1000_gpu,,1.12443e+06,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 24 constraint rows / world"
+speed s2 merged pair,steps_per_s_E10000,152089,73558.7,env-steps/s,"CPU; CRANE 8 numba threads (nv 14); MuJoCo rollout 8 thread(s), roller twin (nv 86); load avg 41 on 20 cores"
+speed s2 merged pair,steps_per_s_E10000_gpu,,1.25753e+06,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 24 constraint rows / world"
+speed s4 pair + arm,steps_per_s_E1,48712.8,19302.3,env-steps/s,"CPU; CRANE 8 numba threads (nv 16); MuJoCo rollout 1 thread(s), roller twin (nv 88); load avg 41 on 20 cores"
+speed s4 pair + arm,steps_per_s_E1_gpu,,2908.66,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 27 constraint rows / world"
+speed s4 pair + arm,steps_per_s_E1000,144062,54693.9,env-steps/s,"CPU; CRANE 8 numba threads (nv 16); MuJoCo rollout 8 thread(s), roller twin (nv 88); load avg 41 on 20 cores"
+speed s4 pair + arm,steps_per_s_E1000_gpu,,1.12329e+06,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 39 constraint rows / world"
+speed s4 pair + arm,steps_per_s_E10000,124978,69207.1,env-steps/s,"CPU; CRANE 8 numba threads (nv 16); MuJoCo rollout 8 thread(s), roller twin (nv 88); load avg 41 on 20 cores"
+speed s4 pair + arm,steps_per_s_E10000_gpu,,1.35993e+06,env-steps/s,"MuJoCo Warp, RTX 4070 Ti SUPER, CUDA graph; max 36 constraint rows / world"

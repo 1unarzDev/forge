@@ -1,0 +1,47 @@
+
+== tip-over measures vs observed tipping (lead request; Papadopoulos & Rey 1996)
+[all reached] n 75007, tipped 3315 (4.420%)
+  measure        AUC    held-out @Youden thr (tuned per fold): thr(median)  flagged  TPR    FPR    precision
+  dist_static   0.961       0.0225  0.097  0.871  0.061  0.399
+  angle_static  0.966       0.0966  0.106  0.884  0.070  0.370
+  alpha_static  0.954      41.3423  0.094  0.861  0.058  0.405
+  beta_static   0.959       1.2302  0.099  0.877  0.063  0.393
+  dist_brake    0.960       0.0215  0.117  0.887  0.081  0.336
+  angle_brake   0.963       0.0927  0.125  0.897  0.090  0.316
+  alpha_brake   0.954      37.3368  0.112  0.879  0.076  0.347
+  beta_brake    0.959       1.1227  0.122  0.894  0.086  0.324
+  current TIP_MARGIN 0.02 m on dist_brake: flagged 0.112  TPR 0.882  FPR 0.077  precision 0.346
+  at the current rule's flag share 0.112: dist_brake TPR 0.882 (thr 0.0200); angle_brake TPR 0.887 (thr 0.0753); alpha_brake TPR 0.880 (thr 38.1631); beta_brake TPR 0.884 (thr 0.8366)
+[no gap] n 46577, tipped 1988 (4.268%)
+  measure        AUC    held-out @Youden thr (tuned per fold): thr(median)  flagged  TPR    FPR    precision
+  dist_static   0.977       0.0205  0.092  0.916  0.055  0.427
+  angle_static  0.981       0.0894  0.098  0.918  0.061  0.400
+  alpha_static  0.973      39.8472  0.092  0.910  0.055  0.423
+  beta_static   0.976       1.0365  0.095  0.923  0.058  0.415
+  dist_brake    0.974       0.0208  0.119  0.931  0.083  0.334
+  angle_brake   0.977       0.0809  0.123  0.937  0.087  0.324
+  alpha_brake   0.971      28.7684  0.101  0.911  0.065  0.385
+  beta_brake    0.974       0.7302  0.112  0.922  0.076  0.351
+  current TIP_MARGIN 0.02 m on dist_brake: flagged 0.116  TPR 0.929  FPR 0.080  precision 0.341
+  at the current rule's flag share 0.116: dist_brake TPR 0.929 (thr 0.0200); angle_brake TPR 0.930 (thr 0.0755); alpha_brake TPR 0.925 (thr 38.3921); beta_brake TPR 0.928 (thr 0.8419)
+[mission envelope] n 9455, tipped 280 (2.961%)
+  measure        AUC    held-out @Youden thr (tuned per fold): thr(median)  flagged  TPR    FPR    precision
+  dist_static   0.977       0.0326  0.093  0.921  0.068  0.292
+  angle_static  0.983       0.1618  0.123  0.946  0.098  0.228
+  alpha_static  0.966      46.0231  0.071  0.882  0.047  0.365
+  beta_static   0.975       2.0208  0.081  0.893  0.056  0.327
+  dist_brake    0.978       0.0330  0.109  0.936  0.084  0.254
+  angle_brake   0.982       0.1621  0.134  0.968  0.109  0.214
+  alpha_brake   0.969      40.3533  0.071  0.868  0.046  0.364
+  beta_brake    0.977       1.1969  0.079  0.900  0.054  0.337
+  current TIP_MARGIN 0.02 m on dist_brake: flagged 0.063  TPR 0.857  FPR 0.039  precision 0.401
+  at the current rule's flag share 0.063: dist_brake TPR 0.857 (thr 0.0200); angle_brake TPR 0.861 (thr 0.0783); alpha_brake TPR 0.864 (thr 34.0681); beta_brake TPR 0.871 (thr 0.7698)
+  tips with dist_brake >= TIP_MARGIN (statics say safe): 392 of 3315; tip rate by |slope - prev_slope| and gap:
+    transition [0, 2) deg, no gap: n   8291 tip 0.0004
+    transition [0, 2) deg, gap   : n   5099 tip 0.0120
+    transition [2, 8) deg, no gap: n  11137 tip 0.0016
+    transition [2, 8) deg, gap   : n   7002 tip 0.0106
+    transition [8, 15) deg, no gap: n  11957 tip 0.0059
+    transition [8, 15) deg, gap   : n   7441 tip 0.0097
+    transition [15, 41) deg, no gap: n   9786 tip 0.0051
+    transition [15, 41) deg, gap   : n   5856 tip 0.0073

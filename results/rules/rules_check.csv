@@ -1,0 +1,1694 @@
+rule,case,closed_form,numeric,agree
+R1,n=2 P=0.0 th=0,1.0,1.0,True
+R1,n=2 P=0.0 th=8,1.0,1.0,True
+R1,n=2 P=5.0 th=0,1.0,1.0,True
+R1,n=2 P=5.0 th=8,1.0,1.0,True
+R1,n=2 P=15.0 th=0,1.0,1.0,True
+R1,n=2 P=15.0 th=8,1.0,1.0,True
+R1,n=3 P=0.0 th=0,1.0,1.0,True
+R1,n=3 P=0.0 th=8,1.0,1.0,True
+R1,n=3 P=5.0 th=0,1.0,1.0,True
+R1,n=3 P=5.0 th=8,1.0,1.0,True
+R1,n=3 P=15.0 th=0,1.0,1.0,True
+R1,n=3 P=15.0 th=8,1.0,1.0,True
+R1,n=4 P=0.0 th=0,1.0,1.0,True
+R1,n=4 P=0.0 th=8,1.0,1.0,True
+R1,n=4 P=5.0 th=0,1.0,1.0,True
+R1,n=4 P=5.0 th=8,1.0,1.0,True
+R1,n=4 P=15.0 th=0,1.0,1.0,True
+R1,n=4 P=15.0 th=8,1.0,1.0,True
+R2,mu=0.31 n=1,12.36,12.35,True
+R2,mu=0.31 n=2,12.36,12.35,True
+R2,mu=0.31 n=4,12.36,12.35,True
+R2,mu=0.45 n=1,17.65,17.65,True
+R2,mu=0.45 n=2,17.65,17.65,True
+R2,mu=0.45 n=4,17.65,17.65,True
+R2,mu=0.6 n=1,22.99,22.95,True
+R2,mu=0.6 n=2,22.99,22.95,True
+R2,mu=0.6 n=4,22.99,22.95,True
+R2,mu=0.75 n=1,27.94,27.9,True
+R2,mu=0.75 n=2,27.94,27.9,True
+R2,mu=0.75 n=4,27.94,27.9,True
+R3,P=10.0 th=5,1,1,True
+R3,P=10.0 th=10,1,1,True
+R3,P=10.0 th=15,2,2,True
+R3,P=20.0 th=5,1,1,True
+R3,P=20.0 th=10,2,2,True
+R3,P=20.0 th=15,3,3,True
+R3,P=30.0 th=5,1,1,True
+R3,P=30.0 th=10,2,2,True
+R3,P=30.0 th=15,4,4,True
+R3,P=50.0 th=5,2,2,True
+R3,P=50.0 th=10,4,4,True
+R3,P=50.0 th=15,6,6,True
+R4,n=1 P=20.0 th=0,1.545,1.545,True
+R4,n=1 P=20.0 th=8,1.2373,1.2373,True
+R4,n=1 P=40.0 th=0,1.4777,1.4777,True
+R4,n=1 P=40.0 th=8,0.9368,0.9368,True
+R4,n=2 P=20.0 th=0,1.5786,1.5786,True
+R4,n=2 P=20.0 th=8,1.3876,1.3876,True
+R4,n=2 P=40.0 th=0,1.545,1.545,True
+R4,n=2 P=40.0 th=8,1.2373,1.2373,True
+R4,n=3 P=20.0 th=0,1.5898,1.5898,True
+R4,n=3 P=20.0 th=8,1.4376,1.4376,True
+R4,n=3 P=40.0 th=0,1.5674,1.5674,True
+R4,n=3 P=40.0 th=8,1.3375,1.3375,True
+R6,n=1,0.07,0.07,True
+R6,n=2,0.28,0.28,True
+R6,n=3,0.37,0.372,True
+R6,n=4,0.58,0.58,True
+R6,n=5,0.67,0.67,True
+R6,n=6,0.88,0.884,True
+R7,1 wide th=0,1.668,1.668,True
+R7,1 wide th=5,0.613,0.613,True
+R7,1 wide th=10,0.373,0.373,True
+R7,2 wide th=0,4.611,4.611,True
+R7,2 wide th=5,1.695,1.695,True
+R7,2 wide th=10,1.03,1.03,True
+R8,n=2 centre P=10.0 th=0 a=+0.5,0.0086,0.0086,True
+R8,n=2 centre P=10.0 th=0 a=-0.5,0.0086,0.0086,True
+R8,n=2 centre P=10.0 th=5 a=+0.5,0.0234,0.0234,True
+R8,n=2 centre P=10.0 th=5 a=-0.5,0.0061,0.0061,True
+R8,n=2 centre P=10.0 th=10 a=+0.5,0.0381,0.0381,True
+R8,n=2 centre P=10.0 th=10 a=-0.5,0.0208,0.0208,True
+R8,n=2 centre P=10.0 th=15 a=+0.5,0.0526,0.0526,True
+R8,n=2 centre P=10.0 th=15 a=-0.5,0.0353,0.0353,True
+R8,n=2 centre P=30.0 th=0 a=+0.5,0.021,0.021,True
+R8,n=2 centre P=30.0 th=0 a=-0.5,0.021,0.021,True
+R8,n=2 centre P=30.0 th=5 a=+0.5,0.0568,0.0568,True
+R8,n=2 centre P=30.0 th=5 a=-0.5,0.0149,0.0149,True
+R8,n=2 centre P=30.0 th=10 a=+0.5,0.0923,0.0923,True
+R8,n=2 centre P=30.0 th=10 a=-0.5,0.0504,0.0504,True
+R8,n=2 centre P=30.0 th=15 a=+0.5,0.1274,0.1274,True
+R8,n=2 centre P=30.0 th=15 a=-0.5,0.0854,0.0854,True
+R8,n=2 centre P=60.0 th=0 a=+0.5,0.0394,0.0394,True
+R8,n=2 centre P=60.0 th=0 a=-0.5,0.0394,0.0394,True
+R8,n=2 centre P=60.0 th=5 a=+0.5,0.1068,0.1068,True
+R8,n=2 centre P=60.0 th=5 a=-0.5,0.028,0.028,True
+R8,n=2 centre P=60.0 th=10 a=+0.5,0.1737,0.1737,True
+R8,n=2 centre P=60.0 th=10 a=-0.5,0.0949,0.0949,True
+R8,n=2 centre P=60.0 th=15 a=+0.5,0.2395,0.2395,True
+R8,n=2 centre P=60.0 th=15 a=-0.5,0.1607,0.1607,True
+R8,n=2 end P=10.0 th=0 a=+0.5,0.049,0.049,True
+R8,n=2 end P=10.0 th=0 a=-0.5,0.0317,0.0317,True
+R8,n=2 end P=10.0 th=5 a=+0.5,0.0636,0.0636,True
+R8,n=2 end P=10.0 th=5 a=-0.5,0.0463,0.0463,True
+R8,n=2 end P=10.0 th=10 a=+0.5,0.0778,0.0778,True
+R8,n=2 end P=10.0 th=10 a=-0.5,0.0605,0.0605,True
+R8,n=2 end P=10.0 th=15 a=+0.5,0.0972,0.0972,True
+R8,n=2 end P=10.0 th=15 a=-0.5,0.0742,0.0742,True
+R8,n=2 end P=30.0 th=0 a=+0.5,0.1419,0.1419,True
+R8,n=2 end P=30.0 th=0 a=-0.5,0.1,0.1,True
+R8,n=2 end P=30.0 th=5 a=+0.5,0.1773,0.1773,True
+R8,n=2 end P=30.0 th=5 a=-0.5,0.1354,0.1354,True
+R8,n=2 end P=30.0 th=10 a=+0.5,0.2115,0.2115,True
+R8,n=2 end P=30.0 th=10 a=-0.5,0.1696,0.1696,True
+R8,n=2 end P=30.0 th=15 a=+0.5,0.2917,0.2917,True
+R8,n=2 end P=30.0 th=15 a=-0.5,0.2023,0.2023,True
+R8,n=2 end P=60.0 th=0 a=+0.5,0.2814,0.2814,True
+R8,n=2 end P=60.0 th=5 a=+0.5,0.3478,0.3478,True
+R8,n=2 end P=60.0 th=5 a=-0.5,0.269,0.269,True
+R8,n=2 end P=60.0 th=10 a=+0.5,0.4231,0.4231,True
+R8,n=2 end P=60.0 th=10 a=-0.5,0.3331,0.3331,True
+R8,n=2 end P=60.0 th=15 a=+0.5,0.5835,0.5835,True
+R8,n=2 end P=60.0 th=15 a=-0.5,0.3944,0.3944,True
+R8,P_max n=2 centre th=10,364.778,364.778,True
+R8,P_max n=2 end th=10,141.821,141.821,True
+R8,n=3 centre P=10.0 th=0 a=+0.5,0.2019,0.2019,True
+R8,n=3 centre P=10.0 th=0 a=-0.5,0.2019,0.2019,True
+R8,n=3 centre P=10.0 th=5 a=+0.5,0.2109,0.2109,True
+R8,n=3 centre P=10.0 th=5 a=-0.5,0.1995,0.1995,True
+R8,n=3 centre P=10.0 th=10 a=+0.5,0.2183,0.2183,True
+R8,n=3 centre P=10.0 th=10 a=-0.5,0.2069,0.2069,True
+R8,n=3 centre P=10.0 th=15 a=+0.5,0.2241,0.2241,True
+R8,n=3 centre P=10.0 th=15 a=-0.5,0.2127,0.2127,True
+R8,n=3 centre P=30.0 th=0 a=+0.5,0.6094,0.6094,True
+R8,n=3 centre P=30.0 th=0 a=-0.5,0.6094,0.6094,True
+R8,n=3 centre P=30.0 th=5 a=+0.5,0.6428,0.6428,True
+R8,n=3 centre P=30.0 th=5 a=-0.5,0.6011,0.6011,True
+R8,n=3 centre P=30.0 th=10 a=+0.5,0.6714,0.6714,True
+R8,n=3 centre P=30.0 th=10 a=-0.5,0.6298,0.6298,True
+R8,n=3 centre P=30.0 th=15 a=+0.5,0.6951,0.6951,True
+R8,n=3 centre P=30.0 th=15 a=-0.5,0.6535,0.6535,True
+R8,n=3 centre P=60.0 th=0 a=+0.5,1.2207,1.2207,True
+R8,n=3 centre P=60.0 th=0 a=-0.5,1.2207,1.2207,True
+R8,n=3 centre P=60.0 th=5 a=+0.5,1.2907,1.2907,True
+R8,n=3 centre P=60.0 th=5 a=-0.5,1.2036,1.2036,True
+R8,n=3 centre P=60.0 th=10 a=+0.5,1.3511,1.3511,True
+R8,n=3 centre P=60.0 th=10 a=-0.5,1.2641,1.2641,True
+R8,n=3 centre P=60.0 th=15 a=+0.5,1.4017,1.4017,True
+R8,n=3 centre P=60.0 th=15 a=-0.5,1.3146,1.3146,True
+R8,n=3 end P=10.0 th=0 a=+0.5,0.1076,0.1076,True
+R8,n=3 end P=10.0 th=0 a=-0.5,0.1213,0.1213,True
+R8,n=3 end P=10.0 th=5 a=+0.5,0.0975,0.0975,True
+R8,n=3 end P=10.0 th=5 a=-0.5,0.1089,0.1089,True
+R8,n=3 end P=10.0 th=10 a=+0.5,0.0866,0.0866,True
+R8,n=3 end P=10.0 th=10 a=-0.5,0.0979,0.0979,True
+R8,n=3 end P=10.0 th=15 a=+0.5,0.0957,0.0957,True
+R8,n=3 end P=10.0 th=15 a=-0.5,0.0863,0.0863,True
+R8,n=3 end P=30.0 th=0 a=+0.5,0.3192,0.3192,True
+R8,n=3 end P=30.0 th=5 a=+0.5,0.2823,0.2823,True
+R8,n=3 end P=30.0 th=10 a=+0.5,0.2431,0.2431,True
+R8,n=3 end P=30.0 th=10 a=-0.5,0.2847,0.2847,True
+R8,n=3 end P=30.0 th=15 a=+0.5,0.2585,0.2585,True
+R8,n=3 end P=30.0 th=15 a=-0.5,0.2435,0.2435,True
+R8,n=3 end P=60.0 th=15 a=+0.5,0.5027,0.5027,True
+R8,P_max n=3 centre th=0,49.168,49.168,True
+R8,P_max n=3 centre th=10,44.502,44.502,True
+R8,n=4 centre P=10.0 th=0 a=+0.5,0.2943,0.2943,True
+R8,n=4 centre P=10.0 th=0 a=-0.5,0.2943,0.2943,True
+R8,n=4 centre P=10.0 th=5 a=+0.5,0.2932,0.2932,True
+R8,n=4 centre P=10.0 th=5 a=-0.5,0.2932,0.2932,True
+R8,n=4 centre P=10.0 th=10 a=+0.5,0.2898,0.2898,True
+R8,n=4 centre P=10.0 th=10 a=-0.5,0.2898,0.2898,True
+R8,n=4 centre P=10.0 th=15 a=+0.5,0.2843,0.2843,True
+R8,n=4 centre P=10.0 th=15 a=-0.5,0.2843,0.2843,True
+R8,n=4 centre P=30.0 th=0 a=+0.5,0.8829,0.8829,True
+R8,n=4 centre P=30.0 th=0 a=-0.5,0.8829,0.8829,True
+R8,n=4 centre P=30.0 th=5 a=+0.5,0.8795,0.8795,True
+R8,n=4 centre P=30.0 th=5 a=-0.5,0.8795,0.8795,True
+R8,n=4 centre P=30.0 th=10 a=+0.5,0.8695,0.8695,True
+R8,n=4 centre P=30.0 th=10 a=-0.5,0.8695,0.8695,True
+R8,n=4 centre P=30.0 th=15 a=+0.5,0.8528,0.8528,True
+R8,n=4 centre P=30.0 th=15 a=-0.5,0.8528,0.8528,True
+R8,n=4 centre P=60.0 th=0 a=+0.5,1.7658,1.7658,True
+R8,n=4 centre P=60.0 th=0 a=-0.5,1.7658,1.7658,True
+R8,n=4 centre P=60.0 th=5 a=+0.5,1.7591,1.7591,True
+R8,n=4 centre P=60.0 th=5 a=-0.5,1.7591,1.7591,True
+R8,n=4 centre P=60.0 th=10 a=+0.5,1.739,1.739,True
+R8,n=4 centre P=60.0 th=10 a=-0.5,1.739,1.739,True
+R8,n=4 centre P=60.0 th=15 a=+0.5,1.7056,1.7056,True
+R8,n=4 centre P=60.0 th=15 a=-0.5,1.7056,1.7056,True
+R8,n=4 end P=10.0 th=0 a=+0.5,0.2783,0.2783,True
+R8,n=4 end P=10.0 th=0 a=-0.5,0.3138,0.3138,True
+R8,n=4 end P=10.0 th=5 a=+0.5,0.2498,0.2498,True
+R8,n=4 end P=10.0 th=5 a=-0.5,0.2818,0.2818,True
+R8,n=4 end P=10.0 th=10 a=+0.5,0.2193,0.2193,True
+R8,n=4 end P=10.0 th=10 a=-0.5,0.2513,0.2513,True
+R8,n=4 end P=10.0 th=15 a=+0.5,0.187,0.187,True
+R8,n=4 end P=10.0 th=15 a=-0.5,0.219,0.219,True
+R8,n=4 end P=30.0 th=5 a=+0.5,0.7495,0.7495,True
+R8,n=4 end P=30.0 th=10 a=+0.5,0.658,0.658,True
+R8,n=4 end P=30.0 th=15 a=+0.5,0.5611,0.5611,True
+R8,n=4 end P=30.0 th=15 a=-0.5,0.6571,0.6571,True
+R8,P_max n=4 centre th=0,33.979,33.979,True
+R8,P_max n=4 centre th=10,34.503,34.503,True
+R8,n=5 centre P=10.0 th=0 a=+0.5,0.4795,0.4795,True
+R8,n=5 centre P=10.0 th=0 a=-0.5,0.4795,0.4795,True
+R8,n=5 centre P=10.0 th=5 a=+0.5,0.4925,0.4925,True
+R8,n=5 centre P=10.0 th=5 a=-0.5,0.4752,0.4752,True
+R8,n=5 centre P=10.0 th=10 a=+0.5,0.5017,0.5017,True
+R8,n=5 centre P=10.0 th=10 a=-0.5,0.4845,0.4845,True
+R8,n=5 centre P=10.0 th=15 a=+0.5,0.5072,0.5072,True
+R8,n=5 centre P=10.0 th=15 a=-0.5,0.49,0.49,True
+R8,n=5 centre P=30.0 th=0 a=+0.5,1.4427,1.4427,True
+R8,n=5 centre P=30.0 th=0 a=-0.5,1.4427,1.4427,True
+R8,n=5 centre P=30.0 th=5 a=+0.5,1.4888,1.4888,True
+R8,n=5 centre P=30.0 th=5 a=-0.5,1.4286,1.4286,True
+R8,n=5 centre P=30.0 th=10 a=+0.5,1.5237,1.5237,True
+R8,n=5 centre P=30.0 th=10 a=-0.5,1.4636,1.4636,True
+R8,n=5 centre P=30.0 th=15 a=+0.5,1.5473,1.5473,True
+R8,n=5 centre P=30.0 th=15 a=-0.5,1.4872,1.4872,True
+R8,n=5 centre P=60.0 th=0 a=+0.5,2.8875,2.8875,True
+R8,n=5 centre P=60.0 th=0 a=-0.5,2.8875,2.8875,True
+R8,n=5 centre P=60.0 th=5 a=+0.5,2.9832,2.9832,True
+R8,n=5 centre P=60.0 th=5 a=-0.5,2.8587,2.8587,True
+R8,n=5 centre P=60.0 th=10 a=+0.5,3.0567,3.0567,True
+R8,n=5 centre P=60.0 th=10 a=-0.5,2.9322,2.9322,True
+R8,n=5 centre P=60.0 th=15 a=+0.5,3.1074,3.1074,True
+R8,n=5 centre P=60.0 th=15 a=-0.5,2.9829,2.9829,True
+R8,n=5 end P=10.0 th=0 a=+0.5,0.4407,0.4407,True
+R8,n=5 end P=10.0 th=0 a=-0.5,0.4916,0.4916,True
+R8,n=5 end P=10.0 th=5 a=+0.5,0.399,0.399,True
+R8,n=5 end P=10.0 th=5 a=-0.5,0.4457,0.4457,True
+R8,n=5 end P=10.0 th=10 a=+0.5,0.354,0.354,True
+R8,n=5 end P=10.0 th=10 a=-0.5,0.4008,0.4008,True
+R8,n=5 end P=10.0 th=15 a=+0.5,0.3062,0.3062,True
+R8,n=5 end P=10.0 th=15 a=-0.5,0.3529,0.3529,True
+R8,n=5 end P=30.0 th=10 a=+0.5,1.0806,1.0806,True
+R8,n=5 end P=30.0 th=15 a=+0.5,0.9441,0.9441,True
+R8,n=5 end P=30.0 th=15 a=-0.5,1.076,1.076,True
+R8,P_max n=5 centre th=0,20.807,20.807,True
+R8,P_max n=5 centre th=10,19.751,19.751,True
+R8,P_max n=5 end th=0,20.385,20.385,True
+R8,P_max n=5 end th=10,24.766,24.766,True
+R8,n=6 centre P=10.0 th=0 a=+0.5,0.5886,0.5886,True
+R8,n=6 centre P=10.0 th=0 a=-0.5,0.5886,0.5886,True
+R8,n=6 centre P=10.0 th=5 a=+0.5,0.5864,0.5864,True
+R8,n=6 centre P=10.0 th=5 a=-0.5,0.5864,0.5864,True
+R8,n=6 centre P=10.0 th=10 a=+0.5,0.5797,0.5797,True
+R8,n=6 centre P=10.0 th=10 a=-0.5,0.5797,0.5797,True
+R8,n=6 centre P=10.0 th=15 a=+0.5,0.5685,0.5685,True
+R8,n=6 centre P=10.0 th=15 a=-0.5,0.5685,0.5685,True
+R8,n=6 centre P=30.0 th=0 a=+0.5,1.7658,1.7658,True
+R8,n=6 centre P=30.0 th=0 a=-0.5,1.7658,1.7658,True
+R8,n=6 centre P=30.0 th=5 a=+0.5,1.7591,1.7591,True
+R8,n=6 centre P=30.0 th=5 a=-0.5,1.7591,1.7591,True
+R8,n=6 centre P=30.0 th=10 a=+0.5,1.739,1.739,True
+R8,n=6 centre P=30.0 th=10 a=-0.5,1.739,1.739,True
+R8,n=6 centre P=30.0 th=15 a=+0.5,1.7056,1.7056,True
+R8,n=6 centre P=30.0 th=15 a=-0.5,1.7056,1.7056,True
+R8,n=6 centre P=60.0 th=0 a=+0.5,3.5316,3.5316,True
+R8,n=6 centre P=60.0 th=0 a=-0.5,3.5316,3.5316,True
+R8,n=6 centre P=60.0 th=5 a=+0.5,3.5182,3.5182,True
+R8,n=6 centre P=60.0 th=5 a=-0.5,3.5182,3.5182,True
+R8,n=6 centre P=60.0 th=10 a=+0.5,3.4779,3.4779,True
+R8,n=6 centre P=60.0 th=10 a=-0.5,3.4779,3.4779,True
+R8,n=6 centre P=60.0 th=15 a=+0.5,3.4113,3.4113,True
+R8,n=6 centre P=60.0 th=15 a=-0.5,3.4113,3.4113,True
+R8,n=6 end P=10.0 th=0 a=+0.5,0.5791,0.5791,True
+R8,n=6 end P=10.0 th=0 a=-0.5,0.6407,0.6407,True
+R8,n=6 end P=10.0 th=5 a=+0.5,0.543,0.543,True
+R8,n=6 end P=10.0 th=5 a=-0.5,0.5851,0.5851,True
+R8,n=6 end P=10.0 th=10 a=+0.5,0.5091,0.5091,True
+R8,n=6 end P=10.0 th=10 a=-0.5,0.5411,0.5411,True
+R8,n=6 end P=10.0 th=15 a=+0.5,0.4713,0.4713,True
+R8,n=6 end P=10.0 th=15 a=-0.5,0.5033,0.5033,True
+R8,n=6 end P=30.0 th=5 a=+0.5,1.629,1.629,True
+R8,n=6 end P=30.0 th=10 a=+0.5,1.5274,1.5274,True
+R8,n=6 end P=30.0 th=10 a=-0.5,1.6234,1.6234,True
+R8,n=6 end P=30.0 th=15 a=+0.5,1.4139,1.4139,True
+R8,n=6 end P=30.0 th=15 a=-0.5,1.5099,1.5099,True
+R8,P_max n=6 centre th=0,16.989,16.989,True
+R8,P_max n=6 centre th=10,17.252,17.252,True
+R8,P_max n=6 end th=0,15.643,15.643,True
+R8,P_max n=6 end th=10,18.479,18.479,True
+R9,Bm117 P=0 th=0,0.6097,0.6097,True
+R9,Bm117 P=0 th=5,0.6033,0.6033,True
+R9,Bm117 P=0 th=10,0.597,0.597,True
+R9,Bm117 P=20 th=0,0.6007,0.6007,True
+R9,Bm117 P=20 th=5,0.5749,0.5749,True
+R9,Bm117 P=20 th=10,0.5493,0.5493,True
+R9,Bm117 P=60 th=0,0.5828,0.5828,True
+R9,Bm117 P=60 th=5,0.518,0.518,True
+R9,Bm117 P=60 th=10,0.0,0.0,True
+R9,Bm312 P=0 th=0,1.0,1.0,True
+R9,Bm312 P=0 th=5,1.0,1.0,True
+R9,Bm312 P=0 th=10,1.0,1.0,True
+R9,Bm312 P=20 th=0,1.0,1.0,True
+R9,Bm312 P=20 th=5,1.0,1.0,True
+R9,Bm312 P=20 th=10,0.0,0.0,True
+R9,Bm312 P=60 th=0,1.0,1.0,True
+R9,Bm312 P=60 th=5,0.0,0.0,True
+R9,Bm312 P=60 th=10,0.0,0.0,True
+R9,Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm435 P=20 th=10,0.0,0.0,True
+R9,Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm435 P=60 th=5,0.0,0.0,True
+R9,Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm117+Bm117 P=0 th=0,0.6097,0.6097,True
+R9,Bm117+Bm117 P=0 th=5,0.6033,0.6033,True
+R9,Bm117+Bm117 P=0 th=10,0.597,0.597,True
+R9,Bm117+Bm117 P=20 th=0,0.6052,0.6052,True
+R9,Bm117+Bm117 P=20 th=5,0.5891,0.5891,True
+R9,Bm117+Bm117 P=20 th=10,0.5731,0.5731,True
+R9,Bm117+Bm117 P=60 th=0,0.5962,0.5962,True
+R9,Bm117+Bm117 P=60 th=5,0.5606,0.5606,True
+R9,Bm117+Bm117 P=60 th=10,0.5254,0.5254,True
+R9,Bm117+Bm312 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312 P=60 th=10,0.5791,0.5791,True
+R9,Bm117+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435 P=60 th=10,0.5646,0.5646,True
+R9,Bm312+Bm312 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm312 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm312 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm312 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm312 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm312 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm312 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm312 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm312 P=60 th=10,0.0,0.0,True
+R9,Bm312+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm435 P=60 th=5,0.0,0.0,True
+R9,Bm312+Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm435+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm435+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm435+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm435+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm435+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm435+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm435+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm435+Bm435 P=60 th=5,0.0,0.0,True
+R9,Bm435+Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm117+Bm117+Bm117 P=0 th=0,0.6097,0.6097,True
+R9,Bm117+Bm117+Bm117 P=0 th=5,0.6033,0.6033,True
+R9,Bm117+Bm117+Bm117 P=0 th=10,0.597,0.597,True
+R9,Bm117+Bm117+Bm117 P=20 th=0,0.6067,0.6067,True
+R9,Bm117+Bm117+Bm117 P=20 th=5,0.5938,0.5938,True
+R9,Bm117+Bm117+Bm117 P=20 th=10,0.5811,0.5811,True
+R9,Bm117+Bm117+Bm117 P=60 th=0,0.6007,0.6007,True
+R9,Bm117+Bm117+Bm117 P=60 th=5,0.5749,0.5749,True
+R9,Bm117+Bm117+Bm117 P=60 th=10,0.5493,0.5493,True
+R9,Bm117+Bm117+Bm312 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312 P=60 th=10,0.5875,0.5875,True
+R9,Bm117+Bm117+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435 P=60 th=10,0.5802,0.5802,True
+R9,Bm117+Bm312+Bm312 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435 P=60 th=10,0.6126,0.6126,True
+R9,Bm312+Bm312+Bm312 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312 P=60 th=10,0.0,0.0,True
+R9,Bm312+Bm312+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm312+Bm435+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm435+Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm435+Bm435+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=60 th=5,1.0,1.0,True
+R9,Bm435+Bm435+Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm117+Bm117+Bm117+Bm117 P=0 th=0,0.6097,0.6097,True
+R9,Bm117+Bm117+Bm117+Bm117 P=0 th=5,0.6033,0.6033,True
+R9,Bm117+Bm117+Bm117+Bm117 P=0 th=10,0.597,0.597,True
+R9,Bm117+Bm117+Bm117+Bm117 P=20 th=0,0.6074,0.6074,True
+R9,Bm117+Bm117+Bm117+Bm117 P=20 th=5,0.5962,0.5962,True
+R9,Bm117+Bm117+Bm117+Bm117 P=20 th=10,0.5851,0.5851,True
+R9,Bm117+Bm117+Bm117+Bm117 P=60 th=0,0.603,0.603,True
+R9,Bm117+Bm117+Bm117+Bm117 P=60 th=5,0.582,0.582,True
+R9,Bm117+Bm117+Bm117+Bm117 P=60 th=10,0.5612,0.5612,True
+R9,Bm117+Bm117+Bm117+Bm312 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm312 P=60 th=10,0.5905,0.5905,True
+R9,Bm117+Bm117+Bm117+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm117+Bm435 P=60 th=10,0.5857,0.5857,True
+R9,Bm117+Bm117+Bm312+Bm312 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm312 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm312+Bm435 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm117+Bm435+Bm435 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm312 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm312+Bm435 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm312+Bm435+Bm435 P=60 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=0 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=0 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=0 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=20 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=20 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=20 th=10,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=60 th=0,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=60 th=5,0.6126,0.6126,True
+R9,Bm117+Bm435+Bm435+Bm435 P=60 th=10,0.6126,0.6126,True
+R9,Bm312+Bm312+Bm312+Bm312 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm312 P=60 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm312+Bm435 P=60 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm312+Bm435+Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=60 th=5,1.0,1.0,True
+R9,Bm312+Bm435+Bm435+Bm435 P=60 th=10,0.0,0.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=0 th=0,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=0 th=5,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=0 th=10,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=20 th=0,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=20 th=5,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=20 th=10,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=60 th=0,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=60 th=5,1.0,1.0,True
+R9,Bm435+Bm435+Bm435+Bm435 P=60 th=10,0.0,0.0,True
+R9,add Bm117 to Bm117 P=10 th=0,True,True,True
+R9,add Bm117 to Bm117 P=10 th=8,True,True,True
+R9,add Bm117 to Bm117 P=40 th=0,True,True,True
+R9,add Bm117 to Bm117 P=40 th=8,True,True,True
+R9,add Bm117 to Bm117 P=80 th=0,True,True,True
+R9,add Bm435 to Bm435 P=10 th=0,True,True,True
+R9,add Bm435 to Bm435 P=10 th=8,True,True,True
+R9,add Bm435 to Bm435 P=40 th=0,True,True,True
+R9,add Bm435 to Bm435 P=80 th=0,True,True,True
+R9,add Bm312 to Bm312 P=10 th=0,True,True,True
+R9,add Bm312 to Bm312 P=10 th=8,True,True,True
+R9,add Bm312 to Bm312 P=40 th=0,True,True,True
+R9,add Bm312 to Bm312 P=80 th=0,True,True,True
+R9,add Bm117 to Bm117+Bm435 P=80 th=8,True,True,True
+R9,add Bm435 to Bm435+Bm435 P=10 th=0,True,True,True
+R9,add Bm435 to Bm435+Bm435 P=10 th=8,True,True,True
+R9,add Bm435 to Bm435+Bm435 P=40 th=0,True,True,True
+R9,add Bm435 to Bm435+Bm435 P=80 th=0,True,True,True
+R9,best add to Bm312 P=40 th=12,Bm435,Bm435,True
+R9,best add to Bm312 P=60 th=12,Bm435,Bm435,True
+R9,best add to Bm312 P=90 th=6,Bm435,Bm435,True
+R9,best add to Bm312+Bm312 P=90 th=12,Bm435,Bm435,True
+R9,best add to Bm117 P=5 th=0,Bm435,Bm435,True
+R9,best add to Bm117 P=5 th=6,Bm435,Bm435,True
+R9,best add to Bm117 P=5 th=12,Bm435,Bm435,True
+R9,best add to Bm117 P=20 th=0,Bm435,Bm435,True
+R9,best add to Bm117 P=20 th=6,Bm435,Bm435,True
+R9,best add to Bm117 P=20 th=12,Bm435,Bm435,True
+R9,best add to Bm117 P=40 th=0,Bm435,Bm435,True
+R9,best add to Bm117 P=40 th=6,Bm435,Bm435,True
+R9,best add to Bm117 P=40 th=12,Bm435,Bm435,True
+R9,best add to Bm117 P=60 th=0,Bm435,Bm435,True
+R9,best add to Bm117 P=60 th=6,Bm435,Bm435,True
+R9,best add to Bm117 P=60 th=12,Bm435,Bm435,True
+R9,best add to Bm117 P=90 th=0,Bm435,Bm435,True
+R9,best add to Bm117 P=90 th=6,Bm435,Bm435,True
+R9,best add to Bm117 P=90 th=12,Bm117,Bm117,True
+R10,traction Bbig mu=0.25 P=0 th=0,23.394,23.394,True
+R10,traction Bbig mu=0.25 P=0 th=8,23.166,23.166,True
+R10,ceiling Bbig mu=0.25 P=0,18.43,18.4,True
+R10,descent Bbig mu=0.25 P=0,15.66,15.65,True
+R10,drawbar Bbig mu=0.25 P=0,23.39,23.39,True
+R10,strafe Bbig mu=0.25 P=0 share_c=1.00,False,False,True
+R10,traction Bbig mu=0.25 P=20 th=0,88.794,88.794,True
+R10,traction Bbig mu=0.25 P=20 th=8,87.929,87.929,True
+R10,ceiling Bbig mu=0.25 P=20,18.43,18.4,True
+R10,descent Bbig mu=0.25 P=20,15.66,15.65,True
+R10,drawbar Bbig mu=0.25 P=20,59.11,59.11,True
+R10,strafe Bbig mu=0.25 P=20 share_c=1.00,False,False,True
+R10,traction Bbig mu=0.45 P=0 th=0,42.108,42.108,True
+R10,traction Bbig mu=0.45 P=0 th=8,41.699,41.699,True
+R10,ceiling Bbig mu=0.45 P=0,30.96,30.95,True
+R10,descent Bbig mu=0.45 P=0,28.46,28.45,True
+R10,drawbar Bbig mu=0.45 P=0,42.11,42.11,True
+R10,strafe Bbig mu=0.45 P=0 share_c=1.00,False,False,True
+R10,traction Bbig mu=0.45 P=20 th=0,159.828,159.828,True
+R10,traction Bbig mu=0.45 P=20 th=8,158.273,158.273,True
+R10,drawbar Bbig mu=0.45 P=20,59.11,59.11,True
+R10,strafe Bbig mu=0.45 P=20 share_c=1.00,False,False,True
+R10,traction Bbig mu=0.6 P=0 th=0,56.145,56.145,True
+R10,traction Bbig mu=0.6 P=0 th=8,55.598,55.598,True
+R10,ceiling Bbig mu=0.6 P=0,38.66,38.65,True
+R10,descent Bbig mu=0.6 P=0,36.38,36.35,True
+R10,drawbar Bbig mu=0.6 P=0,56.14,56.14,True
+R10,strafe Bbig mu=0.6 P=0 share_c=1.00,False,False,True
+R10,traction Bbig mu=0.6 P=20 th=0,213.105,213.105,True
+R10,traction Bbig mu=0.6 P=20 th=8,211.031,211.031,True
+R10,drawbar Bbig mu=0.6 P=20,59.11,59.11,True
+R10,strafe Bbig mu=0.6 P=20 share_c=1.00,False,False,True
+R10,traction Bbig+Bm312 mu=0.25 P=0 th=0,34.258,34.258,True
+R10,traction Bbig+Bm312 mu=0.25 P=0 th=8,34.549,34.549,True
+R10,ceiling Bbig+Bm312 mu=0.25 P=0,14.95,14.95,True
+R10,descent Bbig+Bm312 mu=0.25 P=0,11.27,11.25,True
+R10,drawbar Bbig+Bm312 mu=0.25 P=0,34.26,34.26,True
+R10,strafe Bbig+Bm312 mu=0.25 P=0 share_c=0.52,False,False,True
+R10,traction Bbig+Bm312 mu=0.25 P=20 th=0,84.3,84.3,True
+R10,traction Bbig+Bm312 mu=0.25 P=20 th=8,86.973,86.973,True
+R10,ceiling Bbig+Bm312 mu=0.25 P=20,15.51,15.5,True
+R10,descent Bbig+Bm312 mu=0.25 P=20,10.75,10.75,True
+R10,drawbar Bbig+Bm312 mu=0.25 P=20,84.3,84.3,True
+R10,strafe Bbig+Bm312 mu=0.25 P=20 share_c=0.51,False,False,True
+R10,traction Bbig+Bm312 mu=0.45 P=0 th=0,61.665,61.665,True
+R10,traction Bbig+Bm312 mu=0.45 P=0 th=8,62.188,62.188,True
+R10,ceiling Bbig+Bm312 mu=0.45 P=0,26.32,26.3,True
+R10,descent Bbig+Bm312 mu=0.45 P=0,21.13,21.1,True
+R10,drawbar Bbig+Bm312 mu=0.45 P=0,61.66,61.66,True
+R10,strafe Bbig+Bm312 mu=0.45 P=0 share_c=0.52,False,False,True
+R10,traction Bbig+Bm312 mu=0.45 P=20 th=0,151.74,151.74,True
+R10,traction Bbig+Bm312 mu=0.45 P=20 th=8,156.551,156.551,True
+R10,ceiling Bbig+Bm312 mu=0.45 P=20,28.13,28.1,True
+R10,descent Bbig+Bm312 mu=0.45 P=20,19.7,19.65,True
+R10,drawbar Bbig+Bm312 mu=0.45 P=20,103.26,103.26,True
+R10,strafe Bbig+Bm312 mu=0.45 P=20 share_c=0.51,False,False,True
+R10,traction Bbig+Bm312 mu=0.6 P=0 th=0,82.22,82.22,True
+R10,traction Bbig+Bm312 mu=0.6 P=0 th=8,82.917,82.917,True
+R10,ceiling Bbig+Bm312 mu=0.6 P=0,33.98,33.95,True
+R10,descent Bbig+Bm312 mu=0.6 P=0,27.46,27.45,True
+R10,drawbar Bbig+Bm312 mu=0.6 P=0,82.22,82.22,True
+R10,strafe Bbig+Bm312 mu=0.6 P=0 share_c=0.52,False,False,True
+R10,traction Bbig+Bm312 mu=0.6 P=20 th=0,202.32,202.32,True
+R10,traction Bbig+Bm312 mu=0.6 P=20 th=8,208.734,208.734,True
+R10,descent Bbig+Bm312 mu=0.6 P=20,25.28,25.25,True
+R10,drawbar Bbig+Bm312 mu=0.6 P=20,103.26,103.26,True
+R10,strafe Bbig+Bm312 mu=0.6 P=20 share_c=0.51,False,False,True
+R10,traction Bm312+Bbig mu=0.25 P=0 th=0,34.258,34.258,True
+R10,traction Bm312+Bbig mu=0.25 P=0 th=8,33.301,33.301,True
+R10,ceiling Bm312+Bbig mu=0.25 P=0,14.02,14.0,True
+R10,descent Bm312+Bbig mu=0.25 P=0,12.03,12.0,True
+R10,drawbar Bm312+Bbig mu=0.25 P=0,34.26,34.26,True
+R10,strafe Bm312+Bbig mu=0.25 P=0 share_c=0.52,False,False,True
+R10,traction Bm312+Bbig mu=0.25 P=20 th=0,84.3,84.3,True
+R10,traction Bm312+Bbig mu=0.25 P=20 th=8,79.987,79.987,True
+R10,ceiling Bm312+Bbig mu=0.25 P=20,13.39,13.35,True
+R10,descent Bm312+Bbig mu=0.25 P=20,12.46,12.45,True
+R10,drawbar Bm312+Bbig mu=0.25 P=20,84.3,84.3,True
+R10,strafe Bm312+Bbig mu=0.25 P=20 share_c=0.51,False,False,True
+R10,traction Bm312+Bbig mu=0.45 P=0 th=0,61.665,61.665,True
+R10,traction Bm312+Bbig mu=0.45 P=0 th=8,59.941,59.941,True
+R10,ceiling Bm312+Bbig mu=0.45 P=0,23.65,23.6,True
+R10,descent Bm312+Bbig mu=0.45 P=0,23.53,23.5,True
+R10,drawbar Bm312+Bbig mu=0.45 P=0,61.66,61.66,True
+R10,strafe Bm312+Bbig mu=0.45 P=0 share_c=0.52,False,False,True
+R10,traction Bm312+Bbig mu=0.45 P=20 th=0,151.74,151.74,True
+R10,traction Bm312+Bbig mu=0.45 P=20 th=8,143.976,143.976,True
+R10,ceiling Bm312+Bbig mu=0.45 P=20,22.08,22.05,True
+R10,descent Bm312+Bbig mu=0.45 P=20,25.15,25.1,True
+R10,drawbar Bm312+Bbig mu=0.45 P=20,103.26,103.26,True
+R10,strafe Bm312+Bbig mu=0.45 P=20 share_c=0.51,False,False,True
+R10,traction Bm312+Bbig mu=0.6 P=0 th=0,82.22,82.22,True
+R10,traction Bm312+Bbig mu=0.6 P=0 th=8,79.922,79.922,True
+R10,ceiling Bm312+Bbig mu=0.6 P=0,29.81,29.8,True
+R10,descent Bm312+Bbig mu=0.6 P=0,31.34,31.3,True
+R10,drawbar Bm312+Bbig mu=0.6 P=0,82.22,82.22,True
+R10,strafe Bm312+Bbig mu=0.6 P=0 share_c=0.52,False,False,True
+R10,traction Bm312+Bbig mu=0.6 P=20 th=0,202.32,202.32,True
+R10,traction Bm312+Bbig mu=0.6 P=20 th=8,191.968,191.968,True
+R10,ceiling Bm312+Bbig mu=0.6 P=20,27.47,27.45,True
+R10,drawbar Bm312+Bbig mu=0.6 P=20,103.26,103.26,True
+R10,strafe Bm312+Bbig mu=0.6 P=20 share_c=0.51,False,False,True
+R10,traction Bbig+Bm312+Bm312 mu=0.25 P=0 th=0,45.224,45.224,True
+R10,traction Bbig+Bm312+Bm312 mu=0.25 P=0 th=8,45.311,45.311,True
+R10,ceiling Bbig+Bm312+Bm312 mu=0.25 P=0,13.29,13.25,True
+R10,descent Bbig+Bm312+Bm312 mu=0.25 P=0,10.0,10.0,True
+R10,drawbar Bbig+Bm312+Bm312 mu=0.25 P=0,45.22,45.22,True
+R10,strafe Bbig+Bm312+Bm312 mu=0.25 P=0 share_c=0.35,False,False,True
+R10,traction Bbig+Bm312+Bm312 mu=0.25 P=20 th=0,90.146,90.146,True
+R10,traction Bbig+Bm312+Bm312 mu=0.25 P=20 th=8,91.601,91.601,True
+R10,ceiling Bbig+Bm312+Bm312 mu=0.25 P=20,13.53,13.5,True
+R10,descent Bbig+Bm312+Bm312 mu=0.25 P=20,9.72,9.7,True
+R10,drawbar Bbig+Bm312+Bm312 mu=0.25 P=20,90.15,90.15,True
+R10,strafe Bbig+Bm312+Bm312 mu=0.25 P=20 share_c=0.34,False,False,True
+R10,traction Bbig+Bm312+Bm312 mu=0.45 P=0 th=0,81.403,81.403,True
+R10,traction Bbig+Bm312+Bm312 mu=0.45 P=0 th=8,81.559,81.559,True
+R10,ceiling Bbig+Bm312+Bm312 mu=0.45 P=0,23.36,23.35,True
+R10,descent Bbig+Bm312+Bm312 mu=0.45 P=0,19.32,19.3,True
+R10,drawbar Bbig+Bm312+Bm312 mu=0.45 P=0,81.4,81.4,True
+R10,strafe Bbig+Bm312+Bm312 mu=0.45 P=0 share_c=0.35,False,False,True
+R10,traction Bbig+Bm312+Bm312 mu=0.45 P=20 th=0,162.263,162.263,True
+R10,traction Bbig+Bm312+Bm312 mu=0.45 P=20 th=8,164.883,164.883,True
+R10,ceiling Bbig+Bm312+Bm312 mu=0.45 P=20,24.18,24.15,True
+R10,descent Bbig+Bm312+Bm312 mu=0.45 P=20,18.52,18.5,True
+R10,drawbar Bbig+Bm312+Bm312 mu=0.45 P=20,148.1,148.1,True
+R10,strafe Bbig+Bm312+Bm312 mu=0.45 P=20 share_c=0.34,False,False,True
+R10,traction Bbig+Bm312+Bm312 mu=0.6 P=0 th=0,108.537,108.537,True
+R10,traction Bbig+Bm312+Bm312 mu=0.6 P=0 th=8,108.745,108.745,True
+R10,ceiling Bbig+Bm312+Bm312 mu=0.6 P=0,30.23,30.2,True
+R10,descent Bbig+Bm312+Bm312 mu=0.6 P=0,25.5,25.5,True
+R10,drawbar Bbig+Bm312+Bm312 mu=0.6 P=0,108.54,108.54,True
+R10,strafe Bbig+Bm312+Bm312 mu=0.6 P=0 share_c=0.35,False,False,True
+R10,traction Bbig+Bm312+Bm312 mu=0.6 P=20 th=0,216.35,216.35,True
+R10,traction Bbig+Bm312+Bm312 mu=0.6 P=20 th=8,219.844,219.844,True
+R10,ceiling Bbig+Bm312+Bm312 mu=0.6 P=20,31.63,31.6,True
+R10,descent Bbig+Bm312+Bm312 mu=0.6 P=20,24.25,24.2,True
+R10,drawbar Bbig+Bm312+Bm312 mu=0.6 P=20,148.1,148.1,True
+R10,strafe Bbig+Bm312+Bm312 mu=0.6 P=20 share_c=0.34,False,False,True
+R10,traction Bm312+Bbig+Bm312 mu=0.25 P=0 th=0,44.72,44.72,True
+R10,traction Bm312+Bbig+Bm312 mu=0.25 P=0 th=8,44.285,44.285,True
+R10,ceiling Bm312+Bbig+Bm312 mu=0.25 P=0,12.9,12.85,True
+R10,descent Bm312+Bbig+Bm312 mu=0.25 P=0,10.05,10.0,True
+R10,drawbar Bm312+Bbig+Bm312 mu=0.25 P=0,44.72,44.72,True
+R10,strafe Bm312+Bbig+Bm312 mu=0.25 P=0 share_c=0.33,False,False,True
+R10,traction Bm312+Bbig+Bm312 mu=0.25 P=20 th=0,89.643,89.643,True
+R10,traction Bm312+Bbig+Bm312 mu=0.25 P=20 th=8,88.77,88.77,True
+R10,ceiling Bm312+Bbig+Bm312 mu=0.25 P=20,12.9,12.85,True
+R10,descent Bm312+Bbig+Bm312 mu=0.25 P=20,10.05,10.0,True
+R10,drawbar Bm312+Bbig+Bm312 mu=0.25 P=20,89.64,89.64,True
+R10,strafe Bm312+Bbig+Bm312 mu=0.25 P=20 share_c=0.33,False,False,True
+R10,traction Bm312+Bbig+Bm312 mu=0.45 P=0 th=0,80.496,80.496,True
+R10,traction Bm312+Bbig+Bm312 mu=0.45 P=0 th=8,79.713,79.713,True
+R10,ceiling Bm312+Bbig+Bm312 mu=0.45 P=0,22.4,22.35,True
+R10,descent Bm312+Bbig+Bm312 mu=0.45 P=0,19.7,19.65,True
+R10,drawbar Bm312+Bbig+Bm312 mu=0.45 P=0,80.5,80.5,True
+R10,strafe Bm312+Bbig+Bm312 mu=0.45 P=0 share_c=0.33,False,False,True
+R10,traction Bm312+Bbig+Bm312 mu=0.45 P=20 th=0,161.357,161.357,True
+R10,traction Bm312+Bbig+Bm312 mu=0.45 P=20 th=8,159.786,159.786,True
+R10,ceiling Bm312+Bbig+Bm312 mu=0.45 P=20,22.4,22.35,True
+R10,descent Bm312+Bbig+Bm312 mu=0.45 P=20,19.7,19.65,True
+R10,drawbar Bm312+Bbig+Bm312 mu=0.45 P=20,148.1,148.1,True
+R10,strafe Bm312+Bbig+Bm312 mu=0.45 P=20 share_c=0.33,False,False,True
+R10,traction Bm312+Bbig+Bm312 mu=0.6 P=0 th=0,107.329,107.329,True
+R10,traction Bm312+Bbig+Bm312 mu=0.6 P=0 th=8,106.284,106.284,True
+R10,ceiling Bm312+Bbig+Bm312 mu=0.6 P=0,28.79,28.75,True
+R10,descent Bm312+Bbig+Bm312 mu=0.6 P=0,26.23,26.2,True
+R10,drawbar Bm312+Bbig+Bm312 mu=0.6 P=0,107.33,107.33,True
+R10,strafe Bm312+Bbig+Bm312 mu=0.6 P=0 share_c=0.33,False,False,True
+R10,traction Bm312+Bbig+Bm312 mu=0.6 P=20 th=0,215.142,215.142,True
+R10,traction Bm312+Bbig+Bm312 mu=0.6 P=20 th=8,213.049,213.049,True
+R10,ceiling Bm312+Bbig+Bm312 mu=0.6 P=20,28.79,28.75,True
+R10,descent Bm312+Bbig+Bm312 mu=0.6 P=20,26.23,26.2,True
+R10,drawbar Bm312+Bbig+Bm312 mu=0.6 P=20,148.1,148.1,True
+R10,strafe Bm312+Bbig+Bm312 mu=0.6 P=20 share_c=0.33,False,False,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.25 P=0 th=0,56.17,56.17,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.25 P=0 th=8,56.051,56.051,True
+R10,ceiling Bbig+Bm312+Bm312+Bm312 mu=0.25 P=0,12.43,12.4,True
+R10,descent Bbig+Bm312+Bm312+Bm312 mu=0.25 P=0,9.32,9.3,True
+R10,drawbar Bbig+Bm312+Bm312+Bm312 mu=0.25 P=0,56.17,56.17,True
+R10,strafe Bbig+Bm312+Bm312+Bm312 mu=0.25 P=0 share_c=0.26,True,True,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.25 P=20 th=0,98.533,98.533,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.25 P=20 th=8,99.17,99.17,True
+R10,ceiling Bbig+Bm312+Bm312+Bm312 mu=0.25 P=20,12.55,12.55,True
+R10,descent Bbig+Bm312+Bm312+Bm312 mu=0.25 P=20,9.16,9.15,True
+R10,drawbar Bbig+Bm312+Bm312+Bm312 mu=0.25 P=20,98.53,98.53,True
+R10,strafe Bbig+Bm312+Bm312+Bm312 mu=0.25 P=20 share_c=0.26,True,True,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.45 P=0 th=0,101.106,101.106,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.45 P=0 th=8,100.892,100.892,True
+R10,ceiling Bbig+Bm312+Bm312+Bm312 mu=0.45 P=0,21.83,21.8,True
+R10,descent Bbig+Bm312+Bm312+Bm312 mu=0.45 P=0,18.33,18.3,True
+R10,drawbar Bbig+Bm312+Bm312+Bm312 mu=0.45 P=0,101.11,101.11,True
+R10,strafe Bbig+Bm312+Bm312+Bm312 mu=0.45 P=0 share_c=0.26,True,True,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.45 P=20 th=0,177.359,177.359,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.45 P=20 th=8,178.505,178.505,True
+R10,ceiling Bbig+Bm312+Bm312+Bm312 mu=0.45 P=20,22.25,22.25,True
+R10,descent Bbig+Bm312+Bm312+Bm312 mu=0.45 P=20,17.87,17.85,True
+R10,drawbar Bbig+Bm312+Bm312+Bm312 mu=0.45 P=20,177.36,177.36,True
+R10,strafe Bbig+Bm312+Bm312+Bm312 mu=0.45 P=20 share_c=0.26,True,True,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.6 P=0 th=0,134.808,134.808,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.6 P=0 th=8,134.523,134.523,True
+R10,ceiling Bbig+Bm312+Bm312+Bm312 mu=0.6 P=0,28.29,28.25,True
+R10,descent Bbig+Bm312+Bm312+Bm312 mu=0.6 P=0,24.41,24.4,True
+R10,drawbar Bbig+Bm312+Bm312+Bm312 mu=0.6 P=0,134.81,134.81,True
+R10,strafe Bbig+Bm312+Bm312+Bm312 mu=0.6 P=0 share_c=0.26,True,True,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.6 P=20 th=0,236.478,236.478,True
+R10,traction Bbig+Bm312+Bm312+Bm312 mu=0.6 P=20 th=8,238.007,238.007,True
+R10,ceiling Bbig+Bm312+Bm312+Bm312 mu=0.6 P=20,29.0,29.0,True
+R10,descent Bbig+Bm312+Bm312+Bm312 mu=0.6 P=20,23.68,23.65,True
+R10,drawbar Bbig+Bm312+Bm312+Bm312 mu=0.6 P=20,193.1,193.1,True
+R10,strafe Bbig+Bm312+Bm312+Bm312 mu=0.6 P=20 share_c=0.26,True,True,True
+R10,traction Bbig+Bbig+Bm312 mu=0.25 P=0 th=0,57.557,57.557,True
+R10,traction Bbig+Bbig+Bm312 mu=0.25 P=0 th=8,57.648,57.648,True
+R10,ceiling Bbig+Bbig+Bm312 mu=0.25 P=0,16.19,16.15,True
+R10,descent Bbig+Bbig+Bm312 mu=0.25 P=0,12.74,12.7,True
+R10,drawbar Bbig+Bbig+Bm312 mu=0.25 P=0,57.56,57.56,True
+R10,strafe Bbig+Bbig+Bm312 mu=0.25 P=0 share_c=0.68,False,False,True
+R10,traction Bbig+Bbig+Bm312 mu=0.25 P=20 th=0,112.718,112.718,True
+R10,traction Bbig+Bbig+Bm312 mu=0.25 P=20 th=8,114.078,114.078,True
+R10,ceiling Bbig+Bbig+Bm312 mu=0.25 P=20,16.46,16.45,True
+R10,descent Bbig+Bbig+Bm312 mu=0.25 P=20,12.43,12.4,True
+R10,drawbar Bbig+Bbig+Bm312 mu=0.25 P=20,112.72,112.72,True
+R10,strafe Bbig+Bbig+Bm312 mu=0.25 P=20 share_c=0.67,False,False,True
+R10,traction Bbig+Bbig+Bm312 mu=0.45 P=0 th=0,103.602,103.602,True
+R10,traction Bbig+Bbig+Bm312 mu=0.45 P=0 th=8,103.766,103.766,True
+R10,ceiling Bbig+Bbig+Bm312 mu=0.45 P=0,28.04,28.0,True
+R10,descent Bbig+Bbig+Bm312 mu=0.45 P=0,23.6,23.55,True
+R10,drawbar Bbig+Bbig+Bm312 mu=0.45 P=0,103.6,103.6,True
+R10,strafe Bbig+Bbig+Bm312 mu=0.45 P=0 share_c=0.68,False,False,True
+R10,traction Bbig+Bbig+Bm312 mu=0.45 P=20 th=0,202.892,202.892,True
+R10,traction Bbig+Bbig+Bm312 mu=0.45 P=20 th=8,205.34,205.34,True
+R10,ceiling Bbig+Bbig+Bm312 mu=0.45 P=20,28.91,28.9,True
+R10,descent Bbig+Bbig+Bm312 mu=0.45 P=20,22.77,22.75,True
+R10,drawbar Bbig+Bbig+Bm312 mu=0.45 P=20,168.57,168.57,True
+R10,strafe Bbig+Bbig+Bm312 mu=0.45 P=20 share_c=0.67,False,False,True
+R10,traction Bbig+Bbig+Bm312 mu=0.6 P=0 th=0,138.136,138.136,True
+R10,traction Bbig+Bbig+Bm312 mu=0.6 P=0 th=8,138.354,138.354,True
+R10,ceiling Bbig+Bbig+Bm312 mu=0.6 P=0,35.78,35.75,True
+R10,descent Bbig+Bbig+Bm312 mu=0.6 P=0,30.5,30.45,True
+R10,drawbar Bbig+Bbig+Bm312 mu=0.6 P=0,138.14,138.14,True
+R10,strafe Bbig+Bbig+Bm312 mu=0.6 P=0 share_c=0.68,False,False,True
+R10,traction Bbig+Bbig+Bm312 mu=0.6 P=20 th=0,270.523,270.523,True
+R10,traction Bbig+Bbig+Bm312 mu=0.6 P=20 th=8,273.786,273.786,True
+R10,ceiling Bbig+Bbig+Bm312 mu=0.6 P=20,37.17,37.15,True
+R10,descent Bbig+Bbig+Bm312 mu=0.6 P=20,29.25,29.2,True
+R10,drawbar Bbig+Bbig+Bm312 mu=0.6 P=20,168.57,168.57,True
+R10,strafe Bbig+Bbig+Bm312 mu=0.6 P=20 share_c=0.67,False,False,True
+R10,traction Bbig+Bm117 mu=0.25 P=0 th=0,34.608,34.608,True
+R10,traction Bbig+Bm117 mu=0.25 P=0 th=8,34.901,34.901,True
+R10,ceiling Bbig+Bm117 mu=0.25 P=0,14.91,14.9,True
+R10,descent Bbig+Bm117 mu=0.25 P=0,11.24,11.2,True
+R10,drawbar Bbig+Bm117 mu=0.25 P=0,34.61,34.61,True
+R10,strafe Bbig+Bm117 mu=0.25 P=0 share_c=0.51,False,False,True
+R10,traction Bbig+Bm117 mu=0.25 P=20 th=0,84.65,84.65,True
+R10,traction Bbig+Bm117 mu=0.25 P=20 th=8,87.325,87.325,True
+R10,ceiling Bbig+Bm117 mu=0.25 P=20,15.49,15.45,True
+R10,descent Bbig+Bm117 mu=0.25 P=20,10.74,10.7,True
+R10,drawbar Bbig+Bm117 mu=0.25 P=20,84.65,84.65,True
+R10,strafe Bbig+Bm117 mu=0.25 P=20 share_c=0.51,False,False,True
+R10,traction Bbig+Bm117 mu=0.45 P=0 th=0,62.294,62.294,True
+R10,traction Bbig+Bm117 mu=0.45 P=0 th=8,62.822,62.822,True
+R10,ceiling Bbig+Bm117 mu=0.45 P=0,26.25,26.2,True
+R10,descent Bbig+Bm117 mu=0.45 P=0,21.07,21.05,True
+R10,drawbar Bbig+Bm117 mu=0.45 P=0,62.29,62.29,True
+R10,strafe Bbig+Bm117 mu=0.45 P=0 share_c=0.51,False,False,True
+R10,traction Bbig+Bm117 mu=0.45 P=20 th=0,152.369,152.369,True
+R10,traction Bbig+Bm117 mu=0.45 P=20 th=8,157.185,157.185,True
+R10,ceiling Bbig+Bm117 mu=0.45 P=20,28.1,28.05,True
+R10,descent Bbig+Bm117 mu=0.45 P=20,19.68,19.65,True
+R10,drawbar Bbig+Bm117 mu=0.45 P=20,152.37,152.37,True
+R10,strafe Bbig+Bm117 mu=0.45 P=20 share_c=0.51,False,False,True
+R10,traction Bbig+Bm117 mu=0.6 P=0 th=0,83.059,83.059,True
+R10,traction Bbig+Bm117 mu=0.6 P=0 th=8,83.762,83.762,True
+R10,ceiling Bbig+Bm117 mu=0.6 P=0,33.9,33.85,True
+R10,descent Bbig+Bm117 mu=0.6 P=0,27.4,27.4,True
+R10,drawbar Bbig+Bm117 mu=0.6 P=0,83.06,83.06,True
+R10,strafe Bbig+Bm117 mu=0.6 P=0 share_c=0.51,False,False,True
+R10,traction Bbig+Bm117 mu=0.6 P=20 th=0,203.159,203.159,True
+R10,traction Bbig+Bm117 mu=0.6 P=20 th=8,209.58,209.58,True
+R10,descent Bbig+Bm117 mu=0.6 P=20,25.26,25.25,True
+R10,drawbar Bbig+Bm117 mu=0.6 P=20,189.73,189.73,True
+R10,strafe Bbig+Bm117 mu=0.6 P=20 share_c=0.51,False,False,True
+R10,traction Bm435+Bbig mu=0.25 P=0 th=0,34.266,34.266,True
+R10,traction Bm435+Bbig mu=0.25 P=0 th=8,33.309,33.309,True
+R10,ceiling Bm435+Bbig mu=0.25 P=0,14.02,14.0,True
+R10,descent Bm435+Bbig mu=0.25 P=0,12.03,12.0,True
+R10,drawbar Bm435+Bbig mu=0.25 P=0,34.27,34.27,True
+R10,strafe Bm435+Bbig mu=0.25 P=0 share_c=0.52,False,False,True
+R10,traction Bm435+Bbig mu=0.25 P=20 th=0,84.308,84.308,True
+R10,traction Bm435+Bbig mu=0.25 P=20 th=8,79.994,79.994,True
+R10,ceiling Bm435+Bbig mu=0.25 P=20,13.39,13.35,True
+R10,descent Bm435+Bbig mu=0.25 P=20,12.46,12.45,True
+R10,drawbar Bm435+Bbig mu=0.25 P=20,84.31,84.31,True
+R10,strafe Bm435+Bbig mu=0.25 P=20 share_c=0.51,False,False,True
+R10,traction Bm435+Bbig mu=0.45 P=0 th=0,61.679,61.679,True
+R10,traction Bm435+Bbig mu=0.45 P=0 th=8,59.955,59.955,True
+R10,ceiling Bm435+Bbig mu=0.45 P=0,23.65,23.6,True
+R10,descent Bm435+Bbig mu=0.45 P=0,23.53,23.5,True
+R10,drawbar Bm435+Bbig mu=0.45 P=0,61.68,61.68,True
+R10,strafe Bm435+Bbig mu=0.45 P=0 share_c=0.52,False,False,True
+R10,traction Bm435+Bbig mu=0.45 P=20 th=0,151.754,151.754,True
+R10,traction Bm435+Bbig mu=0.45 P=20 th=8,143.99,143.99,True
+R10,ceiling Bm435+Bbig mu=0.45 P=20,22.08,22.05,True
+R10,descent Bm435+Bbig mu=0.45 P=20,25.15,25.1,True
+R10,drawbar Bm435+Bbig mu=0.45 P=20,92.28,92.28,True
+R10,strafe Bm435+Bbig mu=0.45 P=20 share_c=0.51,False,False,True
+R10,traction Bm435+Bbig mu=0.6 P=0 th=0,82.239,82.239,True
+R10,traction Bm435+Bbig mu=0.6 P=0 th=8,79.941,79.941,True
+R10,ceiling Bm435+Bbig mu=0.6 P=0,29.81,29.8,True
+R10,descent Bm435+Bbig mu=0.6 P=0,31.34,31.3,True
+R10,drawbar Bm435+Bbig mu=0.6 P=0,82.24,82.24,True
+R10,strafe Bm435+Bbig mu=0.6 P=0 share_c=0.52,False,False,True
+R10,traction Bm435+Bbig mu=0.6 P=20 th=0,202.339,202.339,True
+R10,traction Bm435+Bbig mu=0.6 P=20 th=8,191.986,191.986,True
+R10,ceiling Bm435+Bbig mu=0.6 P=20,27.47,27.45,True
+R10,drawbar Bm435+Bbig mu=0.6 P=20,92.28,92.28,True
+R10,strafe Bm435+Bbig mu=0.6 P=20 share_c=0.51,False,False,True
+R10,traction Bm312+Bm312 mu=0.25 P=0 th=0,22.121,22.121,True
+R10,traction Bm312+Bm312 mu=0.25 P=0 th=8,21.906,21.906,True
+R10,ceiling Bm312+Bm312 mu=0.25 P=0,10.02,10.0,True
+R10,descent Bm312+Bm312 mu=0.25 P=0,7.15,7.1,True
+R10,drawbar Bm312+Bm312 mu=0.25 P=0,22.12,22.12,True
+R10,strafe Bm312+Bm312 mu=0.25 P=0 share_c=0.00,True,True,True
+R10,traction Bm312+Bm312 mu=0.25 P=20 th=0,56.805,56.805,True
+R10,traction Bm312+Bm312 mu=0.25 P=20 th=8,56.252,56.252,True
+R10,ceiling Bm312+Bm312 mu=0.25 P=20,10.02,10.0,True
+R10,descent Bm312+Bm312 mu=0.25 P=20,7.15,7.1,True
+R10,drawbar Bm312+Bm312 mu=0.25 P=20,56.8,56.8,True
+R10,strafe Bm312+Bm312 mu=0.25 P=20 share_c=0.00,True,True,True
+R10,traction Bm312+Bm312 mu=0.45 P=0 th=0,39.818,39.818,True
+R10,traction Bm312+Bm312 mu=0.45 P=0 th=8,39.431,39.431,True
+R10,ceiling Bm312+Bm312 mu=0.45 P=0,17.65,17.65,True
+R10,descent Bm312+Bm312 mu=0.45 P=0,14.87,14.85,True
+R10,drawbar Bm312+Bm312 mu=0.45 P=0,39.82,39.82,True
+R10,strafe Bm312+Bm312 mu=0.45 P=0 share_c=0.00,True,True,True
+R10,traction Bm312+Bm312 mu=0.45 P=20 th=0,102.249,102.249,True
+R10,traction Bm312+Bm312 mu=0.45 P=20 th=8,101.254,101.254,True
+R10,ceiling Bm312+Bm312 mu=0.45 P=20,17.65,17.65,True
+R10,descent Bm312+Bm312 mu=0.45 P=20,14.87,14.85,True
+R10,drawbar Bm312+Bm312 mu=0.45 P=20,82.5,82.5,True
+R10,strafe Bm312+Bm312 mu=0.45 P=20 share_c=0.00,True,True,True
+R10,traction Bm312+Bm312 mu=0.6 P=0 th=0,53.091,53.091,True
+R10,traction Bm312+Bm312 mu=0.6 P=0 th=8,52.574,52.574,True
+R10,ceiling Bm312+Bm312 mu=0.6 P=0,22.99,22.95,True
+R10,descent Bm312+Bm312 mu=0.6 P=0,20.3,20.3,True
+R10,drawbar Bm312+Bm312 mu=0.6 P=0,53.09,53.09,True
+R10,strafe Bm312+Bm312 mu=0.6 P=0 share_c=0.00,True,True,True
+R10,traction Bm312+Bm312 mu=0.6 P=20 th=0,136.331,136.331,True
+R10,traction Bm312+Bm312 mu=0.6 P=20 th=8,135.005,135.005,True
+R10,ceiling Bm312+Bm312 mu=0.6 P=20,22.99,22.95,True
+R10,descent Bm312+Bm312 mu=0.6 P=20,20.3,20.3,True
+R10,drawbar Bm312+Bm312 mu=0.6 P=20,82.5,82.5,True
+R10,strafe Bm312+Bm312 mu=0.6 P=20 share_c=0.00,True,True,True
+R10,traction Bbig+Bbig mu=0.25 P=0 th=0,46.787,46.787,True
+R10,traction Bbig+Bbig mu=0.25 P=0 th=8,46.332,46.332,True
+R10,ceiling Bbig+Bbig mu=0.25 P=0,18.43,18.4,True
+R10,descent Bbig+Bbig mu=0.25 P=0,15.66,15.65,True
+R10,drawbar Bbig+Bbig mu=0.25 P=0,46.79,46.79,True
+R10,strafe Bbig+Bbig mu=0.25 P=0 share_c=1.00,False,False,True
+R10,traction Bbig+Bbig mu=0.25 P=20 th=0,112.187,112.187,True
+R10,traction Bbig+Bbig mu=0.25 P=20 th=8,111.095,111.095,True
+R10,ceiling Bbig+Bbig mu=0.25 P=20,18.43,18.4,True
+R10,descent Bbig+Bbig mu=0.25 P=20,15.66,15.65,True
+R10,drawbar Bbig+Bbig mu=0.25 P=20,112.19,112.19,True
+R10,strafe Bbig+Bbig mu=0.25 P=20 share_c=1.00,False,False,True
+R10,traction Bbig+Bbig mu=0.45 P=0 th=0,84.217,84.217,True
+R10,traction Bbig+Bbig mu=0.45 P=0 th=8,83.397,83.397,True
+R10,ceiling Bbig+Bbig mu=0.45 P=0,30.96,30.95,True
+R10,descent Bbig+Bbig mu=0.45 P=0,28.46,28.45,True
+R10,drawbar Bbig+Bbig mu=0.45 P=0,84.22,84.22,True
+R10,strafe Bbig+Bbig mu=0.45 P=0 share_c=1.00,False,False,True
+R10,traction Bbig+Bbig mu=0.45 P=20 th=0,201.937,201.937,True
+R10,traction Bbig+Bbig mu=0.45 P=20 th=8,199.972,199.972,True
+R10,descent Bbig+Bbig mu=0.45 P=20,28.46,28.45,True
+R10,drawbar Bbig+Bbig mu=0.45 P=20,124.1,124.1,True
+R10,strafe Bbig+Bbig mu=0.45 P=20 share_c=1.00,False,False,True
+R10,traction Bbig+Bbig mu=0.6 P=0 th=0,112.289,112.289,True
+R10,traction Bbig+Bbig mu=0.6 P=0 th=8,111.196,111.196,True
+R10,ceiling Bbig+Bbig mu=0.6 P=0,38.66,38.65,True
+R10,descent Bbig+Bbig mu=0.6 P=0,36.38,36.35,True
+R10,drawbar Bbig+Bbig mu=0.6 P=0,112.29,112.29,True
+R10,strafe Bbig+Bbig mu=0.6 P=0 share_c=1.00,False,False,True
+R10,traction Bbig+Bbig mu=0.6 P=20 th=0,269.249,269.249,True
+R10,traction Bbig+Bbig mu=0.6 P=20 th=8,266.629,266.629,True
+R10,drawbar Bbig+Bbig mu=0.6 P=20,124.1,124.1,True
+R10,strafe Bbig+Bbig mu=0.6 P=20 share_c=1.00,False,False,True
+R11,reach 1 P=2 th=0,0.54,0.54,True
+R11,reach 1 P=2 th=8,0.54,0.54,True
+R11,reach 1 P=2 th=15,0.54,0.54,True
+R11,reach 1 P=2 th=20,0.54,0.54,True
+R11,reach 1 P=8 th=0,0.54,0.54,True
+R11,reach 1 P=8 th=8,0.54,0.54,True
+R11,reach 1 P=8 th=15,0.39,0.39,True
+R11,reach 1 P=8 th=20,0.26,0.26,True
+R11,reach 1 P=20 th=0,0.54,0.54,True
+R11,reach 1 P=20 th=8,0.53,0.53,True
+R11,reach 1 P=20 th=15,0.28,0.28,True
+R11,reach 1 P=20 th=20,0.0,0.0,True
+R11,reach 1 P=45 th=0,0.54,0.54,True
+R11,reach 1 P=45 th=8,0.45,0.45,True
+R11,reach 1 P=45 th=15,0.24,0.24,True
+R11,reach 1 P=45 th=20,0.0,0.0,True
+R11,reach row3-end P=2 th=0,0.54,0.54,True
+R11,reach row3-end P=2 th=8,0.54,0.54,True
+R11,reach row3-end P=2 th=15,0.54,0.54,True
+R11,reach row3-end P=2 th=20,0.54,0.54,True
+R11,reach row3-end P=8 th=0,0.54,0.54,True
+R11,reach row3-end P=8 th=8,0.54,0.54,True
+R11,reach row3-end P=8 th=15,0.54,0.54,True
+R11,reach row3-end P=8 th=20,0.47,0.47,True
+R11,reach row3-end P=20 th=0,0.54,0.54,True
+R11,reach row3-end P=20 th=8,0.54,0.54,True
+R11,reach row3-end P=20 th=15,0.4,0.4,True
+R11,reach row3-end P=20 th=20,0.28,0.28,True
+R11,reach row3-end P=45 th=0,0.54,0.54,True
+R11,reach row3-end P=45 th=8,0.54,0.54,True
+R11,reach row3-end P=45 th=15,0.3,0.3,True
+R11,reach row3-end P=45 th=20,0.0,0.0,True
+R11,reach row3-mid P=2 th=0,0.54,0.54,True
+R11,reach row3-mid P=2 th=8,0.54,0.54,True
+R11,reach row3-mid P=2 th=15,0.54,0.54,True
+R11,reach row3-mid P=2 th=20,0.54,0.54,True
+R11,reach row3-mid P=8 th=0,0.54,0.54,True
+R11,reach row3-mid P=8 th=8,0.54,0.54,True
+R11,reach row3-mid P=8 th=15,0.54,0.54,True
+R11,reach row3-mid P=8 th=20,0.47,0.47,True
+R11,reach row3-mid P=20 th=0,0.54,0.54,True
+R11,reach row3-mid P=20 th=8,0.54,0.54,True
+R11,reach row3-mid P=20 th=15,0.4,0.4,True
+R11,reach row3-mid P=20 th=20,0.28,0.28,True
+R11,reach row3-mid P=45 th=0,0.54,0.54,True
+R11,reach row3-mid P=45 th=8,0.54,0.54,True
+R11,reach row3-mid P=45 th=15,0.3,0.3,True
+R11,reach row3-mid P=45 th=20,0.0,0.0,True
+R11,reach row2 P=2 th=0,0.54,0.54,True
+R11,reach row2 P=2 th=8,0.54,0.54,True
+R11,reach row2 P=2 th=15,0.54,0.54,True
+R11,reach row2 P=2 th=20,0.54,0.54,True
+R11,reach row2 P=8 th=0,0.54,0.54,True
+R11,reach row2 P=8 th=8,0.54,0.54,True
+R11,reach row2 P=8 th=15,0.54,0.54,True
+R11,reach row2 P=8 th=20,0.37,0.37,True
+R11,reach row2 P=20 th=0,0.54,0.54,True
+R11,reach row2 P=20 th=8,0.54,0.54,True
+R11,reach row2 P=20 th=15,0.34,0.34,True
+R11,reach row2 P=20 th=20,0.24,0.24,True
+R11,reach row2 P=45 th=0,0.54,0.54,True
+R11,reach row2 P=45 th=8,0.5,0.5,True
+R11,reach row2 P=45 th=15,0.27,0.27,True
+R11,reach row2 P=45 th=20,0.0,0.0,True
+R11,reach block2x2 P=2 th=0,0.54,0.54,True
+R11,reach block2x2 P=2 th=8,0.54,0.54,True
+R11,reach block2x2 P=2 th=15,0.54,0.54,True
+R11,reach block2x2 P=2 th=20,0.54,0.54,True
+R11,reach block2x2 P=8 th=0,0.54,0.54,True
+R11,reach block2x2 P=8 th=8,0.54,0.54,True
+R11,reach block2x2 P=8 th=15,0.54,0.54,True
+R11,reach block2x2 P=8 th=20,0.54,0.54,True
+R11,reach block2x2 P=20 th=0,0.54,0.54,True
+R11,reach block2x2 P=20 th=8,0.54,0.54,True
+R11,reach block2x2 P=20 th=15,0.54,0.54,True
+R11,reach block2x2 P=20 th=20,0.54,0.54,True
+R11,reach block2x2 P=45 th=0,0.54,0.54,True
+R11,reach block2x2 P=45 th=8,0.54,0.54,True
+R11,reach block2x2 P=45 th=15,0.54,0.54,True
+R11,reach block2x2 P=45 th=20,0.43,0.43,True
+R11,stage height L=1 1,0.54,0.54,True
+R11,stage tip L=1 1 P=0 th=0,True,True,True
+R11,stage tip L=1 1 P=0 th=5,True,True,True
+R11,stage tip L=1 1 P=0 th=10,True,True,True
+R11,stage tip L=1 1 P=5 th=0,True,True,True
+R11,stage tip L=1 1 P=5 th=5,True,True,True
+R11,stage tip L=1 1 P=5 th=10,True,True,True
+R11,stage height L=1 row2,0.54,0.54,True
+R11,stage tip L=1 row2 P=0 th=0,True,True,True
+R11,stage tip L=1 row2 P=0 th=5,True,True,True
+R11,stage tip L=1 row2 P=0 th=10,True,True,True
+R11,stage tip L=1 row2 P=5 th=0,True,True,True
+R11,stage tip L=1 row2 P=5 th=5,True,True,True
+R11,stage tip L=1 row2 P=5 th=10,True,True,True
+R11,stage height L=1 block2x2,0.54,0.54,True
+R11,stage tip L=1 block2x2 P=0 th=0,True,True,True
+R11,stage tip L=1 block2x2 P=0 th=5,True,True,True
+R11,stage tip L=1 block2x2 P=0 th=10,True,True,True
+R11,stage tip L=1 block2x2 P=5 th=0,True,True,True
+R11,stage tip L=1 block2x2 P=5 th=5,True,True,True
+R11,stage tip L=1 block2x2 P=5 th=10,True,True,True
+R11,stage height L=2 1,1.08,1.08,True
+R11,stage tip L=2 1 P=0 th=0,True,True,True
+R11,stage tip L=2 1 P=0 th=5,True,True,True
+R11,stage tip L=2 1 P=0 th=10,True,True,True
+R11,stage tip L=2 1 P=5 th=0,True,True,True
+R11,stage tip L=2 1 P=5 th=5,True,True,True
+R11,stage tip L=2 1 P=5 th=10,False,False,True
+R11,stage height L=2 row2,1.08,1.08,True
+R11,stage tip L=2 row2 P=0 th=0,True,True,True
+R11,stage tip L=2 row2 P=0 th=5,True,True,True
+R11,stage tip L=2 row2 P=0 th=10,True,True,True
+R11,stage tip L=2 row2 P=5 th=0,True,True,True
+R11,stage tip L=2 row2 P=5 th=5,True,True,True
+R11,stage tip L=2 row2 P=5 th=10,False,False,True
+R11,stage height L=2 block2x2,1.08,1.08,True
+R11,stage tip L=2 block2x2 P=0 th=0,True,True,True
+R11,stage tip L=2 block2x2 P=0 th=5,True,True,True
+R11,stage tip L=2 block2x2 P=0 th=10,True,True,True
+R11,stage tip L=2 block2x2 P=5 th=0,True,True,True
+R11,stage tip L=2 block2x2 P=5 th=5,True,True,True
+R11,stage tip L=2 block2x2 P=5 th=10,True,True,True
+R11,stage height L=3 1,1.62,1.62,True
+R11,stage tip L=3 1 P=0 th=0,True,True,True
+R11,stage tip L=3 1 P=0 th=5,False,False,True
+R11,stage tip L=3 1 P=0 th=10,False,False,True
+R11,stage tip L=3 1 P=5 th=0,True,True,True
+R11,stage tip L=3 1 P=5 th=5,False,False,True
+R11,stage tip L=3 1 P=5 th=10,False,False,True
+R11,stage height L=3 row2,1.62,1.62,True
+R11,stage tip L=3 row2 P=0 th=0,True,True,True
+R11,stage tip L=3 row2 P=0 th=5,True,True,True
+R11,stage tip L=3 row2 P=0 th=10,False,False,True
+R11,stage tip L=3 row2 P=5 th=0,True,True,True
+R11,stage tip L=3 row2 P=5 th=5,False,False,True
+R11,stage tip L=3 row2 P=5 th=10,False,False,True
+R11,stage height L=3 block2x2,1.62,1.62,True
+R11,stage tip L=3 block2x2 P=0 th=0,True,True,True
+R11,stage tip L=3 block2x2 P=0 th=5,True,True,True
+R11,stage tip L=3 block2x2 P=0 th=10,True,True,True
+R11,stage tip L=3 block2x2 P=5 th=0,True,True,True
+R11,stage tip L=3 block2x2 P=5 th=5,True,True,True
+R11,stage tip L=3 block2x2 P=5 th=10,True,True,True
+R11,stage height L=4 1,2.16,2.16,True
+R11,stage tip L=4 1 P=0 th=0,True,True,True
+R11,stage tip L=4 1 P=0 th=5,False,False,True
+R11,stage tip L=4 1 P=0 th=10,False,False,True
+R11,stage tip L=4 1 P=5 th=0,True,True,True
+R11,stage tip L=4 1 P=5 th=5,False,False,True
+R11,stage tip L=4 1 P=5 th=10,False,False,True
+R11,stage height L=4 row2,2.16,2.16,True
+R11,stage tip L=4 row2 P=0 th=0,True,True,True
+R11,stage tip L=4 row2 P=0 th=5,False,False,True
+R11,stage tip L=4 row2 P=0 th=10,False,False,True
+R11,stage tip L=4 row2 P=5 th=0,True,True,True
+R11,stage tip L=4 row2 P=5 th=5,False,False,True
+R11,stage tip L=4 row2 P=5 th=10,False,False,True
+R11,stage height L=4 block2x2,2.16,2.16,True
+R11,stage tip L=4 block2x2 P=0 th=0,True,True,True
+R11,stage tip L=4 block2x2 P=0 th=5,True,True,True
+R11,stage tip L=4 block2x2 P=0 th=10,True,True,True
+R11,stage tip L=4 block2x2 P=5 th=0,True,True,True
+R11,stage tip L=4 block2x2 P=5 th=5,True,True,True
+R11,stage tip L=4 block2x2 P=5 th=10,False,False,True
+R11,totes Bm312+bare m=2,1,1,True
+R11,totes Bm312+bare m=8,1,1,True
+R11,totes Bm312+bare m=12,1,1,True
+R11,totes Bm312+bare m=20,1,1,True
+R11,totes Bm312+bare m=30,1,1,True
+R11,totes Bm312+deck m=2,2,2,True
+R11,totes Bm312+deck m=8,2,2,True
+R11,totes Bm312+deck m=12,2,2,True
+R11,totes Bm312+deck m=20,2,2,True
+R11,totes Bm312+deck m=30,1,1,True
+R11,totes Bm312+lifter m=2,1,1,True
+R11,totes Bm312+lifter m=8,1,1,True
+R11,totes Bm312+lifter m=12,1,1,True
+R11,totes Bm312+lifter m=20,1,1,True
+R11,totes Bm312+lifter m=30,1,1,True
+R11,totes Bm312+camera m=2,1,1,True
+R11,totes Bm312+camera m=8,1,1,True
+R11,totes Bm312+camera m=12,1,1,True
+R11,totes Bm312+camera m=20,1,1,True
+R11,totes Bm312+camera m=30,1,1,True
+R11,totes Bm312+deck/camera m=2,2,2,True
+R11,totes Bm312+deck/camera m=8,2,2,True
+R11,totes Bm312+deck/camera m=12,2,2,True
+R11,totes Bm312+deck/camera m=20,2,2,True
+R11,totes Bm312+deck/camera m=30,1,1,True
+R11,totes Bm117+bare m=2,1,1,True
+R11,totes Bm117+bare m=8,1,1,True
+R11,totes Bm117+bare m=12,1,1,True
+R11,totes Bm117+bare m=20,1,1,True
+R11,totes Bm117+bare m=30,1,1,True
+R11,totes Bm117+deck m=2,2,2,True
+R11,totes Bm117+deck m=8,2,2,True
+R11,totes Bm117+deck m=12,2,2,True
+R11,totes Bm117+deck m=20,2,2,True
+R11,totes Bm117+deck m=30,1,1,True
+R11,totes Bm117+lifter m=2,1,1,True
+R11,totes Bm117+lifter m=8,1,1,True
+R11,totes Bm117+lifter m=12,1,1,True
+R11,totes Bm117+lifter m=20,1,1,True
+R11,totes Bm117+lifter m=30,1,1,True
+R11,totes Bm117+camera m=2,1,1,True
+R11,totes Bm117+camera m=8,1,1,True
+R11,totes Bm117+camera m=12,1,1,True
+R11,totes Bm117+camera m=20,1,1,True
+R11,totes Bm117+camera m=30,1,1,True
+R11,totes Bm117+deck/camera m=2,2,2,True
+R11,totes Bm117+deck/camera m=8,2,2,True
+R11,totes Bm117+deck/camera m=12,2,2,True
+R11,totes Bm117+deck/camera m=20,2,2,True
+R11,totes Bm117+deck/camera m=30,1,1,True
+R11,totes Bbig+bare m=2,1,1,True
+R11,totes Bbig+bare m=8,1,1,True
+R11,totes Bbig+bare m=12,1,1,True
+R11,totes Bbig+bare m=20,1,1,True
+R11,totes Bbig+bare m=30,1,1,True
+R11,totes Bbig+deck m=2,2,2,True
+R11,totes Bbig+deck m=8,2,2,True
+R11,totes Bbig+deck m=12,2,2,True
+R11,totes Bbig+deck m=20,2,2,True
+R11,totes Bbig+deck m=30,2,2,True
+R11,totes Bbig+lifter m=2,1,1,True
+R11,totes Bbig+lifter m=8,1,1,True
+R11,totes Bbig+lifter m=12,1,1,True
+R11,totes Bbig+lifter m=20,1,1,True
+R11,totes Bbig+lifter m=30,1,1,True
+R11,totes Bbig+camera m=2,1,1,True
+R11,totes Bbig+camera m=8,1,1,True
+R11,totes Bbig+camera m=12,1,1,True
+R11,totes Bbig+camera m=20,1,1,True
+R11,totes Bbig+camera m=30,1,1,True
+R11,totes Bbig+deck/camera m=2,2,2,True
+R11,totes Bbig+deck/camera m=8,2,2,True
+R11,totes Bbig+deck/camera m=12,2,2,True
+R11,totes Bbig+deck/camera m=20,2,2,True
+R11,totes Bbig+deck/camera m=30,2,2,True
+R11,fits Bm312+bare ceiling=0.2,True,True,True
+R11,fits Bm312+bare ceiling=0.25,True,True,True
+R11,fits Bm312+bare ceiling=0.3,True,True,True
+R11,fits Bm312+bare ceiling=0.35,True,True,True
+R11,fits Bm312+camera ceiling=0.2,True,True,True
+R11,fits Bm312+camera ceiling=0.25,True,True,True
+R11,fits Bm312+camera ceiling=0.3,True,True,True
+R11,fits Bm312+camera ceiling=0.35,True,True,True
+R11,fits Bm312+lifter ceiling=0.2,False,False,True
+R11,fits Bm312+lifter ceiling=0.25,True,True,True
+R11,fits Bm312+lifter ceiling=0.3,True,True,True
+R11,fits Bm312+lifter ceiling=0.35,True,True,True
+R11,fits Bm312+lifter/camera ceiling=0.2,False,False,True
+R11,fits Bm312+lifter/camera ceiling=0.25,False,False,True
+R11,fits Bm312+lifter/camera ceiling=0.3,True,True,True
+R11,fits Bm312+lifter/camera ceiling=0.35,True,True,True
+R11,fits Bbig+bare ceiling=0.2,True,True,True
+R11,fits Bbig+bare ceiling=0.25,True,True,True
+R11,fits Bbig+bare ceiling=0.3,True,True,True
+R11,fits Bbig+bare ceiling=0.35,True,True,True
+R11,fits Bbig+camera ceiling=0.2,False,False,True
+R11,fits Bbig+camera ceiling=0.25,False,False,True
+R11,fits Bbig+camera ceiling=0.3,True,True,True
+R11,fits Bbig+camera ceiling=0.35,True,True,True
+R11,fits Bbig+lifter ceiling=0.2,False,False,True
+R11,fits Bbig+lifter ceiling=0.25,False,False,True
+R11,fits Bbig+lifter ceiling=0.3,False,False,True
+R11,fits Bbig+lifter ceiling=0.35,True,True,True
+R11,fits Bbig+lifter/camera ceiling=0.2,False,False,True
+R11,fits Bbig+lifter/camera ceiling=0.25,False,False,True
+R11,fits Bbig+lifter/camera ceiling=0.3,False,False,True
+R11,fits Bbig+lifter/camera ceiling=0.35,False,False,True
+R12,t_latched n=2 m=30 D=10,166.316,166.316,True
+R12,t_coalition n=2 m=30 D=10,157.5,157.5,True
+R12,winner n=2 m=30 D=10 (D*=45.3),coalition,coalition,True
+R12,t_latched n=2 m=30 D=30,206.316,206.316,True
+R12,t_coalition n=2 m=30 D=30,202.5,202.5,True
+R12,winner n=2 m=30 D=30 (D*=45.3),coalition,coalition,True
+R12,t_latched n=2 m=30 D=60,266.316,266.316,True
+R12,t_coalition n=2 m=30 D=60,270.0,270.0,True
+R12,winner n=2 m=30 D=60 (D*=45.3),latched,latched,True
+R12,t_latched n=2 m=30 D=120,386.316,386.316,True
+R12,t_coalition n=2 m=30 D=120,405.0,405.0,True
+R12,winner n=2 m=30 D=120 (D*=45.3),latched,latched,True
+R12,t_latched n=2 m=30 D=240,626.316,626.316,True
+R12,t_coalition n=2 m=30 D=240,675.0,675.0,True
+R12,winner n=2 m=30 D=240 (D*=45.3),latched,latched,True
+R12,t_latched n=2 m=50 D=10,166.316,166.316,True
+R12,t_coalition n=2 m=50 D=10,157.5,157.5,True
+R12,winner n=2 m=50 D=10 (D*=45.3),coalition,coalition,True
+R12,t_latched n=2 m=50 D=30,206.316,206.316,True
+R12,t_coalition n=2 m=50 D=30,202.5,202.5,True
+R12,winner n=2 m=50 D=30 (D*=45.3),coalition,coalition,True
+R12,t_latched n=2 m=50 D=60,266.316,266.316,True
+R12,t_coalition n=2 m=50 D=60,270.0,270.0,True
+R12,winner n=2 m=50 D=60 (D*=45.3),latched,latched,True
+R12,t_latched n=2 m=50 D=120,386.316,386.316,True
+R12,t_coalition n=2 m=50 D=120,405.0,405.0,True
+R12,winner n=2 m=50 D=120 (D*=45.3),latched,latched,True
+R12,t_latched n=2 m=50 D=240,626.316,626.316,True
+R12,t_coalition n=2 m=50 D=240,675.0,675.0,True
+R12,winner n=2 m=50 D=240 (D*=45.3),latched,latched,True
+R12,t_latched n=4 m=30 D=10,192.632,192.632,True
+R12,t_coalition n=4 m=30 D=10,183.816,183.816,True
+R12,winner n=4 m=30 D=10 (D*=45.3),coalition,coalition,True
+R12,t_latched n=4 m=30 D=30,232.632,232.632,True
+R12,t_coalition n=4 m=30 D=30,228.816,228.816,True
+R12,winner n=4 m=30 D=30 (D*=45.3),coalition,coalition,True
+R12,t_latched n=4 m=30 D=60,292.632,292.632,True
+R12,t_coalition n=4 m=30 D=60,296.316,296.316,True
+R12,winner n=4 m=30 D=60 (D*=45.3),latched,latched,True
+R12,t_latched n=4 m=30 D=120,412.632,412.632,True
+R12,t_coalition n=4 m=30 D=120,431.316,431.316,True
+R12,winner n=4 m=30 D=120 (D*=45.3),latched,latched,True
+R12,t_latched n=4 m=30 D=240,652.632,652.632,True
+R12,t_coalition n=4 m=30 D=240,701.316,701.316,True
+R12,winner n=4 m=30 D=240 (D*=45.3),latched,latched,True
+R12,t_latched n=4 m=50 D=10,192.632,192.632,True
+R12,t_coalition n=4 m=50 D=10,183.816,183.816,True
+R12,winner n=4 m=50 D=10 (D*=45.3),coalition,coalition,True
+R12,t_latched n=4 m=50 D=30,232.632,232.632,True
+R12,t_coalition n=4 m=50 D=30,228.816,228.816,True
+R12,winner n=4 m=50 D=30 (D*=45.3),coalition,coalition,True
+R12,t_latched n=4 m=50 D=60,292.632,292.632,True
+R12,t_coalition n=4 m=50 D=60,296.316,296.316,True
+R12,winner n=4 m=50 D=60 (D*=45.3),latched,latched,True
+R12,t_latched n=4 m=50 D=120,412.632,412.632,True
+R12,t_coalition n=4 m=50 D=120,431.316,431.316,True
+R12,winner n=4 m=50 D=120 (D*=45.3),latched,latched,True
+R12,t_latched n=4 m=50 D=240,652.632,652.632,True
+R12,t_coalition n=4 m=50 D=240,701.316,701.316,True
+R12,winner n=4 m=50 D=240 (D*=45.3),latched,latched,True
+R13,limp Bm312 fault@0 weak0.3 P=0 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.3 P=0 th=6,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.3 P=0 th=10,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.3 P=30 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.3 P=30 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 weak0.3 P=30 th=10,0.0,0.0,True
+R13,limp Bm312 fault@0 weak0.3 P=60 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.3 P=60 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 weak0.3 P=60 th=10,0.0,0.0,True
+R13,limp Bm312 fault@0 weak0.8 P=0 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.8 P=0 th=6,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.8 P=0 th=10,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.8 P=30 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.8 P=30 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 weak0.8 P=30 th=10,0.0,0.0,True
+R13,limp Bm312 fault@0 weak0.8 P=60 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 weak0.8 P=60 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 weak0.8 P=60 th=10,0.0,0.0,True
+R13,limp Bm312 fault@0 coast0.05 P=0 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 coast0.05 P=0 th=6,1.0,1.0,True
+R13,limp Bm312 fault@0 coast0.05 P=0 th=10,1.0,1.0,True
+R13,limp Bm312 fault@0 coast0.05 P=30 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 coast0.05 P=30 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 coast0.05 P=30 th=10,0.0,0.0,True
+R13,limp Bm312 fault@0 coast0.05 P=60 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 coast0.05 P=60 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 coast0.05 P=60 th=10,0.0,0.0,True
+R13,limp Bm312 fault@0 locked0.4 P=0 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 locked0.4 P=0 th=6,1.0,1.0,True
+R13,limp Bm312 fault@0 locked0.4 P=0 th=10,1.0,1.0,True
+R13,limp Bm312 fault@0 locked0.4 P=30 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 locked0.4 P=30 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 locked0.4 P=30 th=10,0.0,0.0,True
+R13,limp Bm312 fault@0 locked0.4 P=60 th=0,1.0,1.0,True
+R13,limp Bm312 fault@0 locked0.4 P=60 th=6,0.0,0.0,True
+R13,limp Bm312 fault@0 locked0.4 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=30 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.3 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 weak0.8 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=30 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 coast0.05 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=30 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@0 locked0.4 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=30 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.3 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 weak0.8 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=30 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 coast0.05 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=30 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=60 th=6,0.0,0.0,True
+R13,limp Bm312+Bm312 fault@1 locked0.4 P=60 th=10,0.0,0.0,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=0 th=0,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=0 th=6,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=0 th=10,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=30 th=0,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=30 th=6,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=30 th=10,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=60 th=0,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=60 th=6,0.5054,0.5054,True
+R13,limp Bm117+Bm435 fault@0 weak0.3 P=60 th=10,0.0,0.0,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=0 th=0,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=0 th=6,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=0 th=10,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=30 th=0,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=30 th=6,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=30 th=10,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=60 th=0,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=60 th=6,0.582,0.582,True
+R13,limp Bm117+Bm435 fault@0 weak0.8 P=60 th=10,0.5361,0.5361,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=0 th=0,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=0 th=6,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=0 th=10,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=30 th=0,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=30 th=6,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=30 th=10,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=60 th=0,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=60 th=6,0.6024,0.6024,True
+R13,limp Bm117+Bm435 fault@0 coast0.05 P=60 th=10,0.0,0.0,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=0 th=0,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=0 th=6,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=0 th=10,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=30 th=0,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=30 th=6,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=30 th=10,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=60 th=0,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=60 th=6,0.5309,0.5309,True
+R13,limp Bm117+Bm435 fault@0 locked0.4 P=60 th=10,0.0,0.0,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=30 th=10,0.604,0.604,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=60 th=6,0.5896,0.5896,True
+R13,limp Bm117+Bm435 fault@1 weak0.3 P=60 th=10,0.5373,0.5373,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=30 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=60 th=6,0.6091,0.6091,True
+R13,limp Bm117+Bm435 fault@1 weak0.8 P=60 th=10,0.5568,0.5568,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=30 th=10,0.6006,0.6006,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=60 th=6,0.586,0.586,True
+R13,limp Bm117+Bm435 fault@1 coast0.05 P=60 th=10,0.5328,0.5328,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=30 th=10,0.5867,0.5867,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=60 th=6,0.5721,0.5721,True
+R13,limp Bm117+Bm435 fault@1 locked0.4 P=60 th=10,0.5189,0.5189,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.3 P=60 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 weak0.8 P=60 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 coast0.05 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@0 locked0.4 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.3 P=60 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 weak0.8 P=60 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 coast0.05 P=60 th=10,0.0,0.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=0 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=0 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=0 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=30 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=30 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=30 th=10,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=60 th=0,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=60 th=6,1.0,1.0,True
+R13,limp Bm312+Bm312+Bm312+Bm312 fault@3 locked0.4 P=60 th=10,0.0,0.0,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=0 th=0,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=0 th=6,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=0 th=10,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=30 th=0,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=30 th=6,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=30 th=10,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=60 th=0,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=60 th=6,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.3 P=60 th=10,0.5054,0.5054,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=0 th=0,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=0 th=6,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=0 th=10,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=30 th=0,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=30 th=6,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=30 th=10,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=60 th=0,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=60 th=6,0.582,0.582,True
+R13,limp Bm117+Bm117+Bm312 fault@0 weak0.8 P=60 th=10,0.5731,0.5731,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=0 th=0,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=0 th=6,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=0 th=10,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=30 th=0,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=30 th=6,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=30 th=10,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=60 th=0,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=60 th=6,0.6024,0.6024,True
+R13,limp Bm117+Bm117+Bm312 fault@0 coast0.05 P=60 th=10,0.5801,0.5801,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=0 th=0,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=0 th=6,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=0 th=10,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=30 th=0,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=30 th=6,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=30 th=10,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=60 th=0,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=60 th=6,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@0 locked0.4 P=60 th=10,0.5309,0.5309,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=30 th=10,0.6032,0.6032,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=60 th=6,0.5983,0.5983,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.3 P=60 th=10,0.5697,0.5697,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=30 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=60 th=6,0.6111,0.6111,True
+R13,limp Bm117+Bm117+Bm312 fault@2 weak0.8 P=60 th=10,0.5824,0.5824,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=30 th=10,0.6037,0.6037,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=60 th=6,0.5987,0.5987,True
+R13,limp Bm117+Bm117+Bm312 fault@2 coast0.05 P=60 th=10,0.5696,0.5696,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=0 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=0 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=0 th=10,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=30 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=30 th=6,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=30 th=10,0.5946,0.5946,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=60 th=0,0.6126,0.6126,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=60 th=6,0.5897,0.5897,True
+R13,limp Bm117+Bm117+Bm312 fault@2 locked0.4 P=60 th=10,0.5605,0.5605,True
+R14,Bm312 mu=dry,10.8,10.89,True
+R14,Bm117 mu=dry,10.8,10.89,True
+R14,row2 mu=dry,16.38,16.53,True
+R14,row3 mu=dry,16.7,16.84,True
+R14,row4 mu=dry,16.29,16.43,True
+R14,row6 mu=dry,12.27,12.67,True
+R14,block2x2 mu=dry,16.38,16.53,True
+R14,Bbig mu=dry,27.84,28.07,True
+R14,Bbig>312 mu=dry,32.24,33.16,True
+R14,312>Bbig mu=dry,31.23,31.58,True
+R14,Bbig>312x2 mu=dry,30.62,30.88,True
+R14,row2+20kg mu=dry,16.45,16.62,True
+R14,Bm312 mu=0.45,6.94,7.0,True
+R14,Bm117 mu=0.45,6.94,7.0,True
+R14,row2 mu=0.45,9.15,9.23,True
+R14,row3 mu=0.45,9.89,9.97,True
+R14,row4 mu=0.45,9.69,9.77,True
+R14,row6 mu=0.45,9.51,9.59,True
+R14,block2x2 mu=0.45,9.15,9.23,True
+R14,Bbig mu=0.45,22.62,22.81,True
+R14,Bbig>312 mu=0.45,25.33,26.06,True
+R14,312>Bbig mu=0.45,15.63,15.78,True
+R14,Bbig>312x2 mu=0.45,20.05,20.21,True
+R14,row2+20kg mu=0.45,9.28,9.37,True
+R14,Bm312 mu=0.25,2.56,2.58,True
+R14,Bm117 mu=0.25,2.56,2.58,True
+R14,row2 mu=0.25,2.77,2.79,True
+R14,row3 mu=0.25,3.16,3.19,True
+R14,row4 mu=0.25,3.13,3.15,True
+R14,row6 mu=0.25,3.09,3.12,True
+R14,block2x2 mu=0.25,2.77,2.79,True
+R14,Bbig mu=0.25,11.2,11.3,True
+R14,Bbig>312 mu=0.25,13.19,13.3,True
+R14,312>Bbig mu=0.25,4.3,4.34,True
+R14,Bbig>312x2 mu=0.25,7.61,7.68,True
+R14,row2+20kg mu=0.25,2.78,2.8,True

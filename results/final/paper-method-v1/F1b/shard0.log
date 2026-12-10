@@ -1,0 +1,12 @@
+itags: params given {'partition': (3, 1, 1, 1, 1, 1), 'alpha': 0.5, 'order': 'weak', 'kit': 'spread'}
+itags              dev 0.586 ± 0.009
+menu: params given {'partition': (3, 1, 1, 1, 1, 1), 'order': 'weak', 'kit': 'spread'}
+menu               dev 0.603 ± 0.009
+price-sm: params given {'lam': 0.01, 'kappa': 10.0, 'extended': False, 'eager': True, 'premerge': True}
+price-sm           dev 0.597 ± 0.012
+random-sm: params given {'n_max': 2, 'mode': 'option', 'eager': True}
+random-sm          dev 0.490 ± 0.010
+itags              0.586 ± 0.009  (n=96)
+menu               0.603 ± 0.009  (n=96)
+price-sm           0.597 ± 0.012  (n=96)
+random-sm          0.490 ± 0.010  (n=96)

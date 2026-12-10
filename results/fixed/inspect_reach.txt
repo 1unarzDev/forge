@@ -1,0 +1,22 @@
+command: python scripts/inspect_reach.py --seeds 0-11 --out results/fixed/inspect_reach.txt
+commit: 817f3ba5
+world: generate_v2(seed, n_bases=8, load=4.0, scale=3.0) = frozen V2 (paper-world-v1), physical layer off; reach = finite router time depot -> inspection node for the body shape (forge.exec.fleet.Router, F-100 faces)
+seeds: 12 (0..11)
+58 inspection tasks; reachable by:
+  Bm435+cam                     33/58 (0.57)
+  Bbig+cam                      48/58 (0.83)
+  row2 Bm312+cam,Bm435          40/58 (0.69)
+  row3 Bm117+cam,Bbig,Bm312     40/58 (0.69)
+  row2 Bbig+cam,Bm117           53/58 (0.91)
+  any shape                     56/58
+reachable-set histogram:
+   18  Bbig+cam | Bm435+cam | row2 Bbig+cam,Bm117 | row2 Bm312+cam,Bm435 | row3 Bm117+cam,Bbig,Bm312
+   12  Bbig+cam | Bm435+cam | row2 Bbig+cam,Bm117 | row2 Bm312+cam,Bm435
+    9  Bbig+cam | row2 Bbig+cam,Bm117 | row3 Bm117+cam,Bbig,Bm312
+    6  Bbig+cam | row2 Bbig+cam,Bm117 | row2 Bm312+cam,Bm435 | row3 Bm117+cam,Bbig,Bm312
+    4  row2 Bbig+cam,Bm117 | row2 Bm312+cam,Bm435 | row3 Bm117+cam,Bbig,Bm312
+    3  row2 Bbig+cam,Bm117 | row3 Bm117+cam,Bbig,Bm312
+    2  (none)
+    2  Bbig+cam | Bm435+cam
+    1  Bm435+cam
+    1  Bbig+cam | row2 Bbig+cam,Bm117

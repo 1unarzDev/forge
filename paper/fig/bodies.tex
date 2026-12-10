@@ -1,0 +1,42 @@
+% Schematic of bodies built from base modules (top views, side view for the stack). Included by main.tex.
+\begin{tikzpicture}[x=1.2cm, y=1.2cm, font=\scriptsize,
+  basef/.style={draw=black!75, fill=blue!8, line width=0.4pt},
+  wheel/.style={draw=black!80, fill=black!55, line width=0.2pt},
+  face/.style={draw=orange!80!black, line width=1.1pt},
+  item/.style={draw=black!70, fill=orange!25, line width=0.4pt, fill opacity=0.85},
+  lab/.style={below, align=center, inner sep=1pt}]
+\def\s{0.5}
+% one base at (#1,#2), lower-left corner; side \s
+\newcommand{\base}[2]{%
+  \draw[basef] (#1,#2) rectangle ++(\s,\s);
+  \foreach \dx/\dy in {0.04/0.05, 0.04/0.35, 0.40/0.05, 0.40/0.35}{%
+    \draw[wheel] (#1+\dx,#2+\dy) rectangle ++(0.06,0.10);}}
+% (a) scout: one base + camera
+\base{0}{0}
+\draw[fill=black!20] (0.19,0.19) rectangle ++(0.12,0.12);
+\node[lab] at (0.25,-0.05) {(a) scout};
+% (b) row of three latched under a litter
+\base{0.85}{0} \base{1.35}{0} \base{1.85}{0}
+\draw[face] (1.35,0.03) -- (1.35,0.47); \draw[face] (1.85,0.03) -- (1.85,0.47);
+\draw[item] (0.77,0.12) rectangle (2.43,0.38);
+\node[lab] at (1.6,-0.05) {(b) latched row\\ + litter};
+% (c) 2x2 block with lifter
+\base{2.75}{0} \base{3.25}{0} \base{2.75}{0.5} \base{3.25}{0.5}
+\draw[face] (3.25,0.03) -- (3.25,0.97); \draw[face] (2.78,0.5) -- (3.72,0.5);
+\draw[fill=green!25, draw=black!70] (3.13,0.38) rectangle ++(0.24,0.24);
+\node[lab] at (3.25,-0.05) {(c) 2$\times$2\\ + lifter};
+% (d) coalition: two singles under the ends of a crate, unlatched
+\base{4.0}{0} \base{4.75}{0}
+\draw[item] (4.15,0.1) rectangle (5.1,0.4);
+\node[lab] at (4.62,-0.05) {(d) coalition,\\ unlatched};
+% (e) side view: stacked layer on a lifter
+\begin{scope}[shift={(5.55,0)}]
+  \draw[basef] (0,0.05) rectangle (0.5,0.2);
+  \fill[black!55] (0.1,0.05) circle (0.05); \fill[black!55] (0.4,0.05) circle (0.05);
+  \draw[fill=green!25, draw=black!70] (0.15,0.2) rectangle (0.35,0.55);
+  \draw[draw=black!70] (0.15,0.2) -- (0.35,0.55) (0.35,0.2) -- (0.15,0.55);
+  \draw[basef] (0,0.55) rectangle (0.5,0.7);
+  \draw[item] (0.05,0.7) rectangle (0.45,0.85);
+  \node[lab] at (0.25,-0.05) {(e) stack,\\ side view};
+\end{scope}
+\end{tikzpicture}

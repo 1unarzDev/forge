@@ -1,0 +1,18 @@
+inv20 {'Bm435': 5, 'Bm312': 9, 'Bm117': 4, 'Bbig': 2, 'lifter': 7, 'camera': 5, 'arm': 5, 'gripper': 5}
+enumerate_designs sig: (kind, inventory, n_max, base_types=None, families=None, stacks=True, k_need=None)
+move burnside n<=4 total 567 enumerated total 567
+reach burnside n<=4 total 10773 enumerated total 10773
+8 move 928,788
+8 rigid 928,788
+8 reach 32,996,611
+8 inspect 7,149,672
+8 tow 928,788
+8 grasp 7,149,672
+8 drag 31,256,801
+20 move 19,167,826
+20 rigid 19,167,826
+20 reach 1,189,156,637
+20 inspect 151,562,204
+20 tow 19,167,826
+20 grasp 151,562,204
+20 drag 676,260,908

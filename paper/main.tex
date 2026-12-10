@@ -1,0 +1,466 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{amsmath}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+\input{numbers.tex}
+% A figure that has not been delivered yet renders as a red box (draft only).
+\newcommand{\figorbox}[2]{\IfFileExists{#1}{\includegraphics[width=#2]{#1}}{\fbox{\parbox{#2}{\centering\color{red}\small figure #1 in preparation}}}}
+\newcommand{\fa}{forge-ALNS}
+\newcommand{\fr}{forge-reshape}
+
+\begin{document}
+
+\title{Forged on Demand: A Modular Robot Fleet That\\Merges for Capability and Splits for Parallelism}
+
+\author{\IEEEauthorblockN{Liam Bray}}
+
+\maketitle
+
+\begin{abstract}
+A fleet of small robots that can latch together can become a bigger robot when a job needs one, to bridge a trench,
+lift a high shelf or carry a stretcher, and split apart again when many small jobs are waiting. We present forge,
+a fleet of self-docking mecanum base modules with lifters, arms and grippers, and a planner that decides during the
+mission when to merge, when to split and which body carries what. What a merged body can do comes from mechanics:
+closed-form composition rules give speed, traction, tipping, latch loads, gap span, step climb and reach for any
+assembly, checked against a numerical model and two physics engines, one of them our own. Every dock, failed dock, trip and fault is paid for, in a world built from warehouse orders, standard
+response-robot test apparatus and datasheets. On 96 new missions, two forge planners deliver \ndAlnsSsiR{}
+and \ndReshSsiR{} points more of the offered mission value than an equally tuned auction on fixed bodies, and the
+faster one beats the best fixed partition of the same modules chosen for each mission in hindsight by
+\ndReshMorR{} points. The gain comes from reshaping the fleet rather than from search, and it is largest for heavy,
+rigid and gap-bound work.
+\end{abstract}
+
+% =====================================================================================================================
+\section{Introduction}
+
+After a building collapse, a response team needs a camera that fits under a slab, a stretcher carried across a
+trench and a dozen small supply runs, all within the same hour. A warehouse sees the same kind of mix in one shift:
+single totes, a heavy crate, a pallet on a high shelf. No single robot is right for all of these jobs, and a fleet of
+specialised robots is right only for the mix it was bought for. Modular self-reconfigurable robots offer another
+answer: one set of hardware that becomes the machine each job needs~\cite{yim2007modular,stoy2010book}.
+
+Three decades of modular robotics have shown that modules can reconfigure, but rarely that reconfiguring is worth it.
+SMORES-EP self-assembles a 7--9-module structure in 130--260\,s~\cite{liu2023smores}, and its connector holds 88\,N in
+tension~\cite{tosun2016epface}. At such times and strengths, one reconfigurable machine struggles to match a robot
+built for the job. The value of modularity lies elsewhere, at the level of a fleet: the best robot for one task is
+not necessarily the best use of the fleet's hardware for the whole mission. A fixed fleet must commit to its mix of
+robots before the mission starts. A modular fleet commits during it.
+
+forge makes that commitment a planning decision. Its modules are self-mobile mecanum bases that \emph{merge for
+capability}, docking into a row that bridges a gap or carries a litter, or a block that steadies a lifter, and
+\emph{split for parallelism}, returning to the many small jobs that pay only when they are served at once
+(Fig.~\ref{fig:teaser}). Three things make the decision hard. Capability does not add up: on a deck the traction limit
+of a mecanum body does not grow with its size, and on a latched row the connector faces can make a longer body carry
+\emph{less}. Every merge and split takes tens of seconds and can fail, so reshaping competes with working. And the
+design space is large: twenty bases already admit about $1.2\times10^9$ distinct bodies for a single reach task.
+On new missions in a world grounded in real demand data and standard test apparatus, both forge planners deliver
+more value than every equally tuned dispatcher and every tuned fixed partition of the same modules. That includes a
+strong auction dispatcher on well-equipped fixed bodies, which forge-ALNS beats on \ndAlnsSsiw{} of 96 missions.
+
+The contributions are:
+\begin{itemize}
+\item \emph{Capability from mechanics.} A closed-form layer built from datasheets gives speed under load, traction,
+tipping, latch-face loads, gap span, step climb, reach and energy for any assembly. From it we derive fourteen
+composition rules that say when merging pays and when it cannot, checked case by case against the numerical layer and
+against MuJoCo and CRANE-AC, a fast articulated-contact engine built for modular assemblies (Sec.~\ref{sec:cap}).
+\item \emph{Two online split/merge planners}: forge-ALNS searches over fleet schedules with adaptive large
+neighbourhood search (ALNS), and forge-reshape adds
+merge and split moves to an auction in \nsecResh\,s per mission instead of \nsecAlns\,s. Both run on an executor that charges every dock,
+failed dock, split, trip, watt-hour and fault (Sec.~\ref{sec:plan}).
+\item \emph{Evidence that reshaping pays}, from a world grounded in warehouse orders, NIST apparatus and component
+datasheets. We compare against equally tuned baselines from the literature, against fixed partitions chosen in
+hindsight and against purpose-built fleets with equal resources, and we report where reshaping pays and where it does
+not (Sec.~\ref{sec:exp}).
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\figorbox{fig/teaser.pdf}{\textwidth}
+\caption{forge merges bases into the body a job needs and splits them when many small jobs wait. Rendered from
+MuJoCo runs of the base modules. The planner pays for each dock and split, and on 96 new missions it delivers
+\ndAlnsSsiR{}--\ndReshSsiR{} points more of the offered mission value than a tuned auction on fixed bodies
+(Sec.~\ref{sec:exp}).}
+\label{fig:teaser}
+\end{figure*}
+
+% =====================================================================================================================
+\section{Related Work}
+
+Lattice and chain modules such as M-TRAN~\cite{murata2002mtran}, ATRON~\cite{jorgensen2004atron} and
+SMORES-EP~\cite{tosun2016epface,liu2023smores} reconfigure into many shapes. Surveys~\cite{yim2007modular,stoy2010book}
+name hardware strength, reconfiguration planning and task-level use as the open problems, and optimal reconfiguration
+planning is NP-complete~\cite{hou2010complexity}. Connector strengths span two orders of magnitude, from the SMORES-EP
+face~\cite{tosun2016epface} to kilonewton hooked latches~\cite{hotdock}. Swarm-bots connect in 23--35\,s from
+25--50\,cm~\cite{gross2006swarmbot}, and field systems report dock reliability: DLR ARCHES docked 174 of 183
+times~\cite{prince2023arches}. That line of work asks how a robot changes shape. We ask when a fleet should, given
+what each shape can do and what the change costs. Our earlier workshop paper~\cite{bray2026which} predicted which
+configuration of split-and-merge modules can do a given job. Here, capability prediction becomes one layer of a
+fleet-level planner.
+
+Task allocation for robot teams is classified by Gerkey and Matari\'c~\cite{gerkey2004taxonomy} and Korsah et
+al.~\cite{korsah2013taxonomy}. Our problem has multi-robot tasks, time-extended assignment and cross-schedule
+dependencies, and it is harder because the robots themselves are rebuilt. Coalition formation is hard to approximate
+in general, and with a fixed number of agent types a dynamic program finds optimal coalitions in polynomial
+time~\cite{service2011coalition,shehory1998coalition}. Trait-based methods (STRATA~\cite{ravichandar2020strata},
+ITAGS~\cite{neville2021itags}) add traits linearly over bodies that do not change. Markets~\cite{dias2006market} and
+sequential single-item auctions~\cite{koenig2006ssi,lagoudakis2005auction} are strong, scalable dispatchers.
+TemPl~\cite{roehr2022templ} plans missions for physically coupled reconfigurable agents with a fixed reconfiguration
+cost and no mechanics. Adaptive large neighbourhood search (ALNS)~\cite{ropke2006alns} is a standard tool for rich
+routing with synchronisation~\cite{drexl2012sync}. None of these derives capability from the physical composition of
+the coalition. Morphology co-design such as Transform2Act~\cite{yuan2022transform2act} optimises one robot for one task;
+it does not share a finite set of modules across many tasks.
+
+% =====================================================================================================================
+\section{Problem}\label{sec:problem}
+
+A fleet is a finite set $U$ of base units plus a pool $A$ of attachments (lifters, cameras, arms, grippers). Each base
+has its own drive, controller and battery. A \emph{body} is a connected group of latched units: bases join side by
+side through their faces, attachments sit on top faces, and stacked layers stand on lifters. At time $t$ the fleet is a
+partition $\pi(t)$ of $U$ into bodies. Nothing teleports. A merge needs its members at the same place and pays
+$\lceil\log_2 k\rceil$ rounds of docking for $k$ members, because pairwise docks run in parallel. Each round is an
+attempt of time $T_d$ that succeeds with probability $p$ and is retried on failure; a split pays one release time
+$T_s$. A rigid item may also be carried by an unlatched \emph{coalition} of bodies under its ends.
+
+Tasks live on a site graph whose edges carry length, slope, width, height clearance, gap width, step height and
+surface friction. A task moves items of given mass and footprint, picks at a height, inspects a site, tows, grasps and
+places, or drags. Task $j$ appears at release time $r_j$, unknown beforehand, and each delivered unit pays
+\begin{equation}
+v_j(t) = w_j \max\!\Big(0,\; 1 - \frac{\max(0,\, t - r_j - d_j)}{g_j}\Big),
+\label{eq:value}
+\end{equation}
+so the task is worth $w_j$ until its deadline $d_j$ and then loses value linearly over a grace period $g_j$. The fleet
+maximises the total value delivered. Time is charged through this decay, energy through a battery budget with charging,
+and failures through the time they cost. We report the \emph{value share}, delivered value as a percentage of offered
+worth, and differences between methods in \emph{points} of value share. A body or coalition can serve a task only if
+its capability (Sec.~\ref{sec:cap}) meets every requirement of the task and of every edge on its route.
+
+At every arrival, completion, failed dock or fault, the planner chooses the next merges, splits, mounts, trips and
+coalitions. The space of choices is large. Eight bases can be partitioned in 4{,}140 ways and twenty in
+$5.2\times10^{13}$. Counting row and block shapes, mixes of base types, attachment placements and two-layer stacks up to
+symmetry, a 20-base inventory admits $1.9\times10^{7}$ distinct bodies of up to eight bases for a move and
+$1.2\times10^{9}$ for a reach.
+
+% =====================================================================================================================
+\section{A world grounded in data}\label{sec:world}
+
+The unit of mobility is a self-mobile mecanum base (Table~\ref{tab:catalogue}): a 0.30$\times$0.30$\times$0.12\,m frame
+on four 100\,mm mecanum wheels, each driven by its own goBILDA 5203 gearmotor~\cite{gobilda5203}, with a controller and
+a 140\,Wh pack of Samsung INR18650-35E cells~\cite{samsung35e}. Four side faces allow side-by-side merges, and a top
+face takes an attachment or a lifter. Mecanum wheels let a base move sideways (sway) as well as forward (surge) and turn
+on the spot (yaw), which closes the last millimetres of a dock. Gear ratios from the vendor's range give fast, balanced
+and strong bases, and a large-wheel base handles wet ramps. Attachments are a linear lifter, a camera, a detachable
+three-joint arm and a gripper, each from a datasheet.
+
+\begin{table}[t]
+\caption{Catalogue (excerpt). S: sourced; R: retailer; D: derived; A: assumed and swept.}
+\label{tab:catalogue}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{2.3cm}L{3.75cm}L{1.6cm}@{}}
+\toprule
+item & value & source \\
+\midrule
+gearmotor 13.7 / 19.2 / 50.9:1 & 435 / 312 / 117\,rpm; 1.83 / 2.38 / 6.71\,N\,m stall & S~\cite{gobilda5203} \\
+continuous torque & 0.25 (0.2--0.35) of stall & A \\
+mecanum wheel 100\,mm & 0.40\,kg, 15\,kg rating per wheel & R~\cite{nexus14162} \\
+roller friction dry / wet & 0.6 (0.31--0.75) / 0.25 (0.15--0.32) & S~\cite{sonawane2015mecanum} \\
+base mass & 6.38--7.15\,kg & D \\
+battery & 3S4P, 140\,Wh; CC-CV charging & D/S~\cite{samsung35e} \\
+lifter / gripper & 667\,N / 170\,N, 5\,kg & S \\
+arm & 4.02\,kg, reach 0.935\,m & D/S \\
+latch face (default) & 720\,N tension, 25\,N\,m bending, 0.13\,kg & A, in band~\cite{ati_qc} \\
+dock attempt / success & 25 (15--35)\,s / 0.95 (0.90--0.99) & S~\cite{gross2006swarmbot,prince2023arches} \\
+split / coalition formation & 7\,s / 15\,s & A \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A dock has three stages~\cite{shen2009singo,hotdock}: capture inside an acceptance zone (5\,mm lateral, 6\,mm axial,
+5$^\circ$), a verified latch, and load transfer only after verification. The attempt time lies inside the 23--35\,s
+measured for swarm-bot connections~\cite{gross2006swarmbot}, and the success probability comes from
+ARCHES~\cite{prince2023arches}. Connector strength is a design choice, and every latch face adds its mass to every
+base, so a stronger latch makes every module heavier. The default face lies on the strength-to-mass band of the ATI
+Quick-Change catalogue~\cite{ati_qc}.
+
+Execution is not ideal. The executor draws per-unit variation (mass, motor strength, tread friction, battery capacity
+and age) and wear, and gives planners only self-test estimates of it, so planned and observed execution differ as on
+hardware. Docks fail at capture, latch or verification, are retried, and are abandoned after three attempts. Wheel
+faults, module failures and latch breaks arrive at 0.2 per hour, anchored on field failure rates of unmanned ground
+vehicles~\cite{carlson2005ugv}. The responses to a fault in mid-carry (limp home, unload, swap in a spare) are options
+chosen by the same value logic as every other decision. Battery spread and fade come from 23 aged 18650 packs of the NASA
+accelerated-life dataset~\cite{fricke2023alt}. All of this is on in every reported result.
+
+One mixed site holds a depot, a warehouse floor with high shelves, a rubble zone behind two gaps of 10--36\,cm (NIST
+E2801 gaps span 10--100\,cm~\cite{nist_testmethods}), wet ramps of 3--7$^\circ$, and a narrow detour with 0.38--0.6\,m
+slots, 0.25--0.45\,m ceilings and 5--12.5\,mm steps, around the US accessibility (ADA) limits~\cite{ada2010}. Tasks are
+tote moves, crates, pallets, 80\,kg litters (stretchers), reaches, camera inspections, tows, grasp-and-place and drag
+tasks after the NIST test methods. Demand comes from data where data exists: release times are resampled from real days
+of a public order-picking dataset of a footwear warehouse~\cite{warehouse2025dataset} (161 days, 32{,}307 orders), and
+the totes per move are the line counts of real orders. Ranges that depend on capability, such as crate masses and gap
+widths, are set to straddle the thresholds at which one, two or more bases are needed.
+
+% =====================================================================================================================
+\section{Capability from mechanics}\label{sec:cap}
+
+For any body, closed forms evaluated in batches give a \emph{capability record}: steady speed under load from each
+gearmotor's speed--torque line and the wheel loads; traction, where a mecanum roller transmits $\mu N/\sqrt{2}$ of
+a wheel's normal load $N$; continuous-torque and wheel limits; tipping margin of the loaded centre of mass over the
+merged support polygon under planned braking; tension, shear and bending at every latched face; gap span; step climb;
+width, height and corner clearance; lift and arm reach; and energy per metre. Coalitions get a record from their summed
+traction and lift and their slowest member. Capability is never a sum of trait scores or a minimum over parts. Because
+the forms are closed and cached per body, the planner calls the layer in its innermost loop.
+
+\begin{table*}[t]
+\caption{Composition rules derived from the capability layer. ``Numeric'': cases that agree with the numerical layer.
+``Engines'': agreement with both CRANE-AC and MuJoCo, or with a datasheet. $k = c\cos\theta + \sin\theta$ for rolling
+resistance $c$ and slope $\theta$. Rules assume identical bases unless stated.}
+\label{tab:rules}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}L{2.3cm}L{11.6cm}rL{1.75cm}@{}}
+\toprule
+rule & statement & numeric & engines \\
+\midrule
+R1 replication & $n$ bases carrying $nP$ move, climb and tip exactly as one base carrying $P$: merging pays only for
+indivisible items, geometry, loads above one base, or mixing base types & 18/18 & 9/9 \\
+R2 traction ceiling & a deck-loaded mecanum climb stops at $\tan\theta^* = \mu/\sqrt{2}$, independent of $n$ and payload &
+12/12 & 6/6 \\
+R3 bases to climb & $n_{\min}(P,\theta) = \lceil P k / (4\tau_c/(r g) - m_b k)\rceil$ for continuous torque $\tau_c$,
+wheel radius $r$, base mass $m_b$ & 12/12 & 9/9 \\
+R4 merge for speed & add a base iff the time saved on a leg of length $D$, $D(1/v_n - 1/v_{n+1})$, exceeds $T_d/p$; on
+flat floors the gain is tiny & 12/12 & 37/39$^a$ \\
+R5 towing & sustained drawbar per mecanum base $\approx (\mu/\sqrt{2} - c)\,m_b g \approx 24$\,N at any gear ratio
+& -- & -- \\
+R6 gap span & $g_{\max}(n) = (n/2-1)p + 2w$ ($n$ even), $(n-1)p/2$ ($n$ odd), plus a wheel-catch term; gap tasks want
+even rows & 6/6 & 4/4$^b$ \\
+R7 stack height & allowed centre-of-mass height $h \le (s - m)/(\tan\theta + a/(g\cos\theta))$; one more column of bases
+raises it & 6/6 & 4/4 \\
+R8 latch face & closed-form face tension, shear and bending of a loaded row; a longer row carries less on one cell &
+208/208 & 1.8\,\% \\
+R9 mixed motors & a mixed body runs at the stiffness-weighted mean of its members' solo speeds & 343/343 & -- \\
+R10 mixed drive & traction ceiling between $\mu/\sqrt{2}$ and $\mu$ for mecanum plus conventional wheels; sway needs
+$\ge$70\,\% of weight on mecanum wheels & 385/385 & -- \\
+R11 attachments & reach--tip law; widen, do not lengthen, under a lifter; slots and clearance & 271/271 & -- \\
+R12 coalition vs latch & a latched body beats an unlatched coalition for a rigid item iff the loaded leg
+$D > f v (T_d/p - T_f)/(1-f)$ & 60/60 & -- \\
+R13 limp, swap, rebuild & swapping a faulty base beats limping iff $D_r(1/v_{\mathrm{limp}} - 1/v) > t_s + T_d/p + T_s$
+& 324/324 & -- \\
+R14 step climb & a latched row carries its rear wheels over a step on its partners; one base climbs only by friction
+at the step edge & 36/36 & datasheet$^c$ \\
+\bottomrule
+\multicolumn{4}{@{}p{17.6cm}}{\scriptsize $^a$ the two misses are MuJoCo's explicit-roller model at one base with
+40\,kg on 5$^\circ$ and 10$^\circ$ (3--4\,\%); CRANE-AC agrees on all 39. $^b$ the wheel-catch constant is fitted to the two
+engines, so this agreement is not independent. $^c$ Clearpath Ridgeback obstacle clearance 18\,mm~\cite{ridgeback} vs
+19.5\,mm from R14 at its geometry.}
+\end{tabular}
+\end{table*}
+
+The layer yields fourteen rules (Table~\ref{tab:rules}). The thirteen with a numerical counterpart agree with it on
+\nrulesAgree{} of \nrulesTotal{} cases. R1 is the central negative fact: with identical bases and divisible loads,
+every term of the drive model scales with the number of bases, so a merged body is never faster or stronger than its
+parts sharing the load. Merging pays for indivisible items, for geometry and for mixing base types, and
+Fig.~\ref{fig:mech} shows both sides. A 40\,kg item climbs 3.5$^\circ$ on one base, 8.25$^\circ$ on two and
+14.75$^\circ$ on four, but no number of bases raises the traction ceiling (R2: 23.0$^\circ$ dry, 10.0$^\circ$ wet).
+A single base bridges a 7\,cm gap, and in MuJoCo a latched 3-base row crosses a 29.3\,cm trench into which one base
+and a 2-base row fall. A latched row climbs a step about 50\,\% higher than one base, because it carries each base's
+rear wheels over on its partners (R14). The latch faces cap capability from the other side: with the default face,
+three bases carry 46.5\,kg on one cell and six carry only 16.5\,kg (R8). These are the trade-offs a planner has to
+weigh, and they are why a mission without indivisible items, geometry and mixed drives cannot reward reshaping.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/mechanics.pdf}
+\caption{Merging raises what a body can carry up a slope, not how steep a slope it can climb, and the latch faces make
+long rows carry less. Bm312 bases, default face, from the capability layer. (a) Steepest sustained climb with an
+indivisible item spread over the row (R1--R3); one base stops at 53.5\,kg, its wheel rating. (b) Largest payload on the
+flat and on 10$^\circ$: spread over the row it grows with every base; on one cell the latch faces bind from three bases
+on (R8).}
+\label{fig:mech}
+\end{figure*}
+
+We checked the layer against physics with two engines. CRANE-AC is a batched articulated-contact engine that we built
+for modular assemblies: a latched set of parts is one rigid group, so a merge or split rebuilds a group (0.43\,ms for 2
+modules, 16\,ms for 32) instead of recompiling a model (7.8 and 198\,ms in MuJoCo). It uses composite-rigid-body
+dynamics and recursive Newton--Euler forces~\cite{featherstone2008rbda}, penalty contacts with regularised Coulomb
+friction (along the roller axis only, for a mecanum wheel) and gearmotors on their speed--torque lines, on CPU and on
+GPU with Warp~\cite{macklin2022warp}. On five reference scenarios against a MuJoCo~\cite{todorov2012mujoco} model that
+simulates every roller, poses agree to millimetres, steady speeds within 1.2\,\%, statics within 2.1\,\% and the
+lift-off and tip angles of a lifted stack within 0.5$^\circ$. Both engines seat a dock from every offset inside the
+acceptance zone and none outside it, and they agree with the capability layer on 119 of 122 checks. The check also
+corrected two rules: both engines climbed about 2$^\circ$ steeper than the first form of R2, and the first form of R6
+was 5--7\,cm conservative because a wheel over a gap catches the far edge. Statics are steady-state, so we also drove
+50{,}000 random jobs through CRANE-AC. Their predicted durations match (median ratio 0.999), and a monotone logistic
+correction over the margins the layer already computes predicts which near-limit segments stall at start-up (area
+under the receiver-operating curve 0.978 on unseen jobs, against 0.912 for the best tuned margin rule). This is how forge learns from
+the difference between predicted and observed execution.
+
+% =====================================================================================================================
+\section{Split/merge planning}\label{sec:plan}
+
+All methods run on one event executor, so only the decision rule differs. The executor keeps the partition, every
+unit's position, attachments and energy, and the tasks released so far. At each event it lists \emph{options}: a single
+body, a latched merge of nearby bodies (members drive to a meeting point at their loaded speeds and pay the dock
+rounds), a split-off sub-body, an unlatched coalition, an attachment mount, or a set of single-base moves for divisible
+loads (R1). Options are pruned by the rules (by R1 and R4, a body more than two bases larger than the smallest
+feasible one never pays) and scored by the capability layer, with routes that respect width, height and corners.
+Planners see expected dock times and self-test estimates; outcomes are sampled.
+
+The greedy split/merge rule commits the option with the best value rate: graded value minus a price $\lambda$ per
+base-second used, so a body that ties up many bases must earn proportionally more. The price sets how far the fleet
+splits and is tuned like every baseline parameter. Rollout~\cite{bertsekas2020rollout} continues each of the $K$ best
+first options with the greedy rule over the released tasks and commits the best.
+
+forge-ALNS searches over fleet schedules at each decision epoch. A plan is encoded as a priority order over the
+open tasks, a body-size hint per task, a latched-or-coalition preference for rigid items and an option rank. A decoder,
+a copy of the executor in expected mode, dispatches the highest-priority task that has a profitable option, using the
+option nearest the size hint, and hands over to the greedy rule to the horizon. ALNS~\cite{ropke2006alns} searches
+these encodings with adaptive operator weights and simulated-annealing acceptance. The size hints are what let the
+search reshape the fleet: they make a body merge for a heavy, high or gapped task, or split to serve parallel ones,
+against what the greedy rule would choose. The greedy plan is always among the candidates, the best plan's decisions
+at $t$ are committed, and the encoding warm-starts the next epoch.
+
+forge-reshape keeps a strong dispatcher and lets the fleet change shape underneath it. It starts from the
+partition, price and attachment kit of the tuned sequential single-item auction (SSI)~\cite{koenig2006ssi}. At every
+arrival or completion it hill-climbs up to two merge or split moves over the idle bodies, scoring each move by the
+change in the auction's planned schedule value over the released tasks, and then dispatches the reshaped fleet with
+the auction. It uses no tuning budget of its own beyond the auction's.
+
+% =====================================================================================================================
+\section{Experiments}\label{sec:exp}
+
+Every method runs on 96 missions of 8 bases in the world of Sec.~\ref{sec:world}. All reported numbers come from
+missions and seeds generated after the methods' final code change. Free parameters (partitions, prices, temperatures,
+$K$) were tuned for every method on separate training missions with the same budget. We report mean value share and
+paired differences in points with 95\,\% confidence intervals over missions, and wins/losses out of 96.
+
+The baselines are every base on its own, as in field practice; the best fixed partition of the bases, tuned on
+training missions; the same choice made per mission in hindsight, which no deployable method can match by design
+because it uses the outcome; the sequential single-item auction with fixed bodies and two-body teams
+(SSI)~\cite{koenig2006ssi,lagoudakis2005auction}; a price-based auction whose bodies may merge and
+split~\cite{dias2006market}; ITAGS-style trait coalitions with traits from our capability layer~\cite{neville2021itags};
+random split/merge choices at equal budget; and forge-ALNS's own search on SSI's fixed bodies. Fixed-body baselines get
+their bodies assembled at the start for free and an attachment placement tuned within the same budget.
+
+\begin{figure}[t]
+\centering
+\figorbox{fig/ladder.pdf}{\columnwidth}
+\caption{Both forge planners deliver more value than every deployable baseline, and forge-reshape beats even the best
+fixed partition chosen per mission in hindsight (hollow grey: it uses information no deployable method has). Mean value
+share on 96 missions of 8 bases; whiskers: 95\,\% bootstrap intervals of the mean.}
+\label{fig:ladder}
+\end{figure}
+
+\subsection{Reshaping pays}
+Fig.~\ref{fig:ladder} orders the methods from every base alone (\nsharesingles\,\%) to the forge planners. forge-ALNS
+delivers \nsharealns\,\% of offered worth, \ndAlnsSsi{} points more than SSI [\ndAlnsSsilo, \ndAlnsSsihi], winning
+\ndAlnsSsiw{} of 96 missions. It beats the tuned fixed partition by \ndAlnsMenu, the merging and splitting auction by
+\ndAlnsPrice{} and the trait coalitions by \ndAlnsItags{} points. forge-reshape is stronger still at
+\nshareresh\,\%: \ndReshSsi{} points above SSI [\ndReshSsilo, \ndReshSsihi] on \ndReshSsiw{} of 96 missions, using
+\nsecResh\,s of computation per mission against forge-ALNS's \nsecAlns\,s. It also beats the best fixed partition chosen
+for each mission in hindsight by \ndReshMor{} points [\ndReshMorlo, \ndReshMorhi], which forge-ALNS
+matches (\ndAlnsMor). No fixed arrangement of the same modules, even one picked knowing the mission, does as well as
+a fleet that changes shape during it.
+
+The gain comes from reshaping, not from search. Given SSI's fixed bodies, forge-ALNS's own search falls
+\ndAlnsFrozen{} points [\ndAlnsFrozenlo, \ndAlnsFrozenhi] behind the reshaping version. Placing the attachments in
+advance as the auction does leaves the reshaping gain in place (\ndKitFrozen{} points over the same search on fixed
+bodies). Reshaping must be planned, though. The greedy split/merge rule alone is not better than SSI
+(\ndGreedySsi{} [\ndGreedySsilo, \ndGreedySsihi]); rollout adds \ndRollGreedy{} points to it and forge-ALNS another
+\ndAlnsRoll{}. Knowing from mechanics what a merge buys is necessary; deciding when to pay for it takes look-ahead.
+
+\begin{figure*}[t]
+\centering
+\figorbox{fig/regime.pdf}{\textwidth}
+\caption{Reshaping pays most on litters, grasps and crates, loses only on pallets, and keeps paying under faults and
+slower or less reliable docking. (a) Paired gain over SSI by task family, 96 missions; accent: interval above 0, blue:
+below 0, grey: spans 0. (b) forge-reshape minus SSI; default condition over 96 missions (shaded), each other condition
+over 24 missions. Whiskers: 95\,\% intervals.}
+\label{fig:regime}
+\end{figure*}
+
+\subsection{Where and when it pays}
+The task families show where the value comes from (Fig.~\ref{fig:regime}a). forge-ALNS gains \nfamlitter{} points on
+litters, \nfamgrasp{} on grasp-and-place and \nfamcrate{} on crates: rigid or heavy items that need a latched body and
+must cross the rubble gaps, which SSI's fixed bodies never deliver. It loses \nfampalletR{}
+points on pallets [\nfampalletlo, \nfampallethi], the only family where it loses; forge-reshape, which starts from
+SSI's bodies, does not lose there. The other families are within a few points. This is the pattern the rules predict:
+merging pays for indivisible items and geometry, and little where one body of a fixed shape already does the job.
+
+The gain also holds when execution gets harder (Fig.~\ref{fig:regime}b). forge-reshape stays \ndReshSsi{} points above
+SSI with the default fault rate, \nnineNoFault{} with no faults, \nnineLowFault{} at 0.05 faults per hour and
+\nnineHighFault{} [\nnineHighFaultlo, \nnineHighFaulthi] at one fault per hour, where SSI itself drops to
+\nnineHighFaultssi\,\%. With docks that succeed only 90\,\% of the time it keeps \nninePdock{} points, and with each
+dock attempt taking 60 or 120\,s instead of 25\,s, it keeps
+\nnineTsixty{} and \nnineTonetwenty{} points. forge-ALNS is more sensitive to dock time: with 60--120\,s attempts its
+margin over SSI is no longer significant on the missions it finished in the time available, so its dock-cost model is
+the next thing to improve.
+
+\subsection{Purpose-built fleets with equal resources}
+The strongest argument against modularity is a fleet of robots built for the job. We gave such a fleet every advantage
+a purpose-built design has: the same bases and attachments without connector faces, rigid frames at full strength
+between bases, no docking ever, and a composition designed on training missions, planned by the same ALNS search. This
+comparison ran in its own harness on 144 missions, where both sides were re-tuned on the same training missions (there
+forge-ALNS leads SSI by \ndFixSsi{} points). forge-ALNS is \ndFixed{} points from the
+best such design [\ndFixedlo, \ndFixedhi], not significantly different, and \ndMono{} from the best purpose-built design
+chosen per mission in hindsight. A purpose-built design chosen by the auction instead of the search falls
+\ndFixSsiDesign{} points behind forge-ALNS, and so do three large multipurpose robots (\ndBig{} points). A modular fleet
+that carries connector mass, latch limits and dock time, and is not designed for the mission mix, is therefore not
+measurably behind a fleet that is; whether it is ahead, 144 missions cannot tell.
+
+\subsection{Distance to the optimum}
+Online planning has no tractable optimum, so we bound it on static versions of \ngapN{} missions, with every task known
+at the start. From the executor's own job model we tabulate each task's duration and value for every count of base and
+attachment types, and solve a time-indexed relaxation over these columns with HiGHS. Its bound is above every policy's
+value, so $1 - \text{value}/\text{bound}$ is an upper bound on a method's suboptimality. The relaxation drops
+synchronisation of multi-unit jobs, dock time and route feasibility, so the bound is loose. forge-ALNS has the smallest
+gap, \ngapAlns, against \ngapSsi{} for SSI and \ngapGreedy{} for greedy split/merge, and is closer to the bound than SSI
+on all \ngapWins{} missions. On \ngapViol{} missions one SSI job was not covered by the relaxation, so SSI's gap there is
+not certified.
+
+% =====================================================================================================================
+\section{Discussion}
+
+The case for modular robots is usually made from what one module can become. These results make it from what a fleet
+of modules can do. A fleet that reshapes during the mission beats every fixed partition of its own modules, including
+one chosen with hindsight. It is not measurably behind purpose-built robots designed for the mission mix, although it
+pays for connectors and docking. And it gains most where a job needs a body no single module or fixed body can provide.
+Modularity pays when demand is varied, when capability thresholds fall inside the task mix so that different tasks need
+one, two or $k$ bases (R1, R6, R14), and when docks are fast relative to the work they enable (R4, R12). None of these
+needs a module that becomes everything. They need modules that are good robots alone, latches that carry real loads, and
+a planner that knows from mechanics what each merge buys.
+
+\section{Limitations and ongoing work}
+All results are in simulation; CRANE-AC's agreement with MuJoCo is agreement between models, and
+the only hardware anchor is a datasheet step clearance. Several inputs are assumed and swept rather than measured,
+among them the continuous-torque fraction, the split and coalition-formation times and the latch-face strength, and the
+gap-span rule rests on a constant fitted to the two engines. The world has no planetary domain, and sensor placement
+for perception is not modelled.
+
+Three designed steps complete the system. First, generating bodies: a learned scorer that
+proposes bodies beyond rows and blocks, including unseen shapes and module types, from the full design space of
+Sec.~\ref{sec:problem}, so that the fleet learns which morphologies to build. Second, learned option values trained by
+approximate policy iteration~\cite{bertsekas2020rollout} that replace part of the search, together with a dock-cost
+model that keeps forge-ALNS's margin when docking is slow. Third, scale: fleets of 20 to 100 bases and more, where the
+partition space grows past $10^{13}$ and the cheaper forge-reshape is the natural starting point.
+
+% =====================================================================================================================
+\section{Conclusion}
+A modular fleet that merges for capability and splits for parallelism needs three things: capability that comes from
+mechanics, reconfiguration that is paid for in full, and a planner that weighs the two. forge provides all three. With
+fourteen rules checked against a numerical model and two physics engines, and two planners that reshape the fleet
+online, it delivers more of a mission's value than equally tuned dispatchers and, with forge-reshape, more than any fixed
+partition of its own modules chosen in hindsight, in a world grounded in real demand and standard test apparatus.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}
